@@ -86,3 +86,64 @@ Track four outcome levels separately:
 
 Keep decisions tied to [research evidence](../codex-evidence/evidence-index.md)
 and update the recommendation when new evidence changes the assumptions.
+
+## Conditional manual experiments
+
+These are proposed experiments, with no completed recruitment, interviews,
+or outcomes. Start only after the relevant stakeholder can show the problem
+and agree to a small, safe trial. Apply the [consent and data handling rules](#consent-and-data-handling)
+before recording feedback, naming an owner, or sharing an artifact. Compare
+against the participant's or owner's usual process where feasible.
+
+### One concept and one owner-tested deliverable
+
+- **Condition and inputs.** A reachable owner shows recurring work, provides
+  safe example inputs, and commits to a named review. Use one agreed brief,
+  a test sample, and an acceptance criterion set before work starts.
+- **Decisions and oversight.** The student identifies a course concept and the
+  decision it informs, then supplies an artifact and rationale. A faculty
+  member or mentor checks the concept-to-artifact link. The owner separately
+  applies the test and records acceptance, revision, or rejection.
+- **Experiment and disconfirmation.** Compare what a reviewer can substantiate
+  with a normal project brief and portfolio entry. Log clarification and
+  reviewer effort. The hypothesis weakens if the concept is forced, reviewers
+  gain no confidence, the owner cannot apply the criterion, or a Riipen or
+  EPICS walkthrough shows equivalent traceability.
+
+### One unfamiliar-skill blocker
+
+- **Condition and inputs.** A student gets stuck on an approved real task.
+  Capture their first attempt, a permitted sample, and a second comparable
+  sample for checking independent transfer.
+- **Decisions and oversight.** A mentor helps identify one actionable gap
+  without supplying the deliverable. The student tries a short learning step
+  and applies it independently to the second sample. The learning record
+  contains the attempts and rationale. The owner applies the original test
+  to the resulting artifact.
+- **Experiment and disconfirmation.** Compare task-specific guidance with
+  ordinary mentor guidance or a static resource when feasible. Log transfer,
+  clarification, and mentor time. The hypothesis weakens if transfer does
+  not improve, the checkpoint takes disproportionate effort, the blocker
+  was scope or access, or a comparable pathway already supports the same use.
+
+### Owner-confirmed intake through use
+
+- **Condition and inputs.** An owner who struggles to produce a written brief
+  shows one past instance and can offer safe inputs and a preferred language
+  or format. Obtain permission for any facilitation and recording.
+- **Decisions and oversight.** A facilitator checks interpretation with the
+  owner. The student independently restates the approved brief, flags
+  ambiguities, and explains where a course concept applies. The owner
+  evaluates the artifact against the agreed test. Seek a later example of
+  actual use only with consent and a real subsequent occurrence.
+- **Experiment and disconfirmation.** Compare the normal explanation with
+  the confirmed brief using student comprehension, clarification rounds,
+  and owner effort. The hypothesis weakens if meaning is lost, clarification
+  does not decrease, the owner cannot review or use the result, or an existing
+  workflow preserves intent with equivalent effort.
+
+Keep the [four outcome levels](#candidate-manual-pilot) separate for every
+journey. A trial can stop at delivery or acceptance. Evidence of use needs
+follow-up, and measured impact also needs a baseline and a defined measurement
+period. Apply the [competitor pressure tests](competitive-analysis.md#nine-differentiation-pressure-tests)
+alongside stakeholder findings when deciding which experiment to pursue.

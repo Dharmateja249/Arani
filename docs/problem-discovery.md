@@ -106,3 +106,30 @@ the main obstacle, prioritize the second direction.
 
 See the [validation plan](validation-plan.md) and
 [UND-003B evidence record](../codex-evidence/evidence-index.md#und-003b).
+
+## Knowledge-to-Impact Chain
+
+The **Knowledge-to-Impact Chain** is a research hypothesis about connecting
+learning evidence to a practical result. The
+[competitive comparison](competitive-analysis.md#updated-fourteen-dimension-comparison)
+shows precedents for its individual stages. The
+[pressure tests](competitive-analysis.md#nine-differentiation-pressure-tests)
+ask whether linking the stages improves decisions or yields evidence that
+existing workflows already provide.
+
+| Proposed stage | Decision or evidence to test |
+| --- | --- |
+| Academic knowledge | Identify a course concept a student can explain and a decision where it might apply. |
+| Real problem | Ask the owner to show a recent instance, clarify constraints, and approve a brief and acceptance criterion. |
+| Explainable matching | Record the student's relevant skills, learning interests, and why the task is feasible within the available scope and support. |
+| Learning-gap resolution | Observe a specific blocker and test a bounded learning step through independent application. |
+| Practical implementation | Produce a bounded artifact using permitted inputs. Capture the decision and the contribution that can be substantiated. |
+| Dual verification | A learning reviewer checks the concept-to-artifact link. The owner independently checks the artifact against the agreed criterion. |
+| Evidence | Record handoff, acceptance, actual use, and measured impact separately. Share only evidence permitted by the participants. |
+
+The chain is compatible with different disciplines, business or community
+owners, faculty or mentor participation, and collaboration where a problem
+needs complementary skills. A manual test with one owner and student limits
+research effort. The broader product vision includes multidisciplinary
+participation and remains open. See the
+[conditional manual experiments](validation-plan.md#conditional-manual-experiments).

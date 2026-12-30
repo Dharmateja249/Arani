@@ -17,6 +17,9 @@ observed tool use, prerequisites and proposed lifecycle uses.
 | UND-002C | Understand | Capability documentation committed, published, and verified. | [UND-002C](#und-002c) |
 | UND-003 | Understand | Discovery and preliminary comparison reported. | [UND-003](#und-003) |
 | UND-003B | Understand | Participant-reported evidence and research documents prepared for review. | [UND-003B](#und-003b) |
+| UND-003C | Understand | Discovery documentation published and live ref verified. | [UND-003C](#und-003c) |
+| UND-004A | Understand | Preliminary competitive comparison and experiment proposals reported. | [UND-004A](#und-004a) |
+| UND-004B | Understand | Source provenance, competitive comparison and conditional experiments documented for review. | [UND-004B](#und-004b) |
 | Pending | Plan, Design, Implement, Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
 
 ## SETUP-001
@@ -354,3 +357,124 @@ is from UND-002. The live-ref check does not verify signed-out access.
 No verification failures were observed. Repository checks confirm the baseline
 and change scope. Stakeholder evidence and competitor source verification
 remain separate research tasks.
+
+## UND-003C
+
+- **Lifecycle stage and objective** — Understand. Reverify the eight approved
+  UND-003B documents, commit once, and publish the commit to main.
+- **Model and reasoning effort** — GPT-6.2 Sol and Medium, participant-approved.
+  Independent runtime metadata was unavailable.
+- **Codex capabilities actually used** — Cloud readiness and status, shell,
+  Git, and Python standard-library verification.
+- **Commands actually executed** — Read AGENTS.md, checked checkout, origin,
+  branch, status and live ref, and repeated the integrity and full diff review.
+  Explicit `git add --` staged eight paths. `git diff --cached --stat`,
+  `--name-status`, `--check`, and the complete staged diff matched preflight.
+  `git commit -m 'docs: establish Arani problem discovery and validation foundation'`
+  created one commit. The fresh pre-push ref, `git merge-base --is-ancestor`,
+  and `git rev-list --count` confirmed a one-commit fast-forward.
+  `git push origin HEAD:refs/heads/main` exited 0 and reported
+  `c05f424..90160bf  HEAD -> main`. A separate
+  `git ls-remote --exit-code origin refs/heads/main` confirmed the new SHA.
+  Post-push checks included `git log`, `git diff-tree`, status, protected
+  checksums, and the documentation verifier.
+- **Outputs and verification** — Added docs/problem-discovery.md,
+  docs/competitive-analysis.md, and docs/validation-plan.md. Modified
+  docs/project-status.md, docs/assessment-matrix.md, docs/decision-log.md,
+  codex-evidence/evidence-index.md, and codex-evidence/model-selection-log.md.
+  The task reported 87 dynamically discovered link and anchor checks.
+  Local work was clean and the five protected checksums matched.
+- **Failure and recovery** — The initial verifier used a literal phrase
+  spanning a Markdown line break and failed its assertion. Normalizing
+  whitespace resolved the check without changing the documents. The
+  corrected verifier passed before and after publication.
+- **Human decisions** — The participant authorized one local commit and a
+  non-forced fast-forward after all required checks passed.
+- **Subsequent participant-supplied verification** — The planning chat
+  separately checked GitHub main, the commit comparison, and the published
+  documents. It did not rerun the Python verifier. The 87 checks above are
+  from UND-003C's own execution.
+- **Limitations** — Community demand, competitive originality, pilot
+  outcomes and signed-out access remained unverified.
+- **Session reference** — Unavailable.
+- **Git commit reference** — [Published 90160bf90dee19869e4f281774755ae3ca49f244](https://github.com/Dharmateja249/Arani/commit/90160bf90dee19869e4f281774755ae3ca49f244).
+  Parent `c05f424216d897bfc386c8af69cfb0cd1e93cc8a`.
+
+## UND-004A
+
+- **Lifecycle stage and objective** — Understand. Compare the planning-chat
+  competitor descriptions, pressure-test nine hypotheses, and propose three
+  conditional research journeys.
+- **Model and reasoning effort** — GPT-6.2 Sol and Medium, participant-approved
+  for evidence synthesis and read-only analysis. Independent runtime
+  metadata was unavailable.
+- **Codex capabilities actually used** — Cloud readiness and status,
+  attachment retrieval, shell, and read-only Git inspection.
+- **Commands actually executed** — Used `cat` for the brief and tracked files,
+  and `pwd -P`, `git rev-parse`, `git remote get-url --all origin`,
+  `git branch --show-current`, `git status`, `git log -1`, `git ls-files`,
+  and `git ls-remote --symref --exit-code origin HEAD refs/heads/main` for
+  repository preflight and verification. The final porcelain status was empty.
+- **Outputs and verification** — Delivered a read-only, source-linked report
+  covering seven comparators, fourteen dimensions, nine hypotheses, and
+  three candidate journeys. Local work and live main matched the published
+  baseline and the checkout remained clean.
+- **Human decisions** — The participant supplied planning-chat observations
+  dated 2026-12-31 and requested approval before repository writes.
+- **Limitations and failures** — This Codex task did not directly open the
+  competitor pages or perform walkthroughs. It preserved the distinct
+  historical UND-003 proxy failures. No repository check failed. No
+  stakeholder or pilot results were collected.
+- **Session reference** — Unavailable.
+- **Git commit reference** — Inspected `90160bf90dee19869e4f281774755ae3ca49f244`.
+  No UND-004A artifact commit.
+
+## UND-004B
+
+- **Lifecycle stage and objective** — Understand. Document the supplied
+  primary-source observations, updated comparisons, and proposed experiments
+  across eight approved Markdown paths.
+- **Model and reasoning effort** — GPT-6.2 Sol and Medium, participant-approved
+  for attributed source synthesis and coordinated documentation checks.
+  Independent runtime metadata was unavailable.
+- **Codex capabilities actually used** — Cloud readiness and status,
+  attachment retrieval, shell and Git inspection, Markdown edits, and
+  Python standard-library verification.
+- **Commands actually executed** — Retrieved the attachment and read it with
+  `cat`. Preflight used `pwd -P`, `git rev-parse`, `git remote get-url`,
+  `git branch --show-current`, `git status`, `git ls-remote --symref --exit-code origin HEAD refs/heads/main`,
+  `git log -1`, `git diff-tree`, `git ls-files`, `cat`, and `sha256sum`.
+  Shell heredocs appended research and evidence. Inline `python3` made
+  targeted edits to the existing documents.
+- **Outputs and artifacts** — Updated the [competitive analysis](../docs/competitive-analysis.md),
+  [problem discovery](../docs/problem-discovery.md), [validation plan](../docs/validation-plan.md),
+  [project status](../docs/project-status.md), [assessment matrix](../docs/assessment-matrix.md),
+  [decision log](../docs/decision-log.md), this index, and the
+  [model-selection log](model-selection-log.md).
+- **Preflight verification** — Expected repository, origin, work branch,
+  local HEAD and live main matched. The tree was clean before editing.
+  Recorded checksums for all five tracked paths outside the authorized edit set.
+- **Human decisions and supplied observations** — The participant approved
+  eight documentation edits and supplied the planning chat's report that all
+  nine sources returned content on 2026-12-31. The participant also reports
+  profile screening and a workshop invitation. Final eligibility remains
+  unverified. Commit and publication approval were reserved.
+- **Limitations** — No direct competitor browsing by Codex, no workflow
+  walkthrough, and no stakeholder or pilot results. Provider descriptions
+  establish reported capabilities. Community demand, effectiveness, measured
+  impact, and originality remain unverified.
+- **Session reference** — Unavailable.
+- **Git commit reference** — Inspected `90160bf90dee19869e4f281774755ae3ca49f244`.
+  UND-004B edits are uncommitted.
+
+### UND-004B verification
+
+| Actual command or check | Observed result |
+| --- | --- |
+| `git ls-remote --symref --exit-code origin HEAD refs/heads/main`, local HEAD and status checks | Local work and live main stayed at 90160bf90dee19869e4f281774755ae3ca49f244. Exactly eight existing Markdown files were modified. There were no new or deleted paths. |
+| `git diff --exit-code HEAD --` for protected files and `sha256sum` | All five protected files, including AGENTS.md, README.md, and the competition guidelines, matched preflight. |
+| Inline `python3` verifier | Discovered and resolved 110 internal links and heading anchors. Checked six unchanged requirements, five weights totaling 100, thirteen aligned evidence and model records, the publication SHA, historical evidence preservation, nine dated sources, fourteen dimensions across seven comparators, nine disproof tests, and three proposed experiments. Common credential, contact-detail, and placeholder scans found no matches. |
+| `git diff --stat HEAD`, `git diff --check HEAD`, and `git diff HEAD --` | Reviewed all eight diffs. No whitespace diagnostics, application code, or dependencies. Provider observations and planning-chat verification remain attributed. The documents make no uniqueness, stakeholder validation, or pilot outcome claim. |
+
+No UND-004B verification failures were observed. Product walkthroughs and
+stakeholder research remain open.

@@ -3,7 +3,7 @@
 Use the requirement IDs in [competition guidelines](competition-guidelines.md).
 A requirement is verified when its listed check has been executed and the
 result is linked from the [evidence index](../codex-evidence/evidence-index.md).
-Track organizer confirmation separately from project verification.
+Track organizer confirmation separately from project verification. The participant reports profile screening and a workshop invitation. Final eligibility remains unverified. See [competition participation](project-status.md#competition-participation).
 
 ## Requirements traceability
 
@@ -24,7 +24,7 @@ Track organizer confirmation separately from project verification.
 | Codex Capability Use and Fit | 25 | Recorded capability, task need, output and result for each meaningful use | Foundation tasks record inspection, drafting, documentation verification and publication. See the [capability inventory](codex-capability-inventory.md) for demonstrated use and proposed later checks. |
 | Model and Reasoning-Effort Discipline | 20 | Selection rationale, configuration source and changes by task | All configuration details are participant-supplied. SETUP-001 rationale is unavailable. |
 | Working Result and Engineering Craft | 15 | Runnable version, functional verification and reproduction instructions | Application and runnable result pending. |
-| Problem Worth Solving and Originality | 10 | Participant's firsthand account, observations or research, and comparison with alternatives | Firsthand student-side experience documented. [Stakeholder demand, comparative differentiation, and impact](validation-plan.md) remain unverified. |
+| Problem Worth Solving and Originality | 10 | Participant's firsthand account, observations or research, and comparison with alternatives | Firsthand student-side experience documented. [Preliminary comparison](competitive-analysis.md#updated-fourteen-dimension-comparison) completed from primary-source observations verified in the planning chat and supplied to Codex. Workflow verification, stakeholder demand, originality, and impact remain open. |
 | Total | 100 | | |
 
 Assign earned points only after a documented assessment.

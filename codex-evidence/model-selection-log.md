@@ -12,6 +12,9 @@
 | [UND-002C](evidence-index.md#und-002c) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Continued configuration for documentation checks, commit, and live-ref verification. | Unverified. |
 | [UND-003](evidence-index.md#und-003) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits problem discovery, comparison, and validation planning across several evidence types. | Unverified. |
 | [UND-003B](evidence-index.md#und-003b) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits attributed source synthesis and verification of coordinated documentation changes. | Unverified. |
+| [UND-003C](evidence-index.md#und-003c) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Continued configuration for integrity checks, commit and remote verification. | Unverified. |
+| [UND-004A](evidence-index.md#und-004a) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits read-only comparison, evidence synthesis and experiment design. | Unverified. |
+| [UND-004B](evidence-index.md#und-004b) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits attributed source synthesis and coordinated documentation verification. | Unverified. |
 
 See the approved [reasoning-effort selection policy](../docs/codex-capability-inventory.md#reasoning-effort-selection-policy).
 

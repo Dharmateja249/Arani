@@ -13,6 +13,8 @@
 | D-009 | Participant-approved UND-002B policy | Adopt the [reasoning-effort selection policy](codex-capability-inventory.md#reasoning-effort-selection-policy) for future proposals. | Match effort to the task and retain the existing approval requirement for any setting change. |
 | D-010 | Participant-approved UND-002C publication | Commit and publish the seven capability and evidence documents to origin/main using a non-forced fast-forward. | The push and independent live-ref query succeeded. See the [UND-002C record](../codex-evidence/evidence-index.md#und-002c). |
 | D-011 | Participant-approved UND-003B documentation | Preserve the firsthand student-side account and broader product vision. Treat the [manual pilot](validation-plan.md#candidate-manual-pilot) as a research proposal. | The participant reported a student-side experience. Revisit prioritization after firsthand owner evidence and [competitor research](competitive-analysis.md#research-questions-for-und-004). |
+| D-012 | Participant-approved UND-003C publication | Commit and publish the eight verified discovery and validation documents with a non-forced fast-forward. | The live ref and local state were verified. See the [UND-003C publication record](../codex-evidence/evidence-index.md#und-003c). |
+| D-013 | Participant-approved UND-004B documentation | Record planning-chat source verification and preserve the [Knowledge-to-Impact Chain](problem-discovery.md#knowledge-to-impact-chain) and three manual journeys as research hypotheses. | Keep feature, architecture, and originality decisions open pending workflow verification and stakeholder evidence. |
 
 Add future decisions with a stable ID, status, human owner, rationale and any
 condition that would reopen the decision.
