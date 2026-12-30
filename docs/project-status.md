@@ -11,16 +11,20 @@ evaluate their impact.
 - Local HEAD and live remote main were both
   `c030f960546d5aa90766341b41299264f00de48a` at the UND-001B inspection.
 - At the start of UND-001B the checkout was clean and contained only README.md.
-- UND-001B created and verified eight documentation files. UND-001C preflight
-  verified the same eight files, the baseline and the README checksum. The
-  participant approved one local commit on `work`. Remote publication requires
-  separate approval. See [UND-001C](../codex-evidence/evidence-index.md#und-001c).
+- UND-001C created the eight-file foundation commit on work. UND-001D
+  published it to GitHub main by fast-forward. UND-002 and UND-002B verified
+  that live main and local HEAD resolve to
+  3bb144f423133ae3c9d14c4e37288a3bd17bd3ae at inspection.
+- The existing GitHub connector independently reported public repository
+  visibility in UND-002. Signed-out reviewer access remains unverified.
+  See the [publication record](../codex-evidence/evidence-index.md#und-001d)
+  and the [published commit](https://github.com/Dharmateja249/Arani/commit/3bb144f423133ae3c9d14c4e37288a3bd17bd3ae).
 
 ## Lifecycle status
 
 | Stage | Status |
 | --- | --- |
-| Understand | UND-001 inspection and drafts complete. UND-001B foundation files verified. Local foundation commit approved in UND-001C. |
+| Understand | Foundation published and verified. The [Codex capability inventory](codex-capability-inventory.md) and follow-up evidence are ready for review. |
 | Plan | Pending. |
 | Design | Pending. |
 | Implement | Pending. |
@@ -33,9 +37,9 @@ evaluate their impact.
 
 | Item | Consequence | Resolution |
 | --- | --- | --- |
-| Official materials unavailable during inspection | Stage definitions and submission rules may differ from the working baseline | Review the official materials or participant-provided copies. |
+| Official materials only described in participant-reported research | Stage definitions, eligibility and submission rules remain unverified. | Obtain source excerpts or inspect the official materials when available. |
 | Workshop date and cutoff unknown | Schedule compliance cannot be assessed | Record the date, time zone and official deadline before setting milestones. |
-| Public access unverified | A reviewer may be unable to open the repository | Verify access as a signed-out visitor before submission. |
+| Signed-out repository access unverified | GitHub reports public visibility. Anonymous reviewer access has not been exercised. | Verify access as a signed-out visitor before submission. |
 | Problem and impact hypotheses unvalidated | Scope and originality claims may lack support | Capture the participant's firsthand experience and validate the riskiest assumptions. |
 | Evidence Pack and runnable result incomplete | Submission deliverables remain outstanding | Collect evidence during each stage and verify the selected delivery route. |
 

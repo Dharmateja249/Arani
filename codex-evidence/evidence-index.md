@@ -2,13 +2,18 @@
 
 Use the [evidence template](evidence-template.md) to record each stage and the
 [model-selection log](model-selection-log.md) to record configuration choices.
+See the [capability inventory](../docs/codex-capability-inventory.md) for
+observed tool use, prerequisites and proposed lifecycle uses.
 
 | Task ID | Stage | Status | Evidence |
 | --- | --- | --- | --- |
 | SETUP-001 | Cloud onboarding before lifecycle work | Participant-reported | [SETUP-001](#setup-001) |
 | UND-001 | Understand | Inspection and drafts completed | [UND-001](#und-001) |
 | UND-001B | Understand | Approved foundation files created and verified. | [UND-001B](#und-001b) |
-| UND-001C | Understand | Participant approved one local foundation commit. | [UND-001C](#und-001c) |
+| UND-001C | Understand | Local foundation commit created and verified. | [UND-001C](#und-001c) |
+| UND-001D | Understand | Foundation published and live ref verified. | [UND-001D](#und-001d) |
+| UND-002 | Understand | Baseline and visibility verified. Capability inventory drafted. | [UND-002](#und-002) |
+| UND-002B | Understand | Capability and evidence documentation updated for review. | [UND-002B](#und-002b) |
 | Pending | Plan, Design, Implement, Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
 
 ## SETUP-001
@@ -170,3 +175,58 @@ Use the [evidence template](evidence-template.md) to record each stage and the
 - **Git commit reference** — Observed parent baseline
   `c030f960546d5aa90766341b41299264f00de48a`. The resulting SHA and post-commit
   verification belong in the task response and a subsequent evidence update.
+
+**Subsequent evidence added in UND-002B.** UND-001C created
+[3bb144f423133ae3c9d14c4e37288a3bd17bd3ae](https://github.com/Dharmateja249/Arani/commit/3bb144f423133ae3c9d14c4e37288a3bd17bd3ae).
+The UND-001C post-commit report confirmed the expected parent, eight additions,
+unchanged README, clean work branch, and successful documentation recheck.
+Publication was a later action in [UND-001D](#und-001d).
+
+## UND-001D
+
+- **Lifecycle stage and objective** — Understand. Publish the one approved foundation commit to GitHub main and verify the live ref.
+- **Model and reasoning effort** — GPT-6.2 Sol and Medium, participant-approved continuation. Independent runtime metadata and a new selection rationale were unavailable.
+- **Codex capabilities actually used** — Cloud readiness and status, shell, Git inspection and publication, and a Python credential-pattern scan.
+- **Commands actually executed** — In /workspace/Arani, git remote get-url verified fetch and push URLs, git rev-parse and git status verified the local state, and git diff-tree, git diff, sha256sum README.md and git show checked content. `git ls-remote --exit-code origin refs/heads/main` checked the live ref before and after publication. `git merge-base --is-ancestor` and `git rev-list --count` established a one-commit fast-forward. `git push origin HEAD:refs/heads/main` exited 0 and printed `c030f96..3bb144f  HEAD -> main`.
+- **Outputs and verification** — The live ref moved from `c030f960546d5aa90766341b41299264f00de48a` to `3bb144f423133ae3c9d14c4e37288a3bd17bd3ae`. Exactly eight approved documents were added, the credential-pattern scan found no matches, local work remained clean at the approved commit, and the README checksum matched.
+- **Human decisions** — The participant authorized direct, non-forced publication of the approved commit to main after preflight.
+- **Limitations and failures** — No publication failure observed. Signed-out access and official rules were outside the checks performed. UND-001D made no documentation edits.
+- **Session reference** — Unavailable.
+- **Git commit reference** — [Published foundation commit](https://github.com/Dharmateja249/Arani/commit/3bb144f423133ae3c9d14c4e37288a3bd17bd3ae).
+
+## UND-002
+
+- **Lifecycle stage and objective** — Understand. Verify the published baseline, inventory session capabilities, map them to the provisional lifecycle, and draft evidence updates.
+- **Model and reasoning effort** — GPT-6.2 Sol and Medium, participant-approved. Medium fits scoped repository inspection and multi-source evidence synthesis. Independent runtime metadata was unavailable.
+- **Codex capabilities actually used** — Cloud readiness and status, shell, Git, tool discovery and a read-only GitHub repository metadata lookup through the existing connection.
+- **Commands and calls actually executed** — In /workspace/Arani, ran `pwd -P`, `git rev-parse`, `git branch --show-current`, `git remote get-url` for fetch and push, `git status` in short and porcelain modes, `git ls-files`, `git log -1 --format='%H %s'`, `git ls-remote --symref --exit-code origin HEAD refs/heads/main`, `cat` for the nine tracked documents, and `command -v` for Git, Python, Node and npm. GitHub get_repo queried Dharmateja249/Arani.
+- **Outputs and verification** — The capability inventory, eight-stage mapping, proposed effort policy and documentation drafts were delivered in chat. Local HEAD and live main matched the published commit. GitHub metadata reported public visibility and default branch main. Final working-tree status was clean.
+- **Human decisions** — The participant authorized inspection and drafting. Repository writes required separate approval.
+- **Limitations and failures** — No inspection failures were reported. Signed-out access, official source excerpts, application execution and operation-specific permissions for unused tools remained unverified. The planning chat's official-source research was participant-reported.
+- **Session reference** — Unavailable.
+- **Git commit reference** — Inspected `3bb144f423133ae3c9d14c4e37288a3bd17bd3ae`. No UND-002 artifact commit.
+
+## UND-002B
+
+- **Lifecycle stage and objective** — Understand. Write and verify the approved capability inventory and consolidate the foundation evidence in seven authorized documentation paths.
+- **Model and reasoning effort** — GPT-6.2 Sol and Medium, participant-approved. Medium fits coordinated documentation edits and repository-wide verification. Independent runtime metadata was unavailable.
+- **Codex capabilities actually used** — Cloud environment readiness and status, shell and Git for inspection, and Python standard-library checks and scoped Markdown edits.
+- **Commands and calls actually executed** — From /workspace/Arani, preflight used `pwd -P`, `git rev-parse`, `git remote get-url --all origin` with fetch and push checks, `git branch --show-current`, `git --no-optional-locks status` with all untracked and ignored paths, `git ls-remote --symref --exit-code origin HEAD refs/heads/main`, `git log -1`, `git ls-files`, `cat` for instructions and foundation documents, and `sha256sum AGENTS.md README.md`. Inline `python3` replaced scoped passages and shell heredocs wrote the inventory and appended evidence.
+- **Outputs and artifacts** — [Capability inventory](../docs/codex-capability-inventory.md), [project status](../docs/project-status.md), [assessment matrix](../docs/assessment-matrix.md), [competition guidelines](../docs/competition-guidelines.md), [decision log](../docs/decision-log.md), this index, and the [model-selection log](model-selection-log.md).
+- **Preflight verification** — The expected repository and origin matched. Local work and live main resolved to the published baseline. The working tree was clean before editing.
+- **Human decisions** — The participant approved the seven documentation edits and reasoning-effort policy. Commit and publication approval were reserved.
+- **Limitations** — Signed-out access, official rules, eligibility, deadline and stage definitions remain unverified. This task did not run application tests.
+- **Session reference** — Unavailable.
+- **Git commit reference** — Inspected `3bb144f423133ae3c9d14c4e37288a3bd17bd3ae`. UND-002B edits are uncommitted.
+
+### UND-002B verification
+
+| Actual command or check | Observed result |
+| --- | --- |
+| `git ls-remote --symref --exit-code origin HEAD refs/heads/main` | The remote default branch was main. The live main ref matched the approved foundation commit at preflight. |
+| `git --no-optional-locks status` with all untracked and ignored paths, `git diff --stat`, and `git diff --exit-code HEAD -- AGENTS.md README.md` | Exactly six tracked Markdown modifications and one untracked Markdown addition. The tracked diff for AGENTS.md and README.md was empty, and both SHA-256 checksums matched preflight. No application code, dependency manifests, or lockfiles were added. |
+| Inline Python standard-library verifier | Discovered and resolved 56 internal Markdown links, including heading anchors. Verified the inventory sections, eight provisional stages, four effort levels, C1–C6, the five rubric weights totaling 100, seven matching evidence and model records, the published foundation SHA, and preservation of the historical evidence. No common credential patterns or draft insertion placeholders matched. |
+| `git diff --check`, `git diff --no-index --check -- /dev/null docs/codex-capability-inventory.md`, `git diff HEAD --` and the corresponding no-index diff | Reviewed the complete tracked and untracked changes. No whitespace diagnostics. The no-index diff returned 1 for the new file, as expected for a difference. |
+
+No verification failures were observed. The existing GitHub visibility result
+is from UND-002. The live-ref check does not verify signed-out access.

@@ -6,6 +6,11 @@
 | [UND-001](evidence-index.md#und-001) | GPT-6.2 Sol | Medium | Participant-supplied task configuration. | Structured requirements analysis, repository inspection and documentation require moderate reasoning. The participant found higher effort unjustified. | Unverified. |
 | [UND-001B](evidence-index.md#und-001b) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Continue the approved configuration for repository inspection, documentation and verification. No new selection rationale was supplied. | Unverified. |
 | [UND-001C](evidence-index.md#und-001c) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Continued the configuration for preflight, documentation verification and a local Git commit. No new selection rationale was supplied. | Unverified. |
+| [UND-001D](evidence-index.md#und-001d) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Continued configuration for publication preflight and live-ref verification. No new rationale was supplied. | Unverified. |
+| [UND-002](evidence-index.md#und-002) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits scoped repository inspection and evidence synthesis. | Unverified. |
+| [UND-002B](evidence-index.md#und-002b) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits coordinated documentation edits and repository-wide verification. | Unverified. |
+
+See the approved [reasoning-effort selection policy](../docs/codex-capability-inventory.md#reasoning-effort-selection-policy).
 
 For each later task, record who selected the model and effort, why they suit
 the task, and whether runtime metadata confirms the execution settings.

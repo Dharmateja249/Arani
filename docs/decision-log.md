@@ -9,6 +9,8 @@
 | D-005 | Participant-approved UND-001B scope | Create the eight corrected foundation files on work and pause after verification for commit approval. | Implement the reviewed drafts within the approved change set. |
 | D-006 | Participant-approved repository rule | Require approval for changes to models, reasoning effort, MCP connections or permissions, network permissions, dependencies, external services, architecture or task scope as specified in AGENTS.md. | Give the participant the rationale, alternatives, expected benefit and relevant risks before making the change. |
 | D-007 | Participant-approved UND-001C scope | Create one local commit on work with the eight foundation documents and the UND-001C evidence updates. Obtain separate approval before remote publication. | Preserve the verified foundation in local Git history. |
+| D-008 | Participant-approved UND-001D publication | Publish the one approved foundation commit directly to origin/main once the live baseline and fast-forward checks pass. | The push succeeded and the live ref was verified. See the [publication record](../codex-evidence/evidence-index.md#und-001d). |
+| D-009 | Participant-approved UND-002B policy | Adopt the [reasoning-effort selection policy](codex-capability-inventory.md#reasoning-effort-selection-policy) for future proposals. | Match effort to the task and retain the existing approval requirement for any setting change. |
 
 Add future decisions with a stable ID, status, human owner, rationale and any
 condition that would reopen the decision.
