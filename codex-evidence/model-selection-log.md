@@ -1,0 +1,12 @@
+# Model and reasoning-effort selection log
+
+| Task | Model | Effort | Configuration source | Rationale | Runtime verification |
+| --- | --- | --- | --- | --- | --- |
+| [SETUP-001](evidence-index.md#setup-001) | GPT-6.2 Sol | Light | Participant reported the displayed configuration in Cloud Environment Onboarding: Setup. | Historical rationale unavailable. | Unverified. |
+| [UND-001](evidence-index.md#und-001) | GPT-6.2 Sol | Medium | Participant-supplied task configuration. | Structured requirements analysis, repository inspection and documentation require moderate reasoning. The participant found higher effort unjustified. | Unverified. |
+| [UND-001B](evidence-index.md#und-001b) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Continue the approved configuration for repository inspection, documentation and verification. No new selection rationale was supplied. | Unverified. |
+| [UND-001C](evidence-index.md#und-001c) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Continued the configuration for preflight, documentation verification and a local Git commit. No new selection rationale was supplied. | Unverified. |
+
+For each later task, record who selected the model and effort, why they suit
+the task, and whether runtime metadata confirms the execution settings.
+If a setting changes with approval, record when and why it changed.

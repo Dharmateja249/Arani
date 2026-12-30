@@ -1,0 +1,14 @@
+# Decision log
+
+| ID | Status and source | Decision | Rationale or trigger for reconsideration |
+| --- | --- | --- | --- |
+| D-001 | Participant-approved UND-001 scope | Inspect and draft. Obtain explicit approval before writing repository files. | Keep the foundation reviewable before making repository changes. |
+| D-002 | Participant-selected configuration | Use the reported GPT-6.2 Sol and Medium configuration for UND-001 and UND-001B. | Structured inspection and documentation warrant moderate reasoning. See the [model-selection log](../codex-evidence/model-selection-log.md) for provenance. |
+| D-003 | Approved for UND-001B | Use docs/ for requirements and decisions and codex-evidence/ for execution records. | Limit duplication. Split individual evidence records out when the index becomes difficult to scan. |
+| D-004 | Provisional | Use the supplied lifecycle names as the working framework. | Revise stage labels and mappings once workshop materials are available. |
+| D-005 | Participant-approved UND-001B scope | Create the eight corrected foundation files on work and pause after verification for commit approval. | Implement the reviewed drafts within the approved change set. |
+| D-006 | Participant-approved repository rule | Require approval for changes to models, reasoning effort, MCP connections or permissions, network permissions, dependencies, external services, architecture or task scope as specified in AGENTS.md. | Give the participant the rationale, alternatives, expected benefit and relevant risks before making the change. |
+| D-007 | Participant-approved UND-001C scope | Create one local commit on work with the eight foundation documents and the UND-001C evidence updates. Obtain separate approval before remote publication. | Preserve the verified foundation in local Git history. |
+
+Add future decisions with a stable ID, status, human owner, rationale and any
+condition that would reopen the decision.

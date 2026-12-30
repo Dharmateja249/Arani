@@ -1,0 +1,30 @@
+# Assessment matrix
+
+Use the requirement IDs in [competition guidelines](competition-guidelines.md).
+A requirement is verified when its listed check has been executed and the
+result is linked from the [evidence index](../codex-evidence/evidence-index.md).
+Track organizer confirmation separately from project verification.
+
+## Requirements traceability
+
+| ID | Planned deliverable | Evidence to retain | Verification method | Status |
+| --- | --- | --- | --- | --- |
+| C1 | Solo project addressing a problem the participant experiences | Firsthand problem statement, participant authorship record, validation findings | Participant confirms the scenario and solo ownership. Review findings against the problem statement. | Concept supplied. Firsthand account and validation pending. |
+| C2 | Artifact and evidence record for each of eight stages | Stage-to-task index, artifacts, decisions and results | Compare coverage with official stage definitions and inspect each artifact and outcome. | Understand records created. Official definitions and remaining stages pending. |
+| C3 | Schedule tied to workshop date and submission cutoff | Official date and time zone, cutoff, submission receipt | Verify the official cutoff and compare it with the submission timestamp. | Workshop date, cutoff and receipt pending. |
+| C4 | Public GitHub repository with commit history and root AGENTS.md | Repository URL, submitted revision, commit history and file link | Open the repository signed out, inspect its history and confirm AGENTS.md at the submitted revision. | Origin, live main and baseline checked. AGENTS.md created locally. Public access and publication pending. |
+| C5 | Codex Evidence Pack covering stages and models | Evidence index, task records, configuration sources and selection rationale | Audit stage coverage, provenance, command fidelity, links and accepted submission format. | Initial Pack created. Remaining stages and format verification pending. |
+| C6 | Working live URL or runnable release | URL or release tag, run instructions, revision and smoke-test result | Run the core flow as a fresh user or from the documented release setup and record the result. | Delivery route and implementation pending. |
+
+## Participant-supplied scoring rubric
+
+| Criterion | Points | Planned evidence | Current gap |
+| --- | ---: | --- | --- |
+| Lifecycle Coverage and Depth | 30 | Stage records with artifacts, decisions, outcomes and links to subsequent work | Official definitions pending. Understand records are in the Evidence Pack. |
+| Codex Capability Use and Fit | 25 | Recorded capability, task need, output and result for each meaningful use | Foundation tasks record inspection, drafting and documentation verification. |
+| Model and Reasoning-Effort Discipline | 20 | Selection rationale, configuration source and changes by task | All configuration details are participant-supplied. SETUP-001 rationale is unavailable. |
+| Working Result and Engineering Craft | 15 | Runnable version, functional verification and reproduction instructions | Application and runnable result pending. |
+| Problem Worth Solving and Originality | 10 | Participant's firsthand account, observations or research, and comparison with alternatives | Problem, demand and originality claims remain open. |
+| Total | 100 | | |
+
+Assign earned points only after a documented assessment.
