@@ -14,6 +14,9 @@ observed tool use, prerequisites and proposed lifecycle uses.
 | UND-001D | Understand | Foundation published and live ref verified. | [UND-001D](#und-001d) |
 | UND-002 | Understand | Baseline and visibility verified. Capability inventory drafted. | [UND-002](#und-002) |
 | UND-002B | Understand | Capability and evidence documentation updated for review. | [UND-002B](#und-002b) |
+| UND-002C | Understand | Capability documentation committed, published, and verified. | [UND-002C](#und-002c) |
+| UND-003 | Understand | Discovery and preliminary comparison reported. | [UND-003](#und-003) |
+| UND-003B | Understand | Participant-reported evidence and research documents prepared for review. | [UND-003B](#und-003b) |
 | Pending | Plan, Design, Implement, Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
 
 ## SETUP-001
@@ -230,3 +233,124 @@ Publication was a later action in [UND-001D](#und-001d).
 
 No verification failures were observed. The existing GitHub visibility result
 is from UND-002. The live-ref check does not verify signed-out access.
+
+## UND-002C
+
+- **Lifecycle stage and objective** — Understand. Commit, publish, and verify
+  the seven approved capability and evidence paths.
+- **Model and reasoning effort** — GPT-6.2 Sol and Medium, participant-approved
+  continuation. Independent runtime metadata was unavailable.
+- **Codex capabilities actually used** — Cloud readiness and status, shell and
+  Git, and Python documentation verification.
+- **Commands actually executed** — Preflight used Git checkout and status
+  checks, `git ls-remote --exit-code origin refs/heads/main`, the UND-002B
+  verifier, and complete diff review. Explicit `git add --` staged the seven
+  paths. `git diff --cached --stat`, `--name-status`, `--check`, and the full
+  staged diff passed. `git commit -m 'docs: record Codex capability inventory and publication evidence'`
+  created one local commit. A fresh remote query, `git merge-base --is-ancestor`
+  and `git rev-list --count` confirmed a one-commit fast-forward.
+  `git push origin HEAD:refs/heads/main` exited 0 and reported
+  `3bb144f..c05f424  HEAD -> main`. A separate `git ls-remote --exit-code origin refs/heads/main`
+  reported the new commit. `git log -1`, `git diff-tree`, status, and the
+  documentation verifier confirmed the final state.
+- **Outputs and verification** — The commit added
+  `docs/codex-capability-inventory.md` and modified `docs/project-status.md`,
+  `docs/assessment-matrix.md`, `docs/competition-guidelines.md`,
+  `docs/decision-log.md`, `codex-evidence/evidence-index.md`, and
+  `codex-evidence/model-selection-log.md`. The UND-002C report recorded 56
+  checked internal links and anchors, the expected parent, and a clean local
+  work branch. AGENTS.md and README.md matched their preflight checksums.
+- **Human decisions** — The participant authorized the one commit and
+  non-forced fast-forward to main after the required checks passed.
+- **Subsequent participant-supplied verification** — The UND-003B brief
+  reports that the planning chat subsequently confirmed GitHub main and
+  inspected all seven published documents. This is a separate participant
+  report. The direct Codex checks above were performed during UND-002C.
+- **Limitations and failures** — Publication verification passed. Signed-out
+  access and official competition details remained unverified.
+- **Session reference** — Unavailable.
+- **Git commit reference** — [Published commit c05f424216d897bfc386c8af69cfb0cd1e93cc8a](https://github.com/Dharmateja249/Arani/commit/c05f424216d897bfc386c8af69cfb0cd1e93cc8a).
+  Parent `3bb144f423133ae3c9d14c4e37288a3bd17bd3ae`.
+
+## UND-003
+
+- **Lifecycle stage and objective** — Understand. Draft problem-discovery,
+  stakeholder, competitor, prioritization, and validation findings.
+- **Model and reasoning effort** — GPT-6.2 Sol and Medium, participant-approved.
+  Medium fits synthesis across repository checks and research hypotheses.
+  Independent runtime metadata was unavailable.
+- **Codex capabilities actually used** — Cloud readiness and status, attachment
+  retrieval, shell, Git, tool discovery, and HTTP reachability checks.
+- **Commands actually executed** — `cat` read the brief and tracked files.
+  `pwd -P`, `git rev-parse`, `git branch --show-current`, `git remote get-url`,
+  `git status`, `git log -1`, `git ls-files`, and
+  `git ls-remote --symref --exit-code origin HEAD refs/heads/main` inspected
+  the checkout and live ref. A final porcelain status check was empty.
+  `curl -sSL --max-time 15 -o /dev/null -w` with an HTTP status, content type,
+  and byte-count format checked the Riipen and AICTE candidate URLs.
+- **Outputs and verification** — A read-only discovery report proposed a
+  low-confidence manual pilot and compared three opportunities. Local work and
+  live main both matched the expected published baseline.
+- **Human decisions** — The participant authorized read-only discovery and
+  requested approval before repository writes.
+- **Limitations and failures** — Riipen and AICTE requests each failed at
+  proxy CONNECT with 403, curl exit 56, HTTP 000 and zero bytes. JugaadFunda
+  remained an undifferentiated lead without an authoritative URL. No
+  stakeholder interviews or pilot took place. The materials inspected then
+  contained no specific firsthand incident.
+- **Session reference** — Unavailable.
+- **Git commit reference** — Inspected `c05f424216d897bfc386c8af69cfb0cd1e93cc8a`.
+  No UND-003 artifact commit.
+
+## UND-003B
+
+- **Lifecycle stage and objective** — Understand. Document participant-reported
+  firsthand evidence and consolidate the research foundation in eight
+  approved Markdown paths.
+- **Model and reasoning effort** — GPT-6.2 Sol and Medium, participant-approved.
+  Medium fits attributed synthesis and documentation verification.
+  Independent runtime metadata was unavailable.
+- **Codex capabilities actually used** — Cloud readiness and status,
+  attachment retrieval, shell and Git inspection, scoped Markdown writes,
+  and Python standard-library verification.
+- **Commands and calls actually executed** — Retrieved the supplied attachment
+  and read it with `cat`. In /workspace/Arani, `pwd -P`, `git rev-parse`,
+  `git remote get-url`, `git branch --show-current`, `git status`,
+  `git ls-remote --symref --exit-code origin HEAD refs/heads/main`,
+  `git log -1`, `git diff-tree`, `git ls-files`, `cat`, and
+  `sha256sum` verified the baseline and inventoried and read the foundation.
+  Shell heredocs wrote the three new documents and appended records. Inline
+  `python3` applied targeted updates to existing documents.
+- **Outputs and artifacts** — [Problem discovery](../docs/problem-discovery.md),
+  [competitive analysis](../docs/competitive-analysis.md), and
+  [validation plan](../docs/validation-plan.md). Updated
+  [project status](../docs/project-status.md),
+  [assessment matrix](../docs/assessment-matrix.md),
+  [decision log](../docs/decision-log.md), this index, and the
+  [model-selection log](model-selection-log.md).
+- **Preflight verification** — The expected checkout, origin, local work
+  and live main matched. The working tree was clean before edits. Recorded
+  checksums for the five tracked paths outside the authorized edit set.
+- **Human decisions** — The participant provided three qualitative statements,
+  authorized eight documentation paths, and reserved commit and publication
+  approval.
+- **Limitations** — Firsthand accounts are participant reports. The StudyLM
+  project was not inspected. No repeat competitor requests, interviews,
+  observations, or pilot results were produced. Stakeholder demand,
+  originality, and official competition details remain unverified.
+- **Session reference** — Unavailable.
+- **Git commit reference** — Inspected `c05f424216d897bfc386c8af69cfb0cd1e93cc8a`.
+  UND-003B edits are uncommitted.
+
+### UND-003B verification
+
+| Actual command or check | Observed result |
+| --- | --- |
+| `git ls-remote --symref --exit-code origin HEAD refs/heads/main`, local HEAD and status checks | Local work and live main stayed at c05f424216d897bfc386c8af69cfb0cd1e93cc8a. The checkout started clean. Final status showed exactly three untracked additions and five tracked modifications, all Markdown. |
+| `git diff --exit-code HEAD --` on the five protected files and `sha256sum` | All five protected files matched preflight, including AGENTS.md, README.md, and the competition guidelines. |
+| Inline `python3` verifier | Discovered and resolved 87 internal Markdown links and heading anchors. Confirmed all six requirements, five rubric weights totaling 100, ten consistent evidence and model records, and the publication references. Historical evidence remained intact. Common credential, contact-detail, and insertion-placeholder scans found no matches. |
+| `git diff --stat HEAD`, `git diff --check HEAD`, `git diff HEAD --`, and per-file `git diff --no-index` and `--check` against /dev/null | Reviewed the complete tracked and untracked changes. No whitespace diagnostics. Review confirmed the attributed paraphrases and separation of hypotheses, research targets, and observed outcomes. No application code or dependency files were introduced. |
+
+No verification failures were observed. Repository checks confirm the baseline
+and change scope. Stakeholder evidence and competitor source verification
+remain separate research tasks.

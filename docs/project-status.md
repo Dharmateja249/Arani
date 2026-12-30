@@ -19,12 +19,16 @@ evaluate their impact.
   visibility in UND-002. Signed-out reviewer access remains unverified.
   See the [publication record](../codex-evidence/evidence-index.md#und-001d)
   and the [published commit](https://github.com/Dharmateja249/Arani/commit/3bb144f423133ae3c9d14c4e37288a3bd17bd3ae).
+- UND-002C published the capability inventory and publication evidence. At
+  UND-003B preflight, local work and live GitHub main both pointed to
+  [c05f424216d897bfc386c8af69cfb0cd1e93cc8a](https://github.com/Dharmateja249/Arani/commit/c05f424216d897bfc386c8af69cfb0cd1e93cc8a).
+  See the [UND-002C publication record](../codex-evidence/evidence-index.md#und-002c).
 
 ## Lifecycle status
 
 | Stage | Status |
 | --- | --- |
-| Understand | Foundation published and verified. The [Codex capability inventory](codex-capability-inventory.md) and follow-up evidence are ready for review. |
+| Understand | Foundation and [capability inventory](codex-capability-inventory.md) published. [Participant-reported student-side experience](problem-discovery.md) documented. [Competitive research](competitive-analysis.md) and [stakeholder validation](validation-plan.md) remain open. |
 | Plan | Pending. |
 | Design | Pending. |
 | Implement | Pending. |
@@ -40,7 +44,7 @@ evaluate their impact.
 | Official materials only described in participant-reported research | Stage definitions, eligibility and submission rules remain unverified. | Obtain source excerpts or inspect the official materials when available. |
 | Workshop date and cutoff unknown | Schedule compliance cannot be assessed | Record the date, time zone and official deadline before setting milestones. |
 | Signed-out repository access unverified | GitHub reports public visibility. Anonymous reviewer access has not been exercised. | Verify access as a signed-out visitor before submission. |
-| Problem and impact hypotheses unvalidated | Scope and originality claims may lack support | Capture the participant's firsthand experience and validate the riskiest assumptions. |
+| Stakeholder demand, differentiation, and impact unvalidated | The firsthand student-side account establishes personal relevance. A concrete owner need and competitive overlap remain unresolved. | Verify relevant alternatives in UND-004 and test owner demand and learning value using the [validation plan](validation-plan.md). |
 | Evidence Pack and runnable result incomplete | Submission deliverables remain outstanding | Collect evidence during each stage and verify the selected delivery route. |
 
 See the [assessment matrix](assessment-matrix.md) for requirement-level status.

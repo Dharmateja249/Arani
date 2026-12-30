@@ -9,7 +9,7 @@ Track organizer confirmation separately from project verification.
 
 | ID | Planned deliverable | Evidence to retain | Verification method | Status |
 | --- | --- | --- | --- | --- |
-| C1 | Solo project addressing a problem the participant experiences | Firsthand problem statement, participant authorship record, validation findings | Participant confirms the scenario and solo ownership. Review findings against the problem statement. | Concept supplied. Firsthand account and validation pending. |
+| C1 | Solo project addressing a problem the participant experiences | Firsthand problem statement, participant authorship record, validation findings | Participant confirms the scenario and solo ownership. Review findings against the problem statement. | [Participant-reported firsthand account](problem-discovery.md#participant-reported-firsthand-evidence) documents personal student-side relevance. Independent corroboration, stakeholder validation, and final assessment remain pending. |
 | C2 | Artifact and evidence record for each of eight stages | Stage-to-task index, artifacts, decisions and results | Compare coverage with official stage definitions and inspect each artifact and outcome. | Understand records created. Official definitions and remaining stages pending. |
 | C3 | Schedule tied to workshop date and submission cutoff | Official date and time zone, cutoff, submission receipt | Verify the official cutoff and compare it with the submission timestamp. | Workshop date, cutoff and receipt pending. |
 | C4 | Public GitHub repository with commit history and root AGENTS.md | Repository URL, submitted revision, commit history and file link | Record GitHub visibility metadata and the live ref. Separately open the repository signed out, inspect its history and confirm root AGENTS.md at the revision selected for submission. | Foundation and root AGENTS.md [published on GitHub main](https://github.com/Dharmateja249/Arani/commit/3bb144f423133ae3c9d14c4e37288a3bd17bd3ae). GitHub metadata confirms public visibility. Signed-out reviewer access and final submission remain pending. |
@@ -24,7 +24,7 @@ Track organizer confirmation separately from project verification.
 | Codex Capability Use and Fit | 25 | Recorded capability, task need, output and result for each meaningful use | Foundation tasks record inspection, drafting, documentation verification and publication. See the [capability inventory](codex-capability-inventory.md) for demonstrated use and proposed later checks. |
 | Model and Reasoning-Effort Discipline | 20 | Selection rationale, configuration source and changes by task | All configuration details are participant-supplied. SETUP-001 rationale is unavailable. |
 | Working Result and Engineering Craft | 15 | Runnable version, functional verification and reproduction instructions | Application and runnable result pending. |
-| Problem Worth Solving and Originality | 10 | Participant's firsthand account, observations or research, and comparison with alternatives | Problem, demand and originality claims remain open. |
+| Problem Worth Solving and Originality | 10 | Participant's firsthand account, observations or research, and comparison with alternatives | Firsthand student-side experience documented. [Stakeholder demand, comparative differentiation, and impact](validation-plan.md) remain unverified. |
 | Total | 100 | | |
 
 Assign earned points only after a documented assessment.
