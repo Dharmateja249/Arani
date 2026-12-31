@@ -319,3 +319,30 @@ without impersonating an owner or academic reviewer. In a real evaluation,
 obtain a current problem, permitted inputs, and informed participants before
 interpreting owner acceptance or student learning. Use actual use and measured
 impact only where independently supported by follow-up evidence.
+
+## UND-008A proposed evaluation sequence
+
+Use the [objectives and metric definitions](objectives-and-success-metrics.md)
+as the proposed evaluation contract. Thresholds and resource budgets remain
+provisional pending [UND-009 feasibility review](objectives-and-success-metrics.md#decision-gates-and-und-009-handoff).
+This sequence records planned work. No new evaluation or stakeholder
+session has been run.
+
+1. Version the manual or deterministic baseline and select the objective,
+   need IDs, capability and acceptance cases. Agree the thresholds and full
+   review, latency and cost budgets before any evaluation.
+2. Prepare the synthetic or permitted anonymized case families. Keep
+   development and held-out families separate, and freeze reference answers,
+   rubric and access limits before scoring any response.
+3. Exercise the hard invariants in synthetic fixtures. Stop a candidate
+   that leaks data, fabricates review or bypasses permission, version or consent
+   checks. Diagnose and rerun the failed cases.
+4. Compare only approved optional aids with the same manual baseline.
+   Preserve unsupported claims, abstentions, fallbacks and human edits.
+   Keep qualification of reviewers and hypothetical fixture decisions clear.
+5. Recruit through the existing gate before a genuine field pilot. Confirm
+   current owner need, safe input, willing participants and independent
+   reviewers. Record discovery and comprehension even if a pilot is deferred.
+6. Record learning, delivery, academic assessment, owner acceptance, actual
+   adoption and measured impact separately. Tie each actual result or pending
+   status to the decision it can support.

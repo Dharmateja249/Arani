@@ -29,6 +29,8 @@ observed tool use, prerequisites and proposed lifecycle uses.
 | UND-006C | Understand | EXP-001 replayed and supporting research published. | [UND-006C](#und-006c) |
 | UND-007A | Understand | Product direction and AI alternatives analyzed in a read-only report. | [UND-007A](#und-007a) |
 | UND-007B | Understand | Provisional differentiation and UND-008 measurement preparation documented for review. | [UND-007B](#und-007b) |
+| UND-007C | Understand | Product direction and AI justification published and live ref verified. | [UND-007C](#und-007c) |
+| UND-008A | Understand | Objectives, metrics, evaluation design and provisional gates documented. | [UND-008A](#und-008a) |
 | Pending | Plan, Design, Implement, Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
 
 ## SETUP-001
@@ -872,3 +874,92 @@ experiment logic, or outcomes.
 The first AI-table verification counted the Markdown separator as a data
 row. Restricting the verifier to rows with capability names resolved the
 assertion without changing the document. The corrected checks passed.
+
+## UND-007C
+
+- **Lifecycle stage and objective** — Understand. Verify, commit, publish,
+  and recheck the seven approved product direction and AI analysis changes.
+- **Model and reasoning effort** — GPT-6.2 Sol and Medium, participant-approved.
+  Independent runtime metadata was unavailable.
+- **Codex capabilities actually used** — Cloud readiness checks, attachment
+  retrieval, shell and Git inspection, Python standard-library verification,
+  and `sha256sum`.
+- **Commands and outcomes** — Preflight verified scope, full diffs, checksums,
+  link checks and source provenance. Explicit `git add --` staged one addition
+  and six modifications. The full `git diff --cached` and whitespace check
+  matched the review. `git commit -m 'docs: establish product direction and AI capability justification'`
+  created one commit. A live ref query and ancestry and count checks established
+  a one-commit fast-forward. `git push origin HEAD:refs/heads/main` exited 0
+  and reported `c7b15fa..39a40c7  HEAD -> main`. A fresh
+  `git ls-remote --exit-code origin refs/heads/main` confirmed the full SHA.
+- **Outputs and verification** — One addition, six modifications and zero
+  deletions. Local work was clean, and nine protected checksums matched.
+  The verifier resolved 197 dynamically discovered links and anchors,
+  preserved six requirements and five rubric weights totaling 100, and
+  aligned twenty-two evidence and model records. It reviewed the historical
+  Markdown table separator correction and still required all nine named
+  capability rows. No publication verification failures occurred.
+- **Participant-supplied follow-up** — The planning chat separately checked
+  live GitHub main, the exact parent and subject, the one-commit comparison,
+  the seven authorized paths, and relevant sections of all seven documents.
+  It did not rerun the local documentation verifier.
+- **Human decisions** — The participant approved one commit and non-forced
+  fast-forward after applicable checks passed.
+- **Limitations** — Demand, originality, learning outcomes, owner
+  acceptance, use and impact remained unverified.
+- **Session reference** — Unavailable.
+- **Git commit reference** — [Published 39a40c7c97081c800503e53429ae3468a610a76f](https://github.com/Dharmateja249/Arani/commit/39a40c7c97081c800503e53429ae3468a610a76f).
+  Parent `c7b15fa1af4309089958f6e4c2726a78aef54464`.
+
+## UND-008A
+
+- **Lifecycle stage and objective** — Understand. Define product objectives,
+  evaluation methods, proposed thresholds and resource budgets, traceability,
+  and decision gates in seven authorized documentation paths.
+- **Model and reasoning effort** — GPT-6.2 Sol and Medium, participant-approved
+  for requirements synthesis, evaluation design, and verification.
+  Independent runtime metadata was unavailable.
+- **Codex capabilities actually used** — Cloud readiness and status checks,
+  attachment retrieval, shell and Git inspection, Markdown edits, and Python
+  standard-library documentation verification.
+- **Commands actually executed** — Read the brief with `cat`. Preflight used
+  `pwd -P`, `git rev-parse`, `git remote get-url`, `git branch --show-current`,
+  `git status`, `git ls-remote --symref --exit-code origin HEAD refs/heads/main`,
+  `git log -1`, `git diff-tree`, `sha256sum`, `git ls-files`, and `cat`.
+  Used `rg` to locate authorized update points. Wrote Markdown with shell
+  heredocs and updated scoped text with inline `python3`.
+- **Outputs and artifacts** — Added [objectives and success metrics](../docs/objectives-and-success-metrics.md).
+  Updated the [validation plan](../docs/validation-plan.md),
+  [project status](../docs/project-status.md), [assessment matrix](../docs/assessment-matrix.md),
+  [decision log](../docs/decision-log.md), this index and the
+  [model-selection log](model-selection-log.md).
+- **Preflight verification** — The expected repository, origin, work branch,
+  HEAD and live main matched. The tree was clean and ten protected paths had
+  preflight checksums recorded.
+- **Human decisions** — The participant approved the seven-path documentation
+  scope and supplied the separate planning-chat publication recheck.
+  Commit and publication approval were reserved. Proposed thresholds, sample
+  sizes and resource budgets remain subject to feasibility review.
+- **Limitations** — No new stakeholder observations were supplied. No live
+  model calls, performance benchmarks, application tests or user trials
+  were run. No measured values, release readiness, approved stack, or
+  application model are implied.
+- **Session reference** — Unavailable.
+- **Git commit reference** — Inspected `39a40c7c97081c800503e53429ae3468a610a76f`.
+  UND-008A edits are uncommitted.
+
+### UND-008A verification
+
+| Actual command or check | Observed result |
+| --- | --- |
+| `git ls-remote --symref --exit-code origin HEAD refs/heads/main`, local HEAD, and status checks | Local work and live main remained at 39a40c7c97081c800503e53429ae3468a610a76f. Exactly one untracked Markdown addition and six tracked modifications. No deletions. |
+| Protected-file `git diff --exit-code HEAD --` and `sha256sum` | All ten protected files matched preflight, including AGENTS.md, README.md, the competition guidelines, and the published research documents. |
+| Inline `python3` verifier | Resolved 222 discovered internal links and heading anchors. Verified six unchanged requirement definitions, five weights totaling 100, twenty-four aligned evidence and model records, ten stable objectives, twelve need IDs, six invariants, sixteen measures, seven budget groups, nine baselines, and coverage of the eleven measurement dimensions. |
+| `git diff --stat HEAD`, `git diff --check HEAD`, `git diff HEAD --`, and `git diff --no-index` and `--check` for the new file | Reviewed complete tracked and untracked changes. No whitespace diagnostics, application files, dependency changes, or common credential, contact-detail or placeholder patterns. Numerical targets and test results remain separate. |
+
+The first catalog assertion expected a separator immediately after invariant
+and metric IDs, while the rows include a short label after each ID. The
+verifier was corrected to parse the IDs at the start of those rows and still
+require the complete ordered sets. No document edits were needed to pass
+that assertion. These checks verified documentation, with proposed evaluations
+still pending.
