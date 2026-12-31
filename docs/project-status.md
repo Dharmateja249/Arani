@@ -31,6 +31,10 @@ evaluate their impact.
   At UND-005B preflight, local work and live main matched
   [89516643a53ab879f6f3c76c21fa07e83aa12d99](https://github.com/Dharmateja249/Arani/commit/89516643a53ab879f6f3c76c21fa07e83aa12d99).
   See the [UND-004C record](../codex-evidence/evidence-index.md#und-004c).
+- UND-005C published the stakeholder research and validation framework. At
+  UND-006B preflight local work and live main matched
+  [82508ae336de9cd4e9f34d9a42c1266ae6e7b356](https://github.com/Dharmateja249/Arani/commit/82508ae336de9cd4e9f34d9a42c1266ae6e7b356).
+  See the [UND-005C record](../codex-evidence/evidence-index.md#und-005c).
 
 ## Competition participation
 
@@ -43,7 +47,7 @@ unverified.
 
 | Stage | Status |
 | --- | --- |
-| Understand | Foundation and [capability inventory](codex-capability-inventory.md) published. [Participant-reported student-side experience](problem-discovery.md) documented. [Preliminary competitive comparison](competitive-analysis.md) completed from source observations verified in the planning chat and supplied to Codex. [Preliminary stakeholder analysis](stakeholder-research.md) completed and the [practical research kit](validation-plan.md#practical-research-kit-for-und-006) prepared. Target stakeholder validation, workflow verification, community demand, and originality remain open. |
+| Understand | Foundation and [capability inventory](codex-capability-inventory.md) published. [Participant-reported student-side experience](problem-discovery.md) documented. [Preliminary competitive comparison](competitive-analysis.md) completed from source observations verified in the planning chat and supplied to Codex. [Preliminary stakeholder analysis](stakeholder-research.md) completed and the [practical research kit](validation-plan.md#practical-research-kit-for-und-006) prepared. [Real-world problem research](real-world-problem-evidence.md) completed within the available source scope, with three illustrative briefs. [EXP-001](real-world-problem-evidence.md#exp-001-inventory-reconciliation-workflow-dry-run) ran successfully on fictional data. Direct stakeholder validation, community demand, and competitive originality remain unverified. |
 | Plan | Pending. Feature selection and architecture remain open. |
 | Design | Pending. |
 | Implement | Pending. |
@@ -59,7 +63,7 @@ unverified.
 | Official materials only described in participant-reported research | Stage definitions, eligibility and submission rules remain unverified. | Obtain source excerpts or inspect the official materials when available. |
 | Workshop date and cutoff unknown | Schedule compliance cannot be assessed | Record the date, time zone and official deadline before setting milestones. |
 | Signed-out repository access unverified | GitHub reports public visibility. Anonymous reviewer access has not been exercised. | Verify access as a signed-out visitor before submission. |
-| Stakeholder demand, differentiation, and impact unvalidated | The firsthand student-side account establishes personal relevance. A concrete owner need and competitive overlap remain unresolved. | Use [UND-006 field research](validation-plan.md#proposed-und-006-sequence) to test owner demand and learning value. Competitive workflow verification remains pending. |
+| Stakeholder demand, differentiation, and impact unvalidated | The firsthand student-side account establishes personal relevance. A concrete owner need and competitive overlap remain unresolved. | Use the [pilot gate](validation-plan.md#exp-001-synthetic-result-and-pilot-gate) to guide UND-007 owner and student discovery. Competitive workflow verification remains pending. |
 | Evidence Pack and runnable result incomplete | Submission deliverables remain outstanding | Collect evidence during each stage and verify the selected delivery route. |
 
 See the [assessment matrix](assessment-matrix.md) for requirement-level status.

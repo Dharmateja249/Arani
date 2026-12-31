@@ -262,3 +262,28 @@ descriptions, reconstruct the participant's prior project as a self-report,
 or use a redacted or synthetic brief for a dry run. Those methods can improve
 the next interview or test design. Target owner demand, actual use, and impact
 remain open without suitable direct evidence.
+
+## EXP-001 synthetic result and pilot gate
+
+Codex executed [EXP-001](real-world-problem-evidence.md#exp-001-inventory-reconciliation-workflow-dry-run)
+on two independent fictional inventory samples. Both matched expectations set
+before execution, four deliberately incorrect outputs were rejected, and
+repeated runs agreed byte for byte. This verifies the bounded exercise and its
+audit trail. The automated checks supply no student learning assessment or
+owner acceptance.
+
+The twelve [stakeholder needs](stakeholder-research.md#twelve-stakeholder-needs-and-research-priorities)
+retain their prior evidence status. No additional firsthand stakeholder
+interview or owner observation was supplied, and recruitment status is unknown.
+Documenting the synthetic exercise is complete independently of any real pilot.
+
+Before proposing a real pilot, obtain a current recurrence and workaround
+from a willing owner, permission for safe inputs, a bounded brief, and an
+authorized reviewer willing to agree to an acceptance criterion. Confirm
+separately that a student can explain why an academic concept fits the task
+and that a faculty member or mentor can review learning evidence where
+applicable. Establish a clear handoff, maintenance owner, and sharing limits.
+Use the existing intake templates to separate reported and observed facts.
+Keep learning, delivery, owner acceptance, actual use, and measured impact
+separate. For UND-007, first seek evidence about the real owner gate and
+student's learning or project-selection friction before choosing a pilot.
