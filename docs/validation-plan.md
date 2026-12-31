@@ -147,3 +147,118 @@ journey. A trial can stop at delivery or acceptance. Evidence of use needs
 follow-up, and measured impact also needs a baseline and a defined measurement
 period. Apply the [competitor pressure tests](competitive-analysis.md#nine-differentiation-pressure-tests)
 alongside stakeholder findings when deciding which experiment to pursue.
+
+## Practical research kit for UND-006
+
+Use the [stakeholder map and need IDs](stakeholder-research.md#twelve-stakeholder-needs-and-research-priorities)
+to decide which questions a session can answer. The initial targets remain
+**two students, two reachable problem owners, and one faculty member or mentor
+where relevant**. This small purposive sample supports discovery, concrete
+examples, and disconfirmation. It does not support statistically representative
+conclusions. Institutional or portfolio review is optional where it affects
+a decision.
+
+### Recruitment and consent
+
+**Neutral recruitment message**
+
+> I’m studying how students and organizations currently choose, scope, and
+> review practical projects. Would you be willing to describe a recent example,
+> including what worked and what was difficult? Participation is voluntary.
+> You can skip any question, and there is no need to share confidential records
+> or try a product.
+
+**Consent explanation**
+
+> I’d like to make anonymized notes about the steps and decisions you describe.
+> Please share only material you are authorized to share. I’ll ask separately
+> before recording, quoting, or sharing any artifact. You may skip questions or
+> stop. Before we start, let’s agree on who can see the notes, how long they
+> will be kept, and how to request deletion.
+
+Apply the [consent and data handling rules](#consent-and-data-handling).
+Use role codes and keep identifiable details and raw artifacts out of the
+repository. No outreach or recruitment is recorded here.
+
+### Interview guides
+
+| Group | Neutral prompts | Needs to trace |
+| --- | --- | --- |
+| Students | Walk me through the last project you considered. How did you choose it? Where did you get stuck, what did you try, and what could you show afterward? | N-01, N-02, N-03, N-09 |
+| Community and business problem owners | Show me the last time this task happened, using a safe example. Who did the work? What made the output usable? Who could approve it, and when has outside help taken more effort than doing it internally? How do you prefer to explain the task? | N-04, N-05, N-06, N-10, N-12 |
+| Faculty | Describe the last external project you assessed. What showed that the student applied a concept? What was missing? What review effort fits your current process? | N-02, N-07, N-09 |
+| Technical and domain mentors | Tell me about the last student who brought you a blocker. What did you need to see? What did you ask the student to try, and how did you know they could proceed independently? Did the task need complementary skills? | N-03, N-07, N-11 |
+| Institutional representatives | How was the last external project approved? Who handled access, data, accessibility, safeguarding, and credit? Where did those requirements affect the work? | N-08, N-10 |
+| Portfolio reviewers, optional | Recall the last project claim that changed your assessment. What evidence mattered? What would you still need to judge who did the work and what it achieved? | N-09 |
+
+### Anonymized record templates
+
+Keep raw records in the agreed private location. Use these templates to
+produce a minimal anonymized summary only where consent permits sharing.
+
+**Interview record**
+
+```text
+Record code, role, applicable consent, date or date range
+Need IDs and the hypothesis being tested
+Recent incident, trigger, steps, workaround, consequence
+Firsthand paraphrase or separately consented quote, with source
+Directly observed action or permitted artifact, if any
+Stakeholder opinion and researcher inference, in separate fields
+Supporting and contradictory evidence references
+Evidence classification, decision, remaining uncertainty, next test
+```
+
+**Problem observation record**
+
+```text
+Observation code, linked records and need IDs, consent and safe-input scope
+Trigger, representative input, workaround, expected output
+Action sequence, decision owner, information exchanged
+Observed step or narrated past step, handoff failure, owner effort
+Authorized reviewer, acceptance criterion, permitted evidence reference
+Learning, delivery, acceptance, actual use, measured impact, each separately
+Unobserved steps, alternative explanations, contradictory evidence, next test
+```
+
+### Evidence strength and contradiction procedure
+
+| Classification | What it can substantiate |
+| --- | --- |
+| Direct observation | What was seen or inspected in the specific case. An owner applying a test can substantiate the decision, while use in later work needs separate evidence. |
+| Firsthand self-report | What the participant says they experienced. Record as reported, including any uncertainty about time or outcomes. |
+| External description | What a provider, program, or other source describes. Record the source and limit the inference to that description. |
+| Researcher inference | An interpretation with its supporting records, alternative explanations, and remaining uncertainty. |
+| Untested hypothesis | A prediction with a proposed test and disconfirmation criterion. |
+
+Record stakeholder opinion separately from observed action and from your
+interpretation. For conflicting findings, keep both anonymized record codes
+under the same need ID. Note the different contexts, methods, and consent
+limits, then identify a follow-up observation that could distinguish the
+explanations. Mark the need as supported in a specific context, contradicted
+in a specific context, or still open. Keep unresolved conflicts visible.
+Link decisions to N-IDs and cite the supporting and opposing record codes.
+
+## Proposed UND-006 sequence
+
+1. Reconstruct recent student project decisions and alternatives.
+2. Identify whether the observed friction occurs during discovery, learning,
+   implementation, or presenting professional evidence.
+3. With permission, observe or reconstruct one recurring owner-side problem.
+4. Establish the existing workaround, safe inputs, expected output, and
+   authorized reviewer.
+5. Before selecting a pilot, ask the owner to confirm the brief and the
+   student to explain it independently. Compare comprehension and reviewer
+   effort with the usual process.
+6. Choose a [conditional experiment](#conditional-manual-experiments) only
+   when findings support its trigger. Pause or rescope if no owner can review
+   a bounded task safely or current methods already meet the need.
+7. Record learning, delivery, acceptance, actual use, and impact separately.
+   A discovery record can be complete before any community solution exists.
+
+If recruitment is unsuccessful, log the recruitment limitation and the
+affected need IDs. Compare public sample briefs and rubrics as external
+descriptions, reconstruct the participant's prior project as a self-report,
+or use a redacted or synthetic brief for a dry run. Those methods can improve
+the next interview or test design. Target owner demand, actual use, and impact
+remain open without suitable direct evidence.
