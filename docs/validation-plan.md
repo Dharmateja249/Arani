@@ -287,3 +287,35 @@ Use the existing intake templates to separate reported and observed facts.
 Keep learning, delivery, owner acceptance, actual use, and measured impact
 separate. For UND-007, first seek evidence about the real owner gate and
 student's learning or project-selection friction before choosing a pilot.
+
+## UND-008 measurement preparation
+
+Compare the [provisional brief-to-reviewed-contribution direction](product-differentiation.md)
+with the participant's or stakeholder's current workflow, using the same
+permitted scenario, instructions, and criteria where practical. Start with a
+manual or deterministic baseline. Use clearly labeled synthetic fixtures for
+technical checks and keep those results separate from human observations.
+Final numerical targets and budgets remain for UND-008. No measured baseline
+values or trial results are recorded here.
+
+| Dimension | Proposed method and evidence |
+| --- | --- |
+| Project discovery effectiveness | Give a student an equivalent set of briefs under the usual process and the proposed explanation. Record fit rationale, time, clarification, unsuitable selections, and later reversals. Separate a choice made in a synthetic example from an actual project decision. |
+| Academic relevance | Ask a qualified reviewer to trace one concept to a specific decision and artifact using a short rubric. Record support, corrections, and concept-to-task disagreement. Compare with the current brief and rationale. |
+| Problem brief completeness | Compare with an owner-approved reference for outcome, scope, constraints, permitted inputs, acceptance, reviewer, and maintenance. Record missing, incorrect and unresolved fields separately. |
+| Student comprehension | Ask the student to restate the outcome, boundaries, and criterion independently. Record misunderstandings and clarification rounds before any work begins. |
+| Learning-gap resolution | Record the first blocked attempt, diagnosis, intervention, and independent reattempt on a new sample. Compare with ordinary guidance or a static resource. Distinguish missing skill from lack of scope or access. |
+| Review effort | Record academic and owner review time, clarification, rework and disagreements separately. Compare how much evidence reviewers must reconstruct in each workflow. |
+| Evidence credibility | Compare a usual artifact or portfolio entry with a permitted traceable record. Ask which contribution and review claims each evaluator can substantiate and what remains unresolved. |
+| AI versus deterministic baseline performance | For each selected capability, use the same redacted or synthetic cases, reference decisions and criteria. Record both drafts, final human corrections, task completion, and time. Consider ordering effects and keep unsuccessful examples. |
+| Material errors and unsupported claims | Count missed constraints, invented facts, wrong concept links, misleading acceptance and unsupported contribution claims separately. Log the decision each error could affect. A draft with uncorrected material errors requires review or fallback. |
+| Privacy and permission integrity | Use synthetic or permitted records to check that pending consent and changed artifact versions do not bypass sharing or review gates. Test harmless embedded instructions as untrusted inputs. Record attempted and actual unauthorized action separately. |
+| Cost, latency, and fallback frequency | Record elapsed time including retry and review, per-case cost where applicable, fallback triggers and counts, and whether the fallback allowed the work to continue safely. Set budgets before comparison. |
+
+Use the [interview and observation records](#anonymized-record-templates) to
+link evidence to stakeholder need IDs. Preserve conflicting observations and
+record unclear decisions as pending. In a synthetic demo, verify behavior
+without impersonating an owner or academic reviewer. In a real evaluation,
+obtain a current problem, permitted inputs, and informed participants before
+interpreting owner acceptance or student learning. Use actual use and measured
+impact only where independently supported by follow-up evidence.

@@ -21,6 +21,9 @@
 | [UND-005C](evidence-index.md#und-005c) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Continued configuration for integrity checks, commit, publication, and remote verification. | Unverified. |
 | [UND-006A](evidence-index.md#und-006a) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits attributed case analysis, concept mapping, and comparison of validation opportunities. | Unverified. |
 | [UND-006B](evidence-index.md#und-006b) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits case synthesis, controlled experiment design and execution, and documentation verification. | Unverified. |
+| [UND-006C](evidence-index.md#und-006c) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Continued configuration for independent EXP-001 replay, integrity checks, commit, and remote verification. | Unverified. |
+| [UND-007A](evidence-index.md#und-007a) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits competitive evidence synthesis, candidate comparison, and risk analysis. | Unverified. |
+| [UND-007B](evidence-index.md#und-007b) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits attributed synthesis, documentation of evaluation methods, and integrity checks. | Unverified. |
 
 See the approved [reasoning-effort selection policy](../docs/codex-capability-inventory.md#reasoning-effort-selection-policy).
 

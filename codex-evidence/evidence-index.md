@@ -26,6 +26,9 @@ observed tool use, prerequisites and proposed lifecycle uses.
 | UND-005C | Understand | Stakeholder research and validation framework published and live ref verified. | [UND-005C](#und-005c) |
 | UND-006A | Understand | Cases, academic mappings, and three validation briefs proposed. | [UND-006A](#und-006a) |
 | UND-006B | Understand | Real-world evidence documented and synthetic EXP-001 executed. | [UND-006B](#und-006b) |
+| UND-006C | Understand | EXP-001 replayed and supporting research published. | [UND-006C](#und-006c) |
+| UND-007A | Understand | Product direction and AI alternatives analyzed in a read-only report. | [UND-007A](#und-007a) |
+| UND-007B | Understand | Provisional differentiation and UND-008 measurement preparation documented for review. | [UND-007B](#und-007b) |
 | Pending | Plan, Design, Implement, Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
 
 ## SETUP-001
@@ -734,3 +737,138 @@ wording that the sixteen UND-005C evidence and model records were aligned.
 The publication record was clarified from the verified result and the unchanged
 check passed on rerun. Neither correction changed fixtures, expectations,
 experiment logic, or outcomes.
+
+## UND-006C
+
+- **Lifecycle stage and objective** — Understand. Reproduce EXP-001 from the
+  Markdown instructions, verify the seven authorized paths, and publish one
+  fast-forward commit.
+- **Model and reasoning effort** — GPT-6.2 Sol and Medium, participant-approved.
+  Independent runtime metadata was unavailable.
+- **Codex capabilities actually used** — Cloud readiness checks, attachment
+  retrieval, shell and Git inspection, Python standard-library execution,
+  `cmp`, and `sha256sum`.
+- **Commands and outcomes** — Codex reconstructed the Markdown fixtures,
+  expected results and script outside the repository. `python3 dry_run.py`
+  exited 0 twice under Python 3.12.14, `cmp` exited 0, and checksum checks
+  passed for the reconstructed inputs, retained historical protocol, and
+  both output files. A and B passed and all four deliberate negative
+  controls were rejected. No replay failures occurred.
+  Explicit `git add --` staged one addition and six modifications.
+  After the staged-diff and ancestry checks,
+  `git commit -m 'docs: record real-world problem research and reproducible experiment'`
+  created one commit. `git push origin HEAD:refs/heads/main` exited 0 and
+  reported `82508ae..c7b15fa  HEAD -> main`. A fresh
+  `git ls-remote --exit-code origin refs/heads/main` verified the full SHA.
+- **Outputs and verification** — One addition, six modifications, no
+  deletions. Local work was clean. Eight protected checksums matched.
+  The verifier resolved 166 internal links and anchors, preserved six
+  requirements and five weights totaling 100, and aligned nineteen
+  evidence and model records. The published experiment document matched the
+  replayed file. Historical documentation corrections remained recorded.
+- **Human decisions** — The participant authorized publication after replay
+  and integrity checks passed.
+- **Subsequent planning-chat verification** — According to the participant,
+  the separate planning chat confirmed GitHub main, the exact parent, the
+  one-commit comparison, the seven paths, and the published fixture,
+  expectations, script and instructions. Its independent replay is recorded
+  under UND-007A.
+- **Limitations** — EXP-001 was synthetic. No owners, students, mentors, or
+  faculty reviewers participated.
+- **Session reference** — Unavailable.
+- **Git commit reference** — [Published c7b15fa1af4309089958f6e4c2726a78aef54464](https://github.com/Dharmateja249/Arani/commit/c7b15fa1af4309089958f6e4c2726a78aef54464).
+  Parent `82508ae336de9cd4e9f34d9a42c1266ae6e7b356`.
+
+## UND-007A
+
+- **Lifecycle stage and objective** — Understand. Synthesize evidence,
+  assess competitive overlap, compare product directions and AI alternatives,
+  and propose a candidate workflow.
+- **Model and reasoning effort** — GPT-6.2 Sol and Medium, participant-approved.
+  Independent runtime metadata was unavailable.
+- **Codex capabilities actually used** — Cloud readiness and status,
+  attachment retrieval, shell reads, and read-only Git inspection.
+- **Commands and outcomes** — Used `cat` for the brief and tracked documents,
+  `rg` for research headings and references, and `pwd -P`, `git rev-parse`,
+  `git remote get-url --all origin`, `git branch --show-current`, `git status`,
+  `git log -1`, `git diff-tree`, `git ls-files`, and
+  `git ls-remote --symref --exit-code origin HEAD refs/heads/main`.
+  Local work and live main matched the published baseline. Final status was clean.
+- **Outputs** — Read-only report covering three directions, a narrower
+  recommended combination, nine AI comparisons, an evidence model and
+  proposed UND-008 measures.
+- **Planning-chat EXP-001 replay supplied by the participant** — In a
+  separate temporary environment, the planning chat reconstructed the
+  published exercise and ran it twice under Python 3.13.5. Both executions
+  exited 0. A returned 10 rows, 3 records and 5 exception groups. B returned
+  6 rows, 2 records and 2 exception groups. All four deliberate negative
+  controls were rejected. Both outputs were byte-identical, with SHA-256
+  `8dd8ca834406dc265565ee30f9cd6900eeca8d5879fd978a52d2e9f9ec78dffa`,
+  matching the published output hash.
+  The reconstructed fixtures.json hash was
+  `7c6b57969dc644bd221300ffb9b36ac04f73841cefe01b48a40cc89ed4d519b0`.
+  The reconstructed expected.json hash was
+  `cb20c395ff58c24b9f3db22906ee892a7bbb03f4bc4a3747d00407a657a88b19`.
+  Both hashes differ from the historical inputs. The cause was not established
+  and the original protocol file was unavailable there. This replay establishes
+  matching output bytes. Historical input byte equality was not established.
+  The replay was performed by the planning chat, separate from Codex execution.
+- **Human decisions** — The participant supplied competitor observations
+  and requested read-only analysis.
+- **Limitations** — Codex opened no competitor pages and ran no experiment
+  during UND-007A. No new stakeholder evidence was supplied.
+- **Session reference** — Unavailable.
+- **Git commit reference** — Inspected `c7b15fa1af4309089958f6e4c2726a78aef54464`.
+  No UND-007A artifact commit.
+
+## UND-007B
+
+- **Lifecycle stage and objective** — Understand. Document the accepted
+  provisional direction, nine AI comparisons, trust boundaries, and
+  UND-008 measurement methods in seven approved Markdown paths.
+- **Model and reasoning effort** — GPT-6.2 Sol and Medium, participant-approved
+  for attributed synthesis and coordinated verification. Independent runtime
+  metadata was unavailable.
+- **Codex capabilities actually used** — Cloud readiness and status checks,
+  attachment retrieval, shell and Git inspection, Markdown edits, and Python
+  standard-library verification.
+- **Commands actually executed** — Read the attachment with `cat`. Repository
+  preflight used `pwd -P`, `git rev-parse`, `git remote get-url`,
+  `git branch --show-current`, `git status`,
+  `git ls-remote --symref --exit-code origin HEAD refs/heads/main`,
+  `git log -1`, `sha256sum`, `git ls-files`, and `cat`.
+  Used `rg` to locate authorized update points. Wrote Markdown with shell
+  heredocs and updated scoped passages with inline `python3`.
+- **Outputs and artifacts** — Added [product differentiation](../docs/product-differentiation.md).
+  Updated [validation plan](../docs/validation-plan.md),
+  [project status](../docs/project-status.md), [assessment matrix](../docs/assessment-matrix.md),
+  [decision log](../docs/decision-log.md), this index and the
+  [model-selection log](model-selection-log.md).
+- **Preflight verification** — The expected checkout, origin, work branch,
+  HEAD and live main matched. The tree started clean. Recorded checksums
+  for all nine tracked files outside the approved change set.
+- **Human decisions and supplied observations** — The participant authorized
+  documentation of the provisional direction and supplied the 2026-12-31
+  planning-chat source recheck and separate EXP-001 execution report.
+  Commit and publication approval were reserved.
+- **Limitations** — UND-007B did not browse the sources or replay EXP-001.
+  Profiling, recommendations, AI and trust boundaries describe candidate
+  behavior only. Stakeholder demand, learning outcomes, owner acceptance,
+  actual adoption, impact, and originality remain unverified. Feature, model,
+  stack and architecture decisions remain open.
+- **Session reference** — Unavailable.
+- **Git commit reference** — Inspected `c7b15fa1af4309089958f6e4c2726a78aef54464`.
+  UND-007B edits are uncommitted.
+
+### UND-007B verification
+
+| Actual command or check | Observed result |
+| --- | --- |
+| `git ls-remote --symref --exit-code origin HEAD refs/heads/main`, local HEAD and status checks | Local work and live main stayed at c7b15fa1af4309089958f6e4c2726a78aef54464. Exactly one addition and six modifications, all Markdown. No deletions. |
+| `git diff --exit-code HEAD --` on protected files and `sha256sum` | All nine protected checksums matched preflight, including the competition guidelines and published EXP-001 document. |
+| Inline `python3` verifier | Resolved 197 internal links and anchors. Verified six requirement definitions, five rubric weights totaling 100, twenty-two aligned evidence and model records, three product directions and the narrow combination, nine AI capability comparisons, all twelve need IDs, review and consent boundaries, source and replay provenance, and eleven proposed UND-008 measures. |
+| `git diff --stat HEAD`, `git diff --check HEAD`, `git diff HEAD --`, and `git diff --no-index` and `--check` for the new file | Reviewed the complete tracked and untracked diffs. No whitespace diagnostics, application code, or dependency changes. Common credential, contact-detail, and placeholder scans found no matches. |
+
+The first AI-table verification counted the Markdown separator as a data
+row. Restricting the verifier to rows with capability names resolved the
+assertion without changing the document. The corrected checks passed.
