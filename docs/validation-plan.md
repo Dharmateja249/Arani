@@ -364,3 +364,14 @@ to estimate timebox, latency and fallback tests. Seek approval before any
 external spend. Use the [planning gates](feasibility-and-risk-analysis.md#planning-decision-gates-and-und-010-handoff)
 to distinguish synthetic technical exercises from owner, reviewer and student
 participation. No cases were prepared, scored or piloted in UND-009A.
+
+## Understand exit handoff for validation
+
+The [exit review](understand-stage-review.md#evaluation-readiness) consolidates
+objective-to-need traceability and separates technical acceptance checks,
+human evaluation and competition evidence. Plan can select applicable metrics
+and reference owners after confirming capacity, permissions and review
+availability. Use curated fictional inputs for the demo and retain the
+separate [genuine pilot gate](understand-stage-review.md#security-and-data-readiness).
+Keep all applicable hard invariants unchanged. Dataset construction,
+benchmarking, live AI calls and stakeholder trials remain pending.

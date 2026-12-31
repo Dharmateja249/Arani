@@ -33,6 +33,8 @@ observed tool use, prerequisites and proposed lifecycle uses.
 | UND-008A | Understand | Objectives, metrics, evaluation design and provisional gates documented. | [UND-008A](#und-008a) |
 | UND-008B | Understand | Objectives and evaluation documentation published and verified. | [UND-008B](#und-008b) |
 | UND-009A | Understand | Feasibility, workload, cost and risk proposals documented for participant review. | [UND-009A](#und-009a) |
+| UND-009B | Understand | Feasibility and risk documentation published and verified. | [UND-009B](#und-009b) |
+| UND-010A | Understand | Exit assessment and provisional Plan handoff documented for review. | [UND-010A](#und-010a) |
 | Pending | Plan, Design, Implement, Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
 
 ## SETUP-001
@@ -1055,3 +1057,110 @@ draft used ranges in some rows and lacked standalone references to all ten
 objectives. Added an explicit objective crosswalk and reran the checks
 successfully. The checks establish documentation integrity. Proposed
 engineering tests, performance, costs and human outcomes remain pending.
+
+## UND-009B
+
+- **Stage and objective** — Understand. Verify and publish the seven approved
+  feasibility and risk documentation changes.
+- **Model and effort** — GPT-6.2 Sol and Medium, participant-approved.
+  Independent runtime metadata unavailable.
+- **Capabilities used** — Attachment retrieval, shell, Git, SHA-256 checks
+  and Python standard-library document verification.
+- **Reported commands and outcomes** — Explicit staging, complete cached
+  diff and whitespace review, and one commit with the subject
+  `docs: establish feasibility constraints and risk analysis`. Pre-push
+  ref, ancestry and commit count checks passed. The first
+  `git push origin HEAD:refs/heads/main` failed with HTTP 503. A fresh
+  `git ls-remote --exit-code origin refs/heads/main` still showed the approved
+  parent. Ancestry and count were rechecked before the same non-forced push
+  succeeded with `4c309af..cd04f5e  HEAD -> main`. A fresh remote query
+  confirmed the new SHA. The underlying cause of the HTTP response is unknown.
+- **Reported verification** — Clean work branch, one addition and six
+  modifications, zero deletions, 253 resolved links and anchors, six
+  competition requirements, five weights totaling 100, twenty-six aligned
+  evidence and model records and eleven unchanged protected checksums.
+- **Reported verifier corrections** — UND-009A initially failed the objective
+  ID check because range notation left some IDs without standalone labels.
+  UND-009A added the explicit crosswalk and reran verification. UND-009B
+  initially misread the crosswalk's punctuation and paragraph position.
+  Both assertions were corrected in the verifier, retaining all ten exact
+  labels and requiring no documentation changes.
+- **Separate planning-chat recheck supplied by the participant** — Verified
+  live main, exact commit parent and subject, one-commit comparison, seven
+  authorized paths, relevant sections of the seven documents, existing
+  AGENTS.md and competition guidelines. The planning chat did not rerun the
+  local verifier.
+- **Human decision and limitations** — Authorized one commit and non-forced
+  fast-forward after verification. Proposal thresholds, field outcomes and
+  organizer requirements remained open. Session reference unavailable.
+- **Git commit reference** — [Published cd04f5ef2dcd5ce7441b1350d6733414c3cf6c0b](https://github.com/Dharmateja249/Arani/commit/cd04f5ef2dcd5ce7441b1350d6733414c3cf6c0b).
+  Parent `4c309afb4b51d2e5d84820a6329210804032719b`.
+
+## UND-010A
+
+- **Stage and objective** — Understand. Review UND-001 through UND-009 and
+  consolidate findings, decision gates and a provisional Plan handoff.
+- **Model and effort** — GPT-6.2 Sol and Medium, participant-approved.
+  Independent runtime metadata unavailable. Settings were not changed.
+- **Capabilities used** — Environment readiness, attachment retrieval,
+  shell and Git inspection, Markdown editing, SHA-256 recording and
+  standard-library Python document verification.
+- **Commands and initial results** — Used `cat`, `rg`, `sed`, `git log`,
+  `git remote get-url origin`, `git branch --show-current`,
+  `git status --short --ignored`, `git rev-parse HEAD`,
+  `git ls-remote --exit-code origin refs/heads/main`, `git show -s`,
+  `git diff-tree`, `git ls-files` and `sha256sum`. Confirmed a clean work
+  branch and the approved local and live baseline, inspected earlier
+  publications, and captured protected checksums. Wrote Markdown through
+  shell heredocs and inline `python3`.
+- **Artifacts** — Added [Understand-stage review](../docs/understand-stage-review.md).
+  Updated [validation plan](../docs/validation-plan.md),
+  [project status](../docs/project-status.md), [assessment matrix](../docs/assessment-matrix.md),
+  [decision log](../docs/decision-log.md), this index and the
+  [model-selection log](model-selection-log.md).
+- **Human decision and supplied sources** — The participant authorized seven
+  documentation paths and supplied the UND-009B publication recheck and
+  2026-12-31 [planning-chat source findings](../docs/understand-stage-review.md#planning-chat-source-checks).
+  Codex did not open those external sources or replay EXP-001. Historical
+  indexed attribution and retrieval failures remain in their original records.
+- **Limitations** — Recommends provisional Plan after participant approval.
+  Actual capacity, owner demand, reviewer availability, source rights,
+  eligibility, exact cutoff, submission format and signed-out access remain
+  open. No evaluation dataset, application test, benchmark, live model call,
+  stakeholder outreach, formal Plan work or pilot occurred.
+- **Session and revision** — Session reference unavailable. Inspected
+  `cd04f5ef2dcd5ce7441b1350d6733414c3cf6c0b`. UND-010A is uncommitted.
+
+### UND-010A verification
+
+| Actual commands or check | Observed result |
+| --- | --- |
+| `git status --short --ignored`, `git diff HEAD`, `git diff --no-index -- /dev/null docs/understand-stage-review.md` | Tracked and untracked diffs reviewed. Exactly one Markdown addition and six modifications. Zero deletions, staged files, ignored files, application files or dependency changes. |
+| `git diff --check HEAD` and `git diff --no-index --check -- /dev/null docs/understand-stage-review.md` | No whitespace diagnostics. The no-index check returned 1 for the expected new-file difference. |
+| Inline `python3` verifier and protected hash comparison | Resolved 300 dynamically discovered internal links and anchors. Verified twelve protected checksums, nine workstreams, ten objective-to-need mappings covering all twelve needs, six strict invariants, sixteen measures, nine AI baselines, eleven dimensions, seven budget groups, twelve risk gates, source provenance and historical record preservation. Six requirements and five weights totaling 100 were preserved and twenty-eight evidence and model records aligned. Changed content matched no common credential, contact-detail or draft-placeholder patterns. |
+| `git rev-parse HEAD` and `git ls-remote --exit-code origin refs/heads/main` | Local work and live main remained at the UND-009B publication. No commit or push in UND-010A. |
+
+No required UND-010A documentation check failed. Prior failure and retry
+evidence remains recorded against the tasks where it occurred.
+
+### UND-010B provenance clarification
+
+The participant supplied the latest 2026-12-31 planning-chat source check.
+The [source table](../docs/understand-stage-review.md#planning-chat-source-checks)
+records direct retrieval of the campaign, activation guide (page images 4
+and 5), Purdue EPICS grading, both Riipen pages, Practera features, and the
+Wadali survey. The supplied final form was inaccessible. The Purdue EPICS
+consortium article was also directly retrieved in this latest check. Its
+UT Dallas section describes a 2018 three-database consolidation for
+Trusted World and a subsequent inventory management web app for resources
+and constituent orders. This confirms the institution's historical account.
+Current need, owner consent, deployment, use and independent impact
+measurements remain unverified.
+
+Earlier source and execution verification claims without independently
+inspectable records remain attributed historical planning-chat reports.
+This clarification preserves the earlier Purdue access failures and
+indexed-source attribution. The latest planning-chat check performed no
+fresh EXP-001 execution. Codex did not browse or rerun EXP-001 in UND-010B.
+The [UND-006B experiment](#und-006b) and [UND-006C replay](#und-006c) retain
+their separate Codex commands, results and limitations.

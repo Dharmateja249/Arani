@@ -47,23 +47,33 @@ evaluate their impact.
   UND-009A preflight local work and live main matched
   [4c309afb4b51d2e5d84820a6329210804032719b](https://github.com/Dharmateja249/Arani/commit/4c309afb4b51d2e5d84820a6329210804032719b).
   See the [UND-008B record](../codex-evidence/evidence-index.md#und-008b).
+- UND-009B published the feasibility and risk analysis. UND-010A preflight
+  confirmed local work and live main at
+  [cd04f5ef2dcd5ce7441b1350d6733414c3cf6c0b](https://github.com/Dharmateja249/Arani/commit/cd04f5ef2dcd5ce7441b1350d6733414c3cf6c0b).
+  See the [UND-009B publication record](../codex-evidence/evidence-index.md#und-009b).
 
 ## Competition participation
 
 The participant reports that organizers reviewed their profile before issuing
 a workshop invitation. This records participant-reported screening and
-invitation. The participant supplied the planning chat's 2026-12-31
-[campaign and activation-guide findings](feasibility-and-risk-analysis.md#competition-source-update).
-The public FAQ describes an experience requirement. Individual eligibility,
-personalized cutoff, detailed lifecycle and submission requirements remain
-unverified.
+invitation. The latest [2026-12-31 planning-chat check](understand-stage-review.md#planning-chat-source-checks)
+directly retrieved the campaign and activation guide and reported the
+public FAQ's experience requirement. The supplied form remained
+inaccessible. Individual eligibility, personalized cutoff, detailed
+lifecycle and submission requirements remain unverified.
+
+The same planning-chat check directly retrieved the Purdue EPICS consortium
+article and confirmed the institution-reported Trusted World precedent.
+Earlier access limitations and planning-chat claims without independently
+inspectable records remain attributed historical reports. That check did
+not repeat EXP-001. The Codex experiment results remain separate.
 
 ## Lifecycle status
 
 | Stage | Status |
 | --- | --- |
-| Understand | Foundation and [capability inventory](codex-capability-inventory.md) published. [Participant-reported student-side experience](problem-discovery.md) documented. [Preliminary competitive comparison](competitive-analysis.md) completed from source observations verified in the planning chat and supplied to Codex. [Preliminary stakeholder analysis](stakeholder-research.md) completed and the [practical research kit](validation-plan.md#practical-research-kit-for-und-006) prepared. [Real-world problem research](real-world-problem-evidence.md) completed within the available source scope, with three illustrative briefs. [EXP-001](real-world-problem-evidence.md#exp-001-inventory-reconciliation-workflow-dry-run) ran successfully on fictional data. [Product differentiation](product-differentiation.md) and AI tradeoffs are documented for provisional planning. Direct stakeholder validation, community demand, and competitive originality remain unverified. |
-| Plan | Provisional direction documented for review. [Objectives, evaluation, and candidate acceptance criteria](objectives-and-success-metrics.md) documented. Benchmarks and field outcomes are pending. [UND-009A feasibility and risks](feasibility-and-risk-analysis.md) are documented for review. UND-010 should review the timebox, source and reviewer dependencies, safety priorities and provisional scope before formal planning. Feature and architecture selection remain open. |
+| Understand | Foundation and [capability inventory](codex-capability-inventory.md) published. [Participant-reported student-side experience](problem-discovery.md) documented. [Preliminary competitive comparison](competitive-analysis.md) based on historical source reports supplied by the planning chat. [Preliminary stakeholder analysis](stakeholder-research.md) completed and the [practical research kit](validation-plan.md#practical-research-kit-for-und-006) prepared. [Real-world problem research](real-world-problem-evidence.md) completed within the available source scope, with three illustrative briefs. [EXP-001](real-world-problem-evidence.md#exp-001-inventory-reconciliation-workflow-dry-run) ran successfully on fictional data. [Product differentiation](product-differentiation.md) and AI tradeoffs are documented for provisional planning. Direct stakeholder validation, community demand, and competitive originality remain unverified. |
+| Plan | Provisional direction documented for review. [Objectives, evaluation, and candidate acceptance criteria](objectives-and-success-metrics.md) documented. Benchmarks and field outcomes are pending. [UND-009A feasibility and risks](feasibility-and-risk-analysis.md) are documented for review. [UND-010A exit review](understand-stage-review.md#understand-exit-and-plan-workstreams) recommends provisional Plan after participant approval. Capacity, source and reviewer dependencies, safety and official submission checks remain open. Formal Plan, feature and architecture selection have yet to begin. |
 | Design | Pending. |
 | Implement | Pending. |
 | Test | Pending. No application exists. |
@@ -75,7 +85,7 @@ unverified.
 
 | Item | Consequence | Resolution |
 | --- | --- | --- |
-| Campaign and activation guide findings supplied from a separate planning-chat check; form retrieval failed | Full stage definitions, rubric, individual eligibility and final submission rules remain unverified. | Obtain workshop materials, required form fields and participant-specific organizer confirmation. |
+| Latest campaign and activation guide findings supplied by the planning chat, with the form still inaccessible | Full stage definitions, rubric, individual eligibility and final submission rules remain unverified. | Obtain workshop materials, required form fields and participant-specific organizer confirmation. |
 | Workshop date and cutoff unknown | Schedule compliance cannot be assessed | Record the date, time zone and official deadline before setting milestones. |
 | Signed-out repository access unverified | GitHub reports public visibility. Anonymous reviewer access has not been exercised. | Verify access as a signed-out visitor before submission. |
 | Stakeholder demand, differentiation, and impact unvalidated | The firsthand student-side account establishes personal relevance. A concrete owner need and competitive overlap remain unresolved. | Use the [pilot gate](validation-plan.md#exp-001-synthetic-result-and-pilot-gate) to guide future owner and student discovery. Competitive workflow verification remains pending. |
