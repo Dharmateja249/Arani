@@ -43,12 +43,19 @@ evaluate their impact.
   justification. At UND-008A preflight local work and live main matched
   [39a40c7c97081c800503e53429ae3468a610a76f](https://github.com/Dharmateja249/Arani/commit/39a40c7c97081c800503e53429ae3468a610a76f).
   See the [UND-007C record](../codex-evidence/evidence-index.md#und-007c).
+- UND-008B published the objectives and evaluation acceptance criteria. At
+  UND-009A preflight local work and live main matched
+  [4c309afb4b51d2e5d84820a6329210804032719b](https://github.com/Dharmateja249/Arani/commit/4c309afb4b51d2e5d84820a6329210804032719b).
+  See the [UND-008B record](../codex-evidence/evidence-index.md#und-008b).
 
 ## Competition participation
 
 The participant reports that organizers reviewed their profile before issuing
 a workshop invitation. This records participant-reported screening and
-invitation. Final eligibility and official submission requirements remain
+invitation. The participant supplied the planning chat's 2026-12-31
+[campaign and activation-guide findings](feasibility-and-risk-analysis.md#competition-source-update).
+The public FAQ describes an experience requirement. Individual eligibility,
+personalized cutoff, detailed lifecycle and submission requirements remain
 unverified.
 
 ## Lifecycle status
@@ -56,7 +63,7 @@ unverified.
 | Stage | Status |
 | --- | --- |
 | Understand | Foundation and [capability inventory](codex-capability-inventory.md) published. [Participant-reported student-side experience](problem-discovery.md) documented. [Preliminary competitive comparison](competitive-analysis.md) completed from source observations verified in the planning chat and supplied to Codex. [Preliminary stakeholder analysis](stakeholder-research.md) completed and the [practical research kit](validation-plan.md#practical-research-kit-for-und-006) prepared. [Real-world problem research](real-world-problem-evidence.md) completed within the available source scope, with three illustrative briefs. [EXP-001](real-world-problem-evidence.md#exp-001-inventory-reconciliation-workflow-dry-run) ran successfully on fictional data. [Product differentiation](product-differentiation.md) and AI tradeoffs are documented for provisional planning. Direct stakeholder validation, community demand, and competitive originality remain unverified. |
-| Plan | Provisional direction documented for review. [Objectives, evaluation, and candidate acceptance criteria](objectives-and-success-metrics.md) documented. Benchmarks and field outcomes are pending. UND-009 feasibility review, formal planning, feature selection, and architecture remain open. |
+| Plan | Provisional direction documented for review. [Objectives, evaluation, and candidate acceptance criteria](objectives-and-success-metrics.md) documented. Benchmarks and field outcomes are pending. [UND-009A feasibility and risks](feasibility-and-risk-analysis.md) are documented for review. UND-010 should review the timebox, source and reviewer dependencies, safety priorities and provisional scope before formal planning. Feature and architecture selection remain open. |
 | Design | Pending. |
 | Implement | Pending. |
 | Test | Pending. No application exists. |
@@ -68,10 +75,11 @@ unverified.
 
 | Item | Consequence | Resolution |
 | --- | --- | --- |
-| Official materials only described in participant-reported research | Stage definitions, eligibility and submission rules remain unverified. | Obtain source excerpts or inspect the official materials when available. |
+| Campaign and activation guide findings supplied from a separate planning-chat check; form retrieval failed | Full stage definitions, rubric, individual eligibility and final submission rules remain unverified. | Obtain workshop materials, required form fields and participant-specific organizer confirmation. |
 | Workshop date and cutoff unknown | Schedule compliance cannot be assessed | Record the date, time zone and official deadline before setting milestones. |
 | Signed-out repository access unverified | GitHub reports public visibility. Anonymous reviewer access has not been exercised. | Verify access as a signed-out visitor before submission. |
-| Stakeholder demand, differentiation, and impact unvalidated | The firsthand student-side account establishes personal relevance. A concrete owner need and competitive overlap remain unresolved. | Use the [pilot gate](validation-plan.md#exp-001-synthetic-result-and-pilot-gate) to guide UND-007 owner and student discovery. Competitive workflow verification remains pending. |
+| Stakeholder demand, differentiation, and impact unvalidated | The firsthand student-side account establishes personal relevance. A concrete owner need and competitive overlap remain unresolved. | Use the [pilot gate](validation-plan.md#exp-001-synthetic-result-and-pilot-gate) to guide future owner and student discovery. Competitive workflow verification remains pending. |
+| Reviewer, developer and budget capacity unconfirmed | Affects evaluation coverage and release scope. | Check the [planning gates](feasibility-and-risk-analysis.md#planning-decision-gates-and-und-010-handoff) in UND-010 and keep a separate genuine-pilot gate. |
 | Evidence Pack and runnable result incomplete | Submission deliverables remain outstanding | Collect evidence during each stage and verify the selected delivery route. |
 
 See the [assessment matrix](assessment-matrix.md) for requirement-level status.

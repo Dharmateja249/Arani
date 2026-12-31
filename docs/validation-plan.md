@@ -324,7 +324,8 @@ impact only where independently supported by follow-up evidence.
 
 Use the [objectives and metric definitions](objectives-and-success-metrics.md)
 as the proposed evaluation contract. Thresholds and resource budgets remain
-provisional pending [UND-009 feasibility review](objectives-and-success-metrics.md#decision-gates-and-und-009-handoff).
+provisional. See [UND-009A feasibility review](feasibility-and-risk-analysis.md#evaluation-feasibility)
+for coverage, reviewer-effort and reference gaps.
 This sequence records planned work. No new evaluation or stakeholder
 session has been run.
 
@@ -346,3 +347,20 @@ session has been run.
 6. Record learning, delivery, academic assessment, owner acceptance, actual
    adoption and measured impact separately. Tie each actual result or pending
    status to the decision it can support.
+
+## UND-009A feasibility gates for evaluation
+
+Before preparing cases, map each planned family to its applicable metrics
+and independent decisions. Preserve the 12 development and 24 held-out
+proposal, keeping variants together and hard-invariant suites separate.
+Prioritize one bounded comparison, independent reference quality and
+strict hard constraints. Report insufficient denominators or reviewer
+availability as pending. Keep ≥90% brief precision and recall as provisional
+draft bars with explicit denominators, and preserve all known hard
+constraints or flag them as unresolved.
+
+Use the [workload and resource proposals](feasibility-and-risk-analysis.md#workload-and-performance-budgets)
+to estimate timebox, latency and fallback tests. Seek approval before any
+external spend. Use the [planning gates](feasibility-and-risk-analysis.md#planning-decision-gates-and-und-010-handoff)
+to distinguish synthetic technical exercises from owner, reviewer and student
+participation. No cases were prepared, scored or piloted in UND-009A.

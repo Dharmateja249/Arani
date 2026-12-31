@@ -31,6 +31,8 @@ observed tool use, prerequisites and proposed lifecycle uses.
 | UND-007B | Understand | Provisional differentiation and UND-008 measurement preparation documented for review. | [UND-007B](#und-007b) |
 | UND-007C | Understand | Product direction and AI justification published and live ref verified. | [UND-007C](#und-007c) |
 | UND-008A | Understand | Objectives, metrics, evaluation design and provisional gates documented. | [UND-008A](#und-008a) |
+| UND-008B | Understand | Objectives and evaluation documentation published and verified. | [UND-008B](#und-008b) |
+| UND-009A | Understand | Feasibility, workload, cost and risk proposals documented for participant review. | [UND-009A](#und-009a) |
 | Pending | Plan, Design, Implement, Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
 
 ## SETUP-001
@@ -963,3 +965,93 @@ verifier was corrected to parse the IDs at the start of those rows and still
 require the complete ordered sets. No document edits were needed to pass
 that assertion. These checks verified documentation, with proposed evaluations
 still pending.
+
+## UND-008B
+
+- **Lifecycle stage and objective** — Understand. Verify, commit and publish
+  the seven authorized objectives and evaluation documents.
+- **Model and effort** — GPT-6.2 Sol and Medium, participant-approved.
+  Runtime metadata was unavailable.
+- **Capabilities and commands reported by Codex** — Shell and Git inspection,
+  SHA-256 comparison and Python documentation checks. Explicit staging,
+  staged diff review and local commit were followed by a live ref and
+  fast-forward check. `git push origin HEAD:refs/heads/main` succeeded and
+  reported `39a40c7..4c309af  HEAD -> main`. A fresh
+  `git ls-remote --exit-code origin refs/heads/main` independently returned
+  the approved new revision.
+- **Reported verification** — Clean local work branch, one addition and six
+  modifications, 222 discovered internal links and anchors resolved, six
+  competition requirements preserved, five rubric weights totaling 100,
+  twenty-four aligned evidence and model records and ten unchanged protected
+  checksums. No application or dependency changes.
+- **Reported verification issues** — Historical UND-008A metric-ID parser
+  required a separator immediately after an ID though rows had labels.
+  UND-008B encountered two overly literal wording assertions on family
+  grouping and learning/review labels. The first post-push check read the
+  remote ref then stopped because a shell variable was unset. Corrected checks
+  passed without document edits or a second push.
+- **Separate planning-chat recheck, supplied by the participant** — Verified
+  live GitHub main, exact parent and message, one-commit comparison, seven
+  authorized paths and relevant sections of all seven documents. The planning
+  chat did not rerun the local verifier. This records the supplied historical
+  recheck.
+- **Human decision** — The participant authorized one commit and a non-forced
+  fast-forward upon successful checks.
+- **Limitations and session** — Evaluation, workload and field outcomes
+  remained pending. Session reference unavailable.
+- **Git commit reference** — [Published 4c309afb4b51d2e5d84820a6329210804032719b](https://github.com/Dharmateja249/Arani/commit/4c309afb4b51d2e5d84820a6329210804032719b),
+  parent `39a40c7c97081c800503e53429ae3468a610a76f`,
+  subject `docs: establish objectives and evaluation acceptance criteria`.
+
+## UND-009A
+
+- **Lifecycle stage and objective** — Understand. Assess feasibility for a
+  solo developer within seven authorized Markdown paths and prepare UND-010.
+- **Model and effort** — GPT-6.2 Sol and Medium, participant-approved for
+  synthesis, budgeting, risk analysis and verification. Independent runtime
+  metadata unavailable. No configuration changes made.
+- **Capabilities used** — Attachment retrieval, shell and Git inspection,
+  Markdown edits, SHA-256 recording and Python standard-library verification.
+- **Commands and preflight** — Read the attached brief and repository
+  documentation using `cat`, `sed` and `rg`. In `/workspace/Arani`, used
+  `pwd`, `git remote get-url origin`, `git branch --show-current`,
+  `git rev-parse HEAD`, `git status --short --ignored`,
+  `git ls-remote --exit-code origin refs/heads/main`, `git ls-files`,
+  `sha256sum`, `git show -s` and `git diff-tree`. Verified the expected
+  GitHub origin, clean work branch, baseline and its parent, subject and
+  seven-file publication scope. Captured eleven protected path hashes.
+  Wrote Markdown using shell heredocs and inline `python3` edits.
+- **Artifacts** — Added [feasibility and risk analysis](../docs/feasibility-and-risk-analysis.md).
+  Updated the [validation plan](../docs/validation-plan.md),
+  [project status](../docs/project-status.md), [assessment matrix](../docs/assessment-matrix.md),
+  [decision log](../docs/decision-log.md), this index and the
+  [model-selection log](model-selection-log.md).
+- **Human decisions and supplied evidence** — The participant approved this
+  documentation scope and supplied the separate UND-008B recheck and the
+  planning chat's 2026-12-31 [competition source observations](../docs/feasibility-and-risk-analysis.md#competition-source-update).
+  The campaign and PDF were retrieved there. Form retrieval failed. The PDF page 4
+  activation step and page 5 solo project wording do not settle final
+  submission requirements. Historical proxy failures and prior planning-chat
+  source and replay reports remain as recorded.
+- **Limitations** — Feasibility and budget assumptions require participant
+  review. No dataset, live AI calls, benchmarks, application tests, new
+  stakeholder research or EXP-001 replay. Official lifecycle, deadline,
+  submission format, individual eligibility and signed-out access remain open.
+- **Session and Git reference** — Session reference unavailable.
+  Inspected `4c309afb4b51d2e5d84820a6329210804032719b`. The UND-009A
+  changes are uncommitted.
+
+### UND-009A verification
+
+| Actual command or check | Observed result |
+| --- | --- |
+| `git diff HEAD --`, `git diff --no-index -- /dev/null docs/feasibility-and-risk-analysis.md`, and scope checks | Reviewed tracked and untracked diffs. Six modified Markdown documents and one untracked Markdown addition, zero deletions. No staged or ignored files. |
+| `git diff --check HEAD` and `git diff --no-index --check -- /dev/null docs/feasibility-and-risk-analysis.md` | No whitespace diagnostics. The no-index check returned 1 because the new file differs from the empty comparison. |
+| Inline `python3` verifier | Resolved 253 discovered internal links and anchors. Checked eleven protected SHA-256s, C1–C6, five preserved rubric weights totaling 100, 26 aligned evidence and model records, 12 stable risks, 12 needs, nine AI baselines, 11 measurement dimensions, 10 objectives, six invariants, 16 measures and seven budget groups. Changed content matched no common secret, contact-detail or draft-placeholder pattern. |
+| `git rev-parse HEAD` and `git ls-remote --exit-code origin refs/heads/main` | HEAD and live main remained at the UND-008B publication. Work remains the local branch. |
+
+The first content verifier stopped on the objective ID set. The original
+draft used ranges in some rows and lacked standalone references to all ten
+objectives. Added an explicit objective crosswalk and reran the checks
+successfully. The checks establish documentation integrity. Proposed
+engineering tests, performance, costs and human outcomes remain pending.
