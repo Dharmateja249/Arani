@@ -455,3 +455,22 @@ concurrency evidence. Keep the exact 39 acceptance scenarios and their
 published dispositions. Plan accessible UI verification with keyboard and
 relevant assistive technology. Application behavior and proposed proofs
 remain pending.
+
+## Domain and security verification handoff
+
+The [proposed database and security design](domain-database-and-security-design.md)
+adds fixture boundaries, exact version lineage, session and role revocation,
+independent review bases, duplicate protection and query-time private evidence.
+Retain the published 39 acceptance cases, CL-01–CL-07 and six original hard
+suites. Record initial authorization, state and database versions, attempted
+action, visible output, actual durable effects and forbidden effects for each
+case when later approved. Verify policy denials separately from an exposed
+browser or API path. An absent sharing route has no end-to-end result.
+
+Later PostgreSQL verification should use separate sessions and connections
+for duplicate/version conflicts, revocation before and after competing
+mutations, independent reviewers, reset isolation and recovery. Include exact
+receipt-parent and track-basis assertions and fail-closed restoration of
+authority. A SQLite rehearsal cannot establish PostgreSQL lock behavior.
+DES-002A ran only source and documentation verification. Application tests
+and database or UI results are pending.

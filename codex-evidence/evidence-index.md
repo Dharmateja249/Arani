@@ -48,6 +48,8 @@ observed tool use, prerequisites and proposed lifecycle uses.
 | PLN-005B | Plan | Final Plan review and Design handoff published and verified. | [PLN-005B](#pln-005b) |
 | DES-001A | Design | Architecture and stack evaluated for participant review. | [DES-001A](#des-001a) |
 | DES-001A-R1 | Design | Participant-selected stack and revised architecture documented for review. | [DES-001A-R1](#des-001a-r1) |
+| DES-001B | Design | Architecture and selected stack published by verified fast-forward. | [DES-001B](#des-001b) |
+| DES-002A | Design | Domain, PostgreSQL and security design proposed for review. | [DES-002A](#des-002a) |
 | Pending | Implement, Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
 
 ## SETUP-001
@@ -1736,3 +1738,109 @@ application scenarios were exercised.
   upstream sources were inspected, including the successful Vitest license
   retry. Real package compatibility, deployment, implementation, database
   behavior and application checks remain pending.
+
+## DES-001B
+
+- **Action and outcome** — Participant approved controlled publication of
+  the seven DES-001A and DES-001A-R1 paths. Codex reported one addition and six
+  modifications, 492 resolving internal links and anchors, 41 aligned records,
+  18 protected checksums, and clean local work. The non-forced
+  `git push origin HEAD:refs/heads/main` succeeded. A fresh
+  `git ls-remote --exit-code origin refs/heads/main` confirmed the result.
+- **Published commit** — `ecfe0a82e26e9512a9e69268eeec87d275ea9d1e`,
+  parent `84c00ab69462d6cec72db61bd0a1b653f71ef7a4`, subject
+  `docs: establish React FastAPI architecture and technology stack`.
+  [Published commit](https://github.com/Dharmateja249/Arani/commit/ecfe0a82e26e9512a9e69268eeec87d275ea9d1e)
+- **Planning-chat cross-check** — The participant supplies an independent
+  planning-chat verification of live main, exact parent and subject,
+  one-commit comparison, seven changed paths, relevant sections of all seven
+  files, the selected React/FastAPI/PostgreSQL stack, the historical Django
+  recommendation and single release-origin recommendation. It inspected the
+  DD decision register. It did not rerun the local verifier.
+- **Configuration** — Participant approved changing High to Medium with
+  GPT-6.2 Sol for the controlled publication. Independent runtime metadata
+  was unavailable. [Selection record](model-selection-log.md)
+
+## DES-002A
+
+- **Stage and outcome** — Design proposal for the deterministic Option C
+  Level 1 slice. Covers DD-02–DD-06, DD-08/DD-09 and DD-13 foundations,
+  with DD-07 persistence inputs for DES-003. The proposal contains a
+  21-table schema, ERD, resource checks, state transitions, concurrency,
+  independent reviews, evidence privacy, recovery and expected verification
+  cases. It preserves the selected stack and historical architecture.
+  [Domain and security proposal](../docs/domain-database-and-security-design.md)
+- **Configuration** — Participant approved the Medium-to-High change while
+  retaining GPT-6.2 Sol. High fit connected versioning, authorization, locking
+  and evidence-integrity decisions. Medium with narrower tasks was the
+  alternative. Higher reasoning resources were justified by the interacting
+  risks, with a stop at a coherent reviewable specification. Independent
+  runtime metadata was unavailable. [Selection record](model-selection-log.md)
+- **Source provenance and environment** — Codex used shell, Git, curl and
+  Python standard library. Six documentation-site HTTPS requests returned
+  proxy CONNECT 403 and six separate upstream repository files returned
+  HTTP 200. Current planning-chat search results are separately attributed.
+  Preserve the earlier competition-source correction. No database runtime,
+  application behavior, security tests or concurrency proofs were executed.
+  [Source ledger](../docs/domain-database-and-security-design.md#technical-source-verification)
+- **Preflight** — Origin identity, local work branch and live main at
+  `ecfe0a82e26e9512a9e69268eeec87d275ea9d1e`, clean checkout and the 19
+  protected baseline paths were verified. The DES-001B verifier reconfirmed
+  the prior 492 links, 41 records and published snapshot.
+- **Open gates** — Design, dependency and publication approval, DES-003
+  interface/replay details, PostgreSQL provisioning and proof execution,
+  implementation, real roles and retention remain separate and pending.
+
+### DES-002A verification
+
+- `git remote -v`, `git branch --show-current`, `git rev-parse HEAD`,
+  `git ls-remote --exit-code origin refs/heads/main` and
+  `git status --porcelain=v1 --ignored --untracked-files=all` verified
+  repository identity, local work, matching live main and clean preflight.
+- `git ls-tree -r --name-only` at the approved baseline, `git show` and
+  standard-library SHA-256 comparison found 19 protected files after
+  excluding the six authorized modifications. Each recorded baseline digest
+  matched the working copy, including the architecture evaluation.
+- `git diff HEAD --` and
+  `git diff --no-index -- /dev/null docs/domain-database-and-security-design.md`
+  covered the tracked and untracked changes. `git diff --check HEAD`
+  returned no whitespace diagnostics. The separate no-index whitespace check
+  returned the expected difference status 1 with no diagnostics.
+- `python3 /tmp/arani-des002a-verify.py preflight` verified 515 discovered
+  internal links and anchors, 43 aligned records, 19 protected hashes and
+  exactly one addition and six modifications. It checked all 21 schema/ERD
+  table names and documented FK references, 14 permissions, 22 workflow
+  transitions, seven operation boundaries, 39 scenarios, seven policies,
+  twelve risks, six byte-identical hard-suite rows, six competition
+  requirements and five rubric weights totaling 100. It found no common
+  secret, personal-contact or insertion-placeholder patterns. Git index,
+  local HEAD and live main remained unchanged.
+- **Corrections** — Review found the appended rows in two Markdown tables
+  needed a newline to keep their historical rows intact. The verifier also
+  flagged the six hard-case traceability rows until they used their
+  published AS-H identifiers. A schema check initially expected a separate
+  FK for scope_check's brief version. It was corrected to recognize the
+  existing composite FK component. The corrected documentation verifier
+  passed. No PostgreSQL schema or behavior was tested.
+
+| Protected path | Baseline and working SHA-256 |
+| --- | --- |
+| `AGENTS.md` | `4216dee333de07b60ca867e39f06ec25d1e069807f4d9ca12236e8a6b68d005d` |
+| `README.md` | `13f48a73d94c00496e01d680e6f6946f2f0f55e4ff763638c240234c749e13f0` |
+| `codex-evidence/evidence-template.md` | `99d59bc00a6343e4f2a64da6d0e5a1be9e0751a4d004560b0b2d04e6764ddb6f` |
+| `docs/codex-capability-inventory.md` | `6074f0cb06e55dd27dea3d9221649b86874fdca5e8b6154db9d35602575fb125` |
+| `docs/competition-guidelines.md` | `d39d8585d2fd1fbd2d00e3cc4c64da9951ade59e94f81a562c961aa72334e3d3` |
+| `docs/competitive-analysis.md` | `5a86b97922e84c47e611f365ab59a62ae44bb87d31b40b40067d176d49796147` |
+| `docs/engineering-execution-plan.md` | `2f1bf875147cc92f461000cf30eacb39141b76316d8952d929b77e9fb18a37f5` |
+| `docs/feasibility-and-risk-analysis.md` | `73e5cce9102a375580b3aecaadd36fa1120e9e53076af45929f546f5305ef2e2` |
+| `docs/feature-prioritization-and-release-plan.md` | `6803a391867f686f143bb994f4fba48a742460bed1cbaeb1dd80e20131f9a34e` |
+| `docs/objectives-and-success-metrics.md` | `f7b4bb65d84fe088dcd82a8de2ff6430d2fdbe38b651e0853be19d2b2147bf19` |
+| `docs/plan-stage-review.md` | `7076786856f0f8596dbd990096ff62f51ff5a96bd16104a573ab98fed32ab94f` |
+| `docs/problem-discovery.md` | `eff4d492dda540a56376f7591c70fc9e3351c24e1a91fa5864c40ab87333919e` |
+| `docs/product-differentiation.md` | `f60f5051f7569939490ad5bd268023ca871ea694995a4b8d89524b38b4a75d31` |
+| `docs/product-requirements.md` | `da72eeeed83cf9c8b16c850db89b1c6047f7879d1e43f0f5ab9d5af28c8531b1` |
+| `docs/real-world-problem-evidence.md` | `898d6e8008ea1277a962f68ab43a631ac056d681e195f68c97a3996a38b7ff06` |
+| `docs/stakeholder-research.md` | `6dfd1822770a69c0ee4c70e736393a06ee11600f3ee49a0fd947fb6537eea3e6` |
+| `docs/system-architecture-and-stack-evaluation.md` | `12902097120c3138ff94ad9c325eb2a092614a669eeb0e0d36a63625135d52de` |
+| `docs/understand-stage-review.md` | `a55a41e644bd12d588ce2ae01bacd7792908e2b2632b55fbfcd4545abdcff8a8` |
+| `docs/user-journeys-and-workflows.md` | `a16c93fa20ac03828e17a2944d07f6f60f1c5e5a76c4dae22717bb3a852283fc` |

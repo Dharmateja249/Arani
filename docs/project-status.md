@@ -77,6 +77,11 @@ evaluate their impact.
   [published Plan commit](https://github.com/Dharmateja249/Arani/commit/84c00ab69462d6cec72db61bd0a1b653f71ef7a4).
   See the [publication record](../codex-evidence/evidence-index.md#pln-005b).
 
+- DES-001B published the architecture and selected stack. At DES-002A
+  preflight the local work branch and live main matched the
+  [published architecture commit](https://github.com/Dharmateja249/Arani/commit/ecfe0a82e26e9512a9e69268eeec87d275ea9d1e).
+  See the [publication evidence](../codex-evidence/evidence-index.md#des-001b).
+
 ## Competition participation
 
 The participant reports that organizers reviewed their profile before issuing
@@ -104,7 +109,7 @@ and the [DES-001A evidence](../codex-evidence/evidence-index.md#des-001a).
 | --- | --- |
 | Understand | Foundation and [capability inventory](codex-capability-inventory.md) published. [Participant-reported student-side experience](problem-discovery.md) documented. [Preliminary competitive comparison](competitive-analysis.md) based on historical source reports supplied by the planning chat. [Preliminary stakeholder analysis](stakeholder-research.md) completed and the [practical research kit](validation-plan.md#practical-research-kit-for-und-006) prepared. [Real-world problem research](real-world-problem-evidence.md) completed within the available source scope, with three illustrative briefs. [EXP-001](real-world-problem-evidence.md#exp-001-inventory-reconciliation-workflow-dry-run) ran successfully on fictional data. [Product differentiation](product-differentiation.md) and AI tradeoffs are documented for provisional planning. Direct stakeholder validation, community demand, and competitive originality remain unverified. |
 | Plan | Participant approved provisional entry from the [published Understand review](understand-stage-review.md). [Product requirements and candidate release scope](product-requirements.md) are published as proposals. [Journeys, workflows and acceptance scenarios](user-journeys-and-workflows.md) are published as proposals. The [backlog and release plan](feature-prioritization-and-release-plan.md) is published. The [engineering execution and verification plan](engineering-execution-plan.md) is published. The [final Plan review](plan-stage-review.md) was published with explicit Design entry conditions. Implementation remains gated on reviewed decisions and scope approval. Option C is preferred and Option A remains the safety and feasibility fallback. Capacity, evidence coverage, source and reviewer dependencies, and final release scope remain open. |
-| Design | Participant approved provisional Design entry and selected React, TypeScript, FastAPI, Python and PostgreSQL in [DES-001A-R1](system-architecture-and-stack-evaluation.md#des-001a-r1-decision-and-scope). A separate React frontend directory and a modular monolith backend under one release origin are recommended. The original Django proposal is retained in the evaluation. Supporting libraries, packaging details, proof execution, implementation, hosting and publication remain pending approval. |
+| Design | Participant approved provisional Design entry and selected React, TypeScript, FastAPI, Python and PostgreSQL in [DES-001A-R1](system-architecture-and-stack-evaluation.md#des-001a-r1-decision-and-scope). A separate React frontend directory and a modular monolith backend under one release origin are recommended. The original Django proposal is retained in the evaluation. The architecture evaluation is published. The [domain, PostgreSQL and security design](domain-database-and-security-design.md) is proposed for review. Supporting libraries, detailed packaging, proof execution, implementation, hosting and publication of DES-002A remain pending approval. |
 | Implement | Pending. |
 | Test | Pending. No application exists. |
 | Review | Pending. |
@@ -121,6 +126,7 @@ and the [DES-001A evidence](../codex-evidence/evidence-index.md#des-001a).
 | Stakeholder demand, differentiation, and impact unvalidated | The firsthand student-side account establishes personal relevance. A concrete owner need and competitive overlap remain unresolved. | Use the [pilot gate](validation-plan.md#exp-001-synthetic-result-and-pilot-gate) to guide future owner and student discovery. Competitive workflow verification remains pending. |
 | Reviewer, developer and budget capacity unconfirmed | Affects evaluation coverage and release scope. | Check the [planning gates](feasibility-and-risk-analysis.md#planning-decision-gates-and-und-010-handoff) in UND-010 and keep a separate genuine-pilot gate. |
 | Revised stack integration effort unestimated | The historical estimates do not establish capacity for the React and FastAPI integration work. | Re-estimate after actor/session, API, database and packaging decisions. |
+| Domain and security decisions proposed | Interface contracts, approval of fixture entry/reset, retention and PostgreSQL proofs remain open. | Resolve DES-003 interface and replay scope, recorded Design decisions and approval gates. |
 | Evidence Pack and runnable result incomplete | Submission deliverables remain outstanding | Collect evidence during each stage and verify the selected delivery route. |
 
 See the [assessment matrix](assessment-matrix.md) for requirement-level status.
