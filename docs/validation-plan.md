@@ -397,3 +397,15 @@ An unavailable or deferred optional capability retains its documented
 comparison scenario. Safety gates and applicable denial paths are still
 required for the selected release. Keep proposed outcomes separate from
 future observations. No application tests ran in PLN-002A.
+
+## Backlog acceptance and release gates
+
+The [release crosswalk](feature-prioritization-and-release-plan.md#release-acceptance-and-safety-crosswalk)
+assigns backlog items to original hard-suite conditions and counts. Every
+scenario remains pending. When a route is deferred, record the domain or
+policy denial boundary actually exercised and leave its end-to-end coverage
+open. Keep the technical release, genuine pilot, outcome claims and
+competition submission gates separate. The
+[AI comparison proposals](feature-prioritization-and-release-plan.md#ai-comparison-priorities)
+require approved references and qualified reviewers. PLN-003A ran no
+application tests or live comparisons.

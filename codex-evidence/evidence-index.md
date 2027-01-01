@@ -39,6 +39,8 @@ observed tool use, prerequisites and proposed lifecycle uses.
 | PLN-001A | Plan | Product requirements and candidate release scope documented for participant review. | [PLN-001A](#pln-001a) |
 | PLN-001B | Plan | Product requirements and candidate release scope published and verified. | [PLN-001B](#pln-001b) |
 | PLN-002A | Plan | Roles, journeys, workflows and proposed acceptance scenarios documented for review. | [PLN-002A](#pln-002a) |
+| PLN-002B | Plan | Workflow and permission documentation published and verified. | [PLN-002B](#pln-002b) |
+| PLN-003A | Plan | Backlog, release boundaries and policy recommendations documented for participant review. | [PLN-003A](#pln-003a) |
 | Pending | Design, Implement, Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
 
 ## SETUP-001
@@ -1327,3 +1329,83 @@ new-file path, a text replacement touched the stored protected-path key, and
 an evidence phrase crossed a line break. Corrected the verifier's path and
 hash input and normalized prose whitespace. The final checks passed without
 document changes for these failures. No application scenarios ran.
+
+## PLN-002B
+
+- **Stage and objective** — Plan. Verify and publish the seven approved
+  user journey, permission and functional-workflow documentation changes.
+- **Model and effort** — GPT-6.2 Sol and Medium, participant-approved.
+  Independent runtime metadata unavailable.
+- **Reported commands and outcome** — Environment and attachment retrieval,
+  shell, Git, SHA-256 and Python checks. Explicitly staged seven paths,
+  reviewed the complete staged diff and verified live parent and one-commit
+  ancestry. First `git push origin HEAD:refs/heads/main` succeeded without
+  forcing. Fresh `git ls-remote --exit-code origin refs/heads/main` confirmed
+  live main. Local work was clean.
+- **Reported verification** — One addition and six modifications, zero
+  deletions. 355 dynamically resolved internal links and anchors, fourteen
+  unchanged protected hashes, thirty-two aligned evidence and model records,
+  six preserved requirements and five weights totaling 100. No PLN-002B
+  verification failures. The verifier derived protected paths from the
+  approved parent and compared SHA-256 values with both that parent and the
+  working tree. Historical PLN-002A corrections for a stale file path,
+  altered protected-path key during reuse and line-wrapped wording remain
+  in the [PLN-002A verification record](#pln-002a-verification).
+- **Separate planning-chat recheck supplied by the participant** — Verified
+  live main, exact parent and commit subject, one-commit comparison, all
+  seven authorized paths and relevant sections of all seven documents.
+  Confirmed the identical PRD Git blob before and after and preservation of
+  all six hard suites. The planning chat did not rerun the local verifier.
+- **Approval and limitations** — Authorized a single verified publication.
+  No application test or implementation outcome. Session reference unavailable.
+- **Git reference** — [Published 714a49c8e84133a4cd717912a20a1ddf8501941d](https://github.com/Dharmateja249/Arani/commit/714a49c8e84133a4cd717912a20a1ddf8501941d).
+  Parent `8d5b73d14f55efc35f473879db37852d6c5e401c`.
+  Subject `docs: establish user journeys permissions and functional workflows`.
+
+## PLN-003A
+
+- **Stage and objective** — Plan. Prioritize the published PRD and
+  workflows, propose release boundaries and authority decisions, and
+  sequence dependency-aware backlog items and acceptance gates.
+- **Model and effort** — GPT-6.2 Sol and Medium, participant-approved.
+  Independent runtime metadata unavailable. No setting change.
+- **Capabilities and preflight commands** — Environment readiness,
+  attachment retrieval, shell, Git, Markdown editing, SHA-256 comparison and
+  standard-library Python verification. Read the brief and repository
+  records using `cat` and `rg`. Used `pwd -P`,
+  `git remote get-url origin`, `git branch --show-current`,
+  `git status --short --ignored --untracked-files=all`, `git rev-parse HEAD`,
+  `git ls-remote --exit-code origin refs/heads/main`, `git show -s`,
+  `git diff-tree`, `git ls-files` and `sha256sum`. Confirmed clean local
+  work and the approved local and live publication, and captured protected
+  hashes. Wrote Markdown via shell heredocs and inline `python3`.
+- **Artifacts** — Added [feature prioritization and release plan](../docs/feature-prioritization-and-release-plan.md).
+  Updated [validation plan](../docs/validation-plan.md),
+  [project status](../docs/project-status.md), [assessment matrix](../docs/assessment-matrix.md),
+  [decision log](../docs/decision-log.md), this index and the
+  [model-selection log](model-selection-log.md). Published PRD and workflows
+  remain unchanged.
+- **Human decision and limits** — The participant authorized seven
+  documentation paths and supplied the separate PLN-002B publication recheck.
+  Policy recommendations, estimates and all scenario outcomes remain
+  pending. Actual capacity, rights, review time, accessibility, reference
+  coverage and personalized cutoff are unresolved. No implementation,
+  application tests, live AI calls, outreach, external spending, deployment
+  or submission occurred.
+- **Session and revision** — Session reference unavailable. Inspected
+  `714a49c8e84133a4cd717912a20a1ddf8501941d`. PLN-003A is uncommitted.
+
+### PLN-003A verification
+
+| Actual command or check | Observed result |
+| --- | --- |
+| `git status --short --ignored --untracked-files=all`, `git diff HEAD` and `git diff --no-index -- /dev/null docs/feature-prioritization-and-release-plan.md` | Reviewed the complete tracked and untracked changes. One Markdown addition and six modifications, zero deletions, staged files, ignored files or application and dependency changes. |
+| `git diff --check HEAD` and new-file `git diff --no-index --check` | No whitespace diagnostics. No-index returned 1 for the expected new-file difference. |
+| Inline `python3` verifier and SHA-256 comparison | Resolved 380 dynamically discovered links and anchors, compared fifteen protected hashes to the baseline and aligned thirty-four evidence and model records. Confirmed seven modules, nine epics, fifteen backlog items, five increments, three levels, seven policy clarifications, 39 scenario mappings and all six original hard suites. Checked 17 FR, 9 AI, 12 NFR, ten objective and twelve need IDs, six unchanged competition requirements and five weights totaling 100. Changed-content scan found no common credential, contact-detail or draft-placeholder patterns. |
+| `git rev-parse HEAD` and `git ls-remote --exit-code origin refs/heads/main` | Local work and live main stayed at the approved PLN-002B publication. No commit or push occurred. |
+
+The first scenario coverage assertion counted the endpoints of inclusive
+ranges and missed their interior IDs. The verifier was corrected to expand
+ranges and still require exact equality with all 39 published scenario IDs.
+No document change was needed to pass that assertion. Application scenario
+results remain pending.

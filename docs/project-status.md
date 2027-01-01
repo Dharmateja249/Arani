@@ -59,6 +59,10 @@ evaluate their impact.
   PLN-002A verified local work and live main at
   [8d5b73d14f55efc35f473879db37852d6c5e401c](https://github.com/Dharmateja249/Arani/commit/8d5b73d14f55efc35f473879db37852d6c5e401c).
   See the [publication record](../codex-evidence/evidence-index.md#pln-001b).
+- PLN-002B published the user journeys, permission matrix and functional
+  workflows. PLN-003A verified local work and live main at
+  [714a49c8e84133a4cd717912a20a1ddf8501941d](https://github.com/Dharmateja249/Arani/commit/714a49c8e84133a4cd717912a20a1ddf8501941d).
+  See the [publication record](../codex-evidence/evidence-index.md#pln-002b).
 
 ## Competition participation
 
@@ -81,7 +85,7 @@ not repeat EXP-001. The Codex experiment results remain separate.
 | Stage | Status |
 | --- | --- |
 | Understand | Foundation and [capability inventory](codex-capability-inventory.md) published. [Participant-reported student-side experience](problem-discovery.md) documented. [Preliminary competitive comparison](competitive-analysis.md) based on historical source reports supplied by the planning chat. [Preliminary stakeholder analysis](stakeholder-research.md) completed and the [practical research kit](validation-plan.md#practical-research-kit-for-und-006) prepared. [Real-world problem research](real-world-problem-evidence.md) completed within the available source scope, with three illustrative briefs. [EXP-001](real-world-problem-evidence.md#exp-001-inventory-reconciliation-workflow-dry-run) ran successfully on fictional data. [Product differentiation](product-differentiation.md) and AI tradeoffs are documented for provisional planning. Direct stakeholder validation, community demand, and competitive originality remain unverified. |
-| Plan | Participant approved provisional entry from the [published Understand review](understand-stage-review.md). [Product requirements and candidate release scope](product-requirements.md) are published as proposals. [PLN-002A journeys, workflows and acceptance scenarios](user-journeys-and-workflows.md) are ready for participant review. Option C is preferred and Option A remains the safety and feasibility fallback. Capacity, evidence coverage, source and reviewer dependencies, and final release scope remain open. |
+| Plan | Participant approved provisional entry from the [published Understand review](understand-stage-review.md). [Product requirements and candidate release scope](product-requirements.md) are published as proposals. [Journeys, workflows and acceptance scenarios](user-journeys-and-workflows.md) are published as proposals. [PLN-003A backlog and release plan](feature-prioritization-and-release-plan.md) are ready for review. Policy recommendations and delivery capacity remain pending. Option C is preferred and Option A remains the safety and feasibility fallback. Capacity, evidence coverage, source and reviewer dependencies, and final release scope remain open. |
 | Design | Pending. |
 | Implement | Pending. |
 | Test | Pending. No application exists. |
