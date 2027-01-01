@@ -420,3 +420,13 @@ optional AI only with separate approval, permission-cleared paired references
 and qualified reviewers. Keep actual behavior, benchmarks, participant
 outcomes and competition readiness separate from planning. No application
 tests, benchmark or live comparison ran in PLN-004A.
+
+## Final Plan acceptance handoff
+
+Use the [Plan review baseline](plan-stage-review.md#acceptance-optional-ai-and-capacity)
+and published execution crosswalk for all 39 pending scenarios. Preserve the
+original hard-suite cases and denominators. Distinguish observed checks at
+policy and exposed-route boundaries, and leave absent coverage pending.
+Implement and test only after the necessary Design decisions, authority,
+capacity and scope approvals. PLN-005A executed no application scenarios
+or live comparisons.

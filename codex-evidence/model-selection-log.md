@@ -38,6 +38,8 @@
 | [PLN-003A](evidence-index.md#pln-003a) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits dependency planning, policy alternatives and cross-document verification. No setting change. | Unverified. |
 | [PLN-003B](evidence-index.md#pln-003b) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits coverage and integrity verification and controlled publication. | Unverified. |
 | [PLN-004A](evidence-index.md#pln-004a) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits execution sequencing, layered test design and evidence verification. No setting change. | Unverified. |
+| [PLN-004B](evidence-index.md#pln-004b) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits execution-plan integrity checks and controlled publication. | Unverified. |
+| [PLN-005A](evidence-index.md#pln-005a) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits cross-workstream consistency and Design decision review. No setting change. | Unverified. |
 
 See the approved [reasoning-effort selection policy](../docs/codex-capability-inventory.md#reasoning-effort-selection-policy).
 
