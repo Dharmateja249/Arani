@@ -35,7 +35,9 @@ observed tool use, prerequisites and proposed lifecycle uses.
 | UND-009A | Understand | Feasibility, workload, cost and risk proposals documented for participant review. | [UND-009A](#und-009a) |
 | UND-009B | Understand | Feasibility and risk documentation published and verified. | [UND-009B](#und-009b) |
 | UND-010A | Understand | Exit assessment and provisional Plan handoff documented for review. | [UND-010A](#und-010a) |
-| Pending | Plan, Design, Implement, Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
+| UND-010B | Understand | Final review and source-provenance clarification published and verified. | [UND-010B](#und-010b) |
+| PLN-001A | Plan | Product requirements and candidate release scope documented for participant review. | [PLN-001A](#pln-001a) |
+| Pending | Design, Implement, Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
 
 ## SETUP-001
 
@@ -1164,3 +1166,83 @@ indexed-source attribution. The latest planning-chat check performed no
 fresh EXP-001 execution. Codex did not browse or rerun EXP-001 in UND-010B.
 The [UND-006B experiment](#und-006b) and [UND-006C replay](#und-006c) retain
 their separate Codex commands, results and limitations.
+
+## UND-010B
+
+- **Stage and objective** — Understand. Correct limited source provenance,
+  verify the seven approved documentation paths and publish the final
+  Understand handoff.
+- **Model and effort** — GPT-6.2 Sol and Medium, participant-approved.
+  Independent runtime metadata unavailable.
+- **Capabilities and reported commands** — Cloud readiness, attachment
+  retrieval, shell, Git, Markdown editing, SHA-256 verification and
+  standard-library Python checks. Reviewed the complete staged diff, then
+  verified live parent, ancestry and a one-commit count. The first
+  `git push origin HEAD:refs/heads/main` succeeded without forcing.
+  Fresh `git ls-remote --exit-code origin refs/heads/main` and `git diff-tree`
+  confirmed the SHA and scope. The local work branch was clean.
+- **Reported verification** — One addition and six modifications, zero
+  deletions, 305 dynamically discovered links and anchors, twelve
+  unchanged protected checksums, twenty-eight aligned evidence and model
+  records, six preserved competition requirements and five rubric weights
+  totaling 100. A whitespace-sensitive assertion missed approval wording
+  split across two lines. Whitespace normalization corrected the verifier
+  without changing documents.
+- **Separate planning-chat recheck supplied by the participant** — Verified
+  live main, exact parent and message, one-commit comparison, the seven
+  authorized paths, relevant published sections and the historical
+  provenance clarification. It did not rerun the local verifier or
+  conduct a fresh EXP-001 replay.
+- **Provenance and limitations** — Historical planning-chat source and
+  replay claims remain attributed where independently inspectable records
+  are unavailable. The [latest source clarification](#und-010b-provenance-clarification)
+  separates the planning chat's direct retrieval from Codex experiment
+  evidence. Official requirements, real users and field outcomes remain open.
+- **Human decision and session** — Authorized the limited correction and
+  one verified fast-forward publication. Session reference unavailable.
+- **Git reference** — [Published 26b82a1ab170bba795a3a477f4cc622d3eb54ab3](https://github.com/Dharmateja249/Arani/commit/26b82a1ab170bba795a3a477f4cc622d3eb54ab3).
+  Parent `cd04f5ef2dcd5ce7441b1350d6733414c3cf6c0b`.
+  Subject `docs: complete Understand-stage review and Plan handoff`.
+
+## PLN-001A
+
+- **Stage and objective** — Plan. Translate Understand findings into a
+  proposed product requirements document, release boundary, priorities,
+  traceability and acceptance gates.
+- **Human decision** — Participant authorized provisional Plan entry,
+  Option C as the preferred candidate and Option A as fallback, with seven
+  Markdown paths in scope. Publication, implementation and external spending
+  approvals were reserved.
+- **Model and effort** — GPT-6.2 Sol and Medium, participant-approved.
+  Independent runtime metadata unavailable. Settings were not changed.
+- **Capabilities and preflight commands** — Used Cloud readiness,
+  attachment retrieval, shell, Git, Markdown editing, SHA-256 comparison
+  and Python standard-library checks. Read the brief, AGENTS.md and
+  project records using `cat`, `rg` and `sed`. Ran `pwd -P`,
+  `git remote get-url origin`, `git branch --show-current`,
+  `git status --short --ignored --untracked-files=all`, `git rev-parse HEAD`,
+  `git ls-remote --exit-code origin refs/heads/main`, `git show -s`,
+  `git diff-tree`, `git ls-files` and `sha256sum`. Confirmed the
+  approved local and live commit, clean work branch and publication scope.
+  Drafted Markdown with shell heredocs and inline `python3`.
+- **Artifacts** — Added [product requirements](../docs/product-requirements.md).
+  Updated the [validation plan](../docs/validation-plan.md),
+  [project status](../docs/project-status.md), [assessment matrix](../docs/assessment-matrix.md),
+  [decision log](../docs/decision-log.md), this index and the
+  [model-selection log](model-selection-log.md).
+- **Limitations** — Requirements, tests, release and operating targets
+  remain proposed. Actual capacity, permitted sources, reviewers, field
+  use and submission requirements remain unconfirmed. No application
+  implementation, application tests, live AI calls, benchmark, outreach or
+  external spending occurred.
+- **Session and revision** — Session reference unavailable. Inspected
+  `26b82a1ab170bba795a3a477f4cc622d3eb54ab3`. PLN-001A is uncommitted.
+
+### PLN-001A verification
+
+| Actual commands or check | Observed result |
+| --- | --- |
+| `git status --short --ignored --untracked-files=all`, `git diff HEAD`, and `git diff --no-index -- /dev/null docs/product-requirements.md` | Reviewed the complete tracked and untracked changes. One Markdown addition, six Markdown modifications and zero deletions. No staged or ignored files and no application or dependency changes. |
+| `git diff --check HEAD` and `git diff --no-index --check -- /dev/null docs/product-requirements.md` | No whitespace diagnostics. No-index returned 1 for the expected new-file difference. |
+| Inline `python3` checker and SHA-256 comparison | Resolved 331 discovered links and anchors, verified thirteen protected checksums and thirty aligned evidence and model records. Confirmed seven modules, three scope levels, seventeen functional, nine optional AI and twelve nonfunctional requirement IDs with candidate tests, ten objectives, twelve needs, six unchanged invariant targets and seven budget groups. Preserved six competition requirements and five rubric weights totaling 100. Scanned changed content for common credential, unintended contact-detail and draft-placeholder patterns with no matches. |
+| `git rev-parse HEAD` and `git ls-remote --exit-code origin refs/heads/main` | Local work and live main remained at the UND-010B publication. No commit or push in PLN-001A. |

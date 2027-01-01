@@ -51,6 +51,10 @@ evaluate their impact.
   confirmed local work and live main at
   [cd04f5ef2dcd5ce7441b1350d6733414c3cf6c0b](https://github.com/Dharmateja249/Arani/commit/cd04f5ef2dcd5ce7441b1350d6733414c3cf6c0b).
   See the [UND-009B publication record](../codex-evidence/evidence-index.md#und-009b).
+- UND-010B published the final Understand review and provenance clarification.
+  PLN-001A verified local work and live main at
+  [26b82a1ab170bba795a3a477f4cc622d3eb54ab3](https://github.com/Dharmateja249/Arani/commit/26b82a1ab170bba795a3a477f4cc622d3eb54ab3).
+  See the [publication record](../codex-evidence/evidence-index.md#und-010b).
 
 ## Competition participation
 
@@ -73,7 +77,7 @@ not repeat EXP-001. The Codex experiment results remain separate.
 | Stage | Status |
 | --- | --- |
 | Understand | Foundation and [capability inventory](codex-capability-inventory.md) published. [Participant-reported student-side experience](problem-discovery.md) documented. [Preliminary competitive comparison](competitive-analysis.md) based on historical source reports supplied by the planning chat. [Preliminary stakeholder analysis](stakeholder-research.md) completed and the [practical research kit](validation-plan.md#practical-research-kit-for-und-006) prepared. [Real-world problem research](real-world-problem-evidence.md) completed within the available source scope, with three illustrative briefs. [EXP-001](real-world-problem-evidence.md#exp-001-inventory-reconciliation-workflow-dry-run) ran successfully on fictional data. [Product differentiation](product-differentiation.md) and AI tradeoffs are documented for provisional planning. Direct stakeholder validation, community demand, and competitive originality remain unverified. |
-| Plan | Provisional direction documented for review. [Objectives, evaluation, and candidate acceptance criteria](objectives-and-success-metrics.md) documented. Benchmarks and field outcomes are pending. [UND-009A feasibility and risks](feasibility-and-risk-analysis.md) are documented for review. [UND-010A exit review](understand-stage-review.md#understand-exit-and-plan-workstreams) recommends provisional Plan after participant approval. Capacity, source and reviewer dependencies, safety and official submission checks remain open. Formal Plan, feature and architecture selection have yet to begin. |
+| Plan | Participant approved provisional entry from the [published Understand review](understand-stage-review.md). [PLN-001A requirements and release scope](product-requirements.md) are proposed for review. Option C is preferred and Option A remains the safety and feasibility fallback. Capacity, evidence coverage, source and reviewer dependencies, and final release scope remain open. |
 | Design | Pending. |
 | Implement | Pending. |
 | Test | Pending. No application exists. |

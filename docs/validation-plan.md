@@ -375,3 +375,14 @@ availability. Use curated fictional inputs for the demo and retain the
 separate [genuine pilot gate](understand-stage-review.md#security-and-data-readiness).
 Keep all applicable hard invariants unchanged. Dataset construction,
 benchmarking, live AI calls and stakeholder trials remain pending.
+
+## Plan requirements and candidate verification
+
+Use the [PLN-001A requirements](product-requirements.md) and their future
+T-FR, T-AI and T-NFR IDs to select reproducible checks once scope is approved.
+Record the fixture, expected actor and reference, applicable denominator,
+observed outcome and side effects. The [acceptance gates](product-requirements.md#acceptance-gates-and-open-decisions)
+separate the technical slice, competition release, optional assistance,
+permission integrity and real pilot. Keep hard invariants independent of
+averages and keep pending checks explicit. No application or evaluation
+test was run in PLN-001A.
