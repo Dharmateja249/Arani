@@ -72,29 +72,39 @@ evaluate their impact.
   [529061940adc9fa3755ecc3f06b738bfe95c68af](https://github.com/Dharmateja249/Arani/commit/529061940adc9fa3755ecc3f06b738bfe95c68af).
   See the [publication record](../codex-evidence/evidence-index.md#pln-004b).
 
+- PLN-005B published the final Plan review and Design handoff. DES-001A
+  verified local work and live main at the
+  [published Plan commit](https://github.com/Dharmateja249/Arani/commit/84c00ab69462d6cec72db61bd0a1b653f71ef7a4).
+  See the [publication record](../codex-evidence/evidence-index.md#pln-005b).
+
 ## Competition participation
 
 The participant reports that organizers reviewed their profile before issuing
 a workshop invitation. This records participant-reported screening and
-invitation. The latest [2026-12-31 planning-chat check](understand-stage-review.md#planning-chat-source-checks)
-directly retrieved the campaign and activation guide and reported the
-public FAQ's experience requirement. The supplied form remained
-inaccessible. Individual eligibility, personalized cutoff, detailed
-lifecycle and submission requirements remain unverified.
+invitation. The form fields, individual eligibility, personalized cutoff,
+detailed lifecycle definitions and submission requirements remain unverified.
 
-The same planning-chat check directly retrieved the Purdue EPICS consortium
-article and confirmed the institution-reported Trusted World precedent.
-Earlier access limitations and planning-chat claims without independently
-inspectable records remain attributed historical reports. That check did
-not repeat EXP-001. The Codex experiment results remain separate.
+### Competition source provenance
+
+The available planning-chat execution record does not independently
+substantiate earlier claimed direct external-source retrievals, including
+the reported 31 December 2026 campaign, activation guide and research checks
+(including the Purdue EPICS consortium article). Treat them as attributed
+historical reports. They supply neither independently established
+verification nor Codex retrieval evidence. The form was reported
+inaccessible. Participant-supplied competition requirements remain the
+provisional working baseline. Historical records are preserved and the
+recorded Codex EXP-001 result has separate provenance. See the
+[historical account](understand-stage-review.md#planning-chat-source-checks)
+and the [DES-001A evidence](../codex-evidence/evidence-index.md#des-001a).
 
 ## Lifecycle status
 
 | Stage | Status |
 | --- | --- |
 | Understand | Foundation and [capability inventory](codex-capability-inventory.md) published. [Participant-reported student-side experience](problem-discovery.md) documented. [Preliminary competitive comparison](competitive-analysis.md) based on historical source reports supplied by the planning chat. [Preliminary stakeholder analysis](stakeholder-research.md) completed and the [practical research kit](validation-plan.md#practical-research-kit-for-und-006) prepared. [Real-world problem research](real-world-problem-evidence.md) completed within the available source scope, with three illustrative briefs. [EXP-001](real-world-problem-evidence.md#exp-001-inventory-reconciliation-workflow-dry-run) ran successfully on fictional data. [Product differentiation](product-differentiation.md) and AI tradeoffs are documented for provisional planning. Direct stakeholder validation, community demand, and competitive originality remain unverified. |
-| Plan | Participant approved provisional entry from the [published Understand review](understand-stage-review.md). [Product requirements and candidate release scope](product-requirements.md) are published as proposals. [Journeys, workflows and acceptance scenarios](user-journeys-and-workflows.md) are published as proposals. The [backlog and release plan](feature-prioritization-and-release-plan.md) is published. The [engineering execution and verification plan](engineering-execution-plan.md) is published. The [final Plan review](plan-stage-review.md) recommends Design with explicit conditions, pending participant approval of the first Design task. Implementation remains gated on reviewed decisions and scope approval. Option C is preferred and Option A remains the safety and feasibility fallback. Capacity, evidence coverage, source and reviewer dependencies, and final release scope remain open. |
-| Design | Pending. |
+| Plan | Participant approved provisional entry from the [published Understand review](understand-stage-review.md). [Product requirements and candidate release scope](product-requirements.md) are published as proposals. [Journeys, workflows and acceptance scenarios](user-journeys-and-workflows.md) are published as proposals. The [backlog and release plan](feature-prioritization-and-release-plan.md) is published. The [engineering execution and verification plan](engineering-execution-plan.md) is published. The [final Plan review](plan-stage-review.md) was published with explicit Design entry conditions. Implementation remains gated on reviewed decisions and scope approval. Option C is preferred and Option A remains the safety and feasibility fallback. Capacity, evidence coverage, source and reviewer dependencies, and final release scope remain open. |
+| Design | Participant approved provisional Design entry and selected React, TypeScript, FastAPI, Python and PostgreSQL in [DES-001A-R1](system-architecture-and-stack-evaluation.md#des-001a-r1-decision-and-scope). A separate React frontend directory and a modular monolith backend under one release origin are recommended. The original Django proposal is retained in the evaluation. Supporting libraries, packaging details, proof execution, implementation, hosting and publication remain pending approval. |
 | Implement | Pending. |
 | Test | Pending. No application exists. |
 | Review | Pending. |
@@ -105,11 +115,12 @@ not repeat EXP-001. The Codex experiment results remain separate.
 
 | Item | Consequence | Resolution |
 | --- | --- | --- |
-| Latest campaign and activation guide findings supplied by the planning chat, with the form still inaccessible | Full stage definitions, rubric, individual eligibility and final submission rules remain unverified. | Obtain workshop materials, required form fields and participant-specific organizer confirmation. |
+| Attributed planning-chat reports and unavailable independent organizer evidence | Full stage definitions, rubric, individual eligibility and final submission rules remain unverified. | Obtain workshop materials, required form fields and participant-specific organizer confirmation. |
 | Workshop date and cutoff unknown | Schedule compliance cannot be assessed | Record the date, time zone and official deadline before setting milestones. |
 | Signed-out repository access unverified | GitHub reports public visibility. Anonymous reviewer access has not been exercised. | Verify access as a signed-out visitor before submission. |
 | Stakeholder demand, differentiation, and impact unvalidated | The firsthand student-side account establishes personal relevance. A concrete owner need and competitive overlap remain unresolved. | Use the [pilot gate](validation-plan.md#exp-001-synthetic-result-and-pilot-gate) to guide future owner and student discovery. Competitive workflow verification remains pending. |
 | Reviewer, developer and budget capacity unconfirmed | Affects evaluation coverage and release scope. | Check the [planning gates](feasibility-and-risk-analysis.md#planning-decision-gates-and-und-010-handoff) in UND-010 and keep a separate genuine-pilot gate. |
+| Revised stack integration effort unestimated | The historical estimates do not establish capacity for the React and FastAPI integration work. | Re-estimate after actor/session, API, database and packaging decisions. |
 | Evidence Pack and runnable result incomplete | Submission deliverables remain outstanding | Collect evidence during each stage and verify the selected delivery route. |
 
 See the [assessment matrix](assessment-matrix.md) for requirement-level status.

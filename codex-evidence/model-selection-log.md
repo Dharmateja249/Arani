@@ -40,6 +40,9 @@
 | [PLN-004A](evidence-index.md#pln-004a) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits execution sequencing, layered test design and evidence verification. No setting change. | Unverified. |
 | [PLN-004B](evidence-index.md#pln-004b) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits execution-plan integrity checks and controlled publication. | Unverified. |
 | [PLN-005A](evidence-index.md#pln-005a) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits cross-workstream consistency and Design decision review. No setting change. | Unverified. |
+| [PLN-005B](evidence-index.md#pln-005b) | GPT-6.2 Sol | Medium | Participant-approved publication-task configuration. | Fits documentation integrity checks and controlled fast-forward publication. | Unverified independently. |
+| [DES-001A](evidence-index.md#des-001a) | GPT-6.2 Sol | High | Participant approved a task-specific increase from Medium at Design entry and retained the model. | Compare trust boundaries, concurrency and reproducibility across stack combinations. Medium was an alternative for a narrower comparison. High can take more reasoning resources and time. Stop at a verified recommendation and adoption gates. | Requested configuration only. No independent runtime metadata. |
+| [DES-001A-R1](evidence-index.md#des-001a-r1) | GPT-6.2 Sol | High | Participant-specified configuration, unchanged from DES-001A. | Review the revised trust boundaries, session design, transactional consistency and reproducible packaging. Stop after documentation verification. | Requested configuration only. No independent runtime metadata. |
 
 See the approved [reasoning-effort selection policy](../docs/codex-capability-inventory.md#reasoning-effort-selection-policy).
 

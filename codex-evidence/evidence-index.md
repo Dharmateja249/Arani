@@ -45,7 +45,10 @@ observed tool use, prerequisites and proposed lifecycle uses.
 | PLN-004A | Plan | Execution, verification and delivery strategy documented for final Plan review. | [PLN-004A](#pln-004a) |
 | PLN-004B | Plan | Engineering execution and testing strategy published and verified. | [PLN-004B](#pln-004b) |
 | PLN-005A | Plan | Final Plan review and conditional Design handoff documented for approval. | [PLN-005A](#pln-005a) |
-| Pending | Design, Implement, Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
+| PLN-005B | Plan | Final Plan review and Design handoff published and verified. | [PLN-005B](#pln-005b) |
+| DES-001A | Design | Architecture and stack evaluated for participant review. | [DES-001A](#des-001a) |
+| DES-001A-R1 | Design | Participant-selected stack and revised architecture documented for review. | [DES-001A-R1](#des-001a-r1) |
+| Pending | Implement, Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
 
 ## SETUP-001
 
@@ -1566,3 +1569,170 @@ DES identifiers had two digits. Corrected the verifier to scan the CL
 section and require the exact three-digit DES-001 through DES-005 set.
 The rerun passed without document changes for those assertions. No
 application scenarios were exercised.
+
+## PLN-005B
+
+- **Stage and action** — Plan. The participant approved publication of the final
+  Plan review and Design handoff. Codex reported one addition and six modifications,
+  449 discovered links and anchors, 17 protected checksums and 38 aligned records.
+  The first non-forced push succeeded. Local branch work and clean status were
+  verified. [Published review](../docs/plan-stage-review.md)
+- **Publication** — Commit `84c00ab69462d6cec72db61bd0a1b653f71ef7a4`,
+  parent `529061940adc9fa3755ecc3f06b738bfe95c68af`, subject
+  `docs: complete Plan-stage review and Design handoff`. Codex reported
+  `git push origin HEAD:refs/heads/main` and live remote verification.
+- **Verifier history** — PLN-005A corrected assertions that assumed CL policy
+  summaries were table rows and DES identifiers had two digits. PLN-005B's
+  first post-publication verifier inherited the stale expected subject
+  `docs: establish feature prioritization and release plan`. A fresh remote
+  query identified the approved commit. The corrected assertion passed on
+  rerun without another push.
+- **Planning-chat repository cross-check** — The participant supplies an
+  independent planning-chat check of live main, parent, commit message,
+  one-commit comparison, seven changed paths, relevant document sections and
+  identical PRD, workflow, release-plan and engineering-plan Git blobs. The
+  planning chat did not rerun Codex's local verifier.
+- **Configuration** — Participant-approved GPT-6.2 Sol / Medium. Independent
+  runtime metadata was unavailable. [Selection record](model-selection-log.md)
+
+## DES-001A
+
+- **Stage and action** — Provisional Design entry and architecture and
+  technology stack evaluation approved by the participant. The clean work
+  branch, origin, local HEAD and live main were verified at
+  `84c00ab69462d6cec72db61bd0a1b653f71ef7a4` before edits. The recommendation
+  is a modular monolith using Django and PostgreSQL with a bounded local SQLite
+  fallback. Alternative stacks, protected policies, invariants, candidate proofs
+  and adoption gates are recorded. [Evaluation](../docs/system-architecture-and-stack-evaluation.md)
+- **Configuration and rationale** — The participant approved changing the
+  requested reasoning effort from Medium to High for DES-001A while retaining
+  GPT-6.2 Sol. Comparing authorization, version consistency, concurrency and
+  evaluator reproduction across stacks justified deeper review. Medium was an
+  alternative for a narrower candidate check. High could use more reasoning
+  resources and time. The stop condition was a verified recommendation and
+  adoption gates, before implementation. Independent runtime metadata was
+  unavailable. [Selection record](model-selection-log.md)
+- **Technical sources** — Shell/Git, curl and Python standard-library inspection.
+  Two HTTPS batches returned 19 successes, 20 proxy CONNECT 403 failures and
+  one upstream 404. A broken pipe in a truncated local display was resolved by
+  parsing the downloaded Node page with Python. Source URLs, retrieved content
+  and environment observations are recorded separately. [Technical source ledger](../docs/system-architecture-and-stack-evaluation.md#runtime-and-technical-source-evidence)
+- **Historical source provenance correction** — The available planning-chat
+  execution record does not independently substantiate earlier claimed direct
+  external-source retrievals, including the reported 31 December 2026 campaign,
+  activation guide and research checks. Treat them as attributed historical
+  reports. They are neither independently established verification nor Codex
+  retrievals. Preserve earlier records and the separate EXP-001 evidence.
+  Participant-supplied competition requirements remain the provisional working
+  baseline. [Current status](../docs/project-status.md#competition-source-provenance)
+- **Open gates** — Architecture, stack adoption, package installation,
+  implementation proofs, hosted delivery, expenditure and publication await
+  separate approval. No application checks, live AI calls or measurements ran.
+
+### DES-001A verification
+
+- `git remote get-url origin`, `git branch --show-current`, `git rev-parse HEAD`,
+  `git status --porcelain=v1 --ignored --untracked-files=all` and
+  `git ls-remote --exit-code origin refs/heads/main` established identity,
+  clean entry and matching local and live refs.
+- Runtime inspection used version commands, executable lookup, Python
+  `sqlite3`, `importlib.util` and `importlib.metadata`, and
+  `git ls-files` dependency-pattern inspection. No services were started.
+- `git diff HEAD --` and
+  `git diff --no-index -- /dev/null docs/system-architecture-and-stack-evaluation.md`
+  covered every tracked and untracked change. Tracked `git diff --check` passed.
+  The new-file `git diff --no-index --check` returned the expected status 1
+  for a differing file with no whitespace diagnostics.
+- `python3 /tmp/arani-des001a-verify.py preflight` discovered 479 resolving
+  internal links and anchors. It verified 40 aligned evidence and configuration
+  records, exact C1–C6 rows, five unchanged rubric weights totaling 100, 39
+  scenarios, 12 risks, seven policies, six hard invariants, the four stack
+  candidates and the source ledger. Changed content matched no common
+  credential, unintended personal-contact or insertion-placeholder patterns.
+  The authorized change set was one added and six modified Markdown paths,
+  with no staged or ignored changes. The branch remained work and local HEAD
+  and live main retained the approved starting SHA.
+- Protected paths came from `git ls-tree -r --name-only` at the baseline
+  minus the six authorized modifications. All 18 working copies matched the
+  SHA-256 of their `git show` baseline bytes, including AGENTS, README,
+  the Plan review, PRD, workflows, release plan and execution plan.
+
+| Protected path | Baseline and working SHA-256 |
+| --- | --- |
+| `AGENTS.md` | `4216dee333de07b60ca867e39f06ec25d1e069807f4d9ca12236e8a6b68d005d` |
+| `README.md` | `13f48a73d94c00496e01d680e6f6946f2f0f55e4ff763638c240234c749e13f0` |
+| `codex-evidence/evidence-template.md` | `99d59bc00a6343e4f2a64da6d0e5a1be9e0751a4d004560b0b2d04e6764ddb6f` |
+| `docs/codex-capability-inventory.md` | `6074f0cb06e55dd27dea3d9221649b86874fdca5e8b6154db9d35602575fb125` |
+| `docs/competition-guidelines.md` | `d39d8585d2fd1fbd2d00e3cc4c64da9951ade59e94f81a562c961aa72334e3d3` |
+| `docs/competitive-analysis.md` | `5a86b97922e84c47e611f365ab59a62ae44bb87d31b40b40067d176d49796147` |
+| `docs/engineering-execution-plan.md` | `2f1bf875147cc92f461000cf30eacb39141b76316d8952d929b77e9fb18a37f5` |
+| `docs/feasibility-and-risk-analysis.md` | `73e5cce9102a375580b3aecaadd36fa1120e9e53076af45929f546f5305ef2e2` |
+| `docs/feature-prioritization-and-release-plan.md` | `6803a391867f686f143bb994f4fba48a742460bed1cbaeb1dd80e20131f9a34e` |
+| `docs/objectives-and-success-metrics.md` | `f7b4bb65d84fe088dcd82a8de2ff6430d2fdbe38b651e0853be19d2b2147bf19` |
+| `docs/plan-stage-review.md` | `7076786856f0f8596dbd990096ff62f51ff5a96bd16104a573ab98fed32ab94f` |
+| `docs/problem-discovery.md` | `eff4d492dda540a56376f7591c70fc9e3351c24e1a91fa5864c40ab87333919e` |
+| `docs/product-differentiation.md` | `f60f5051f7569939490ad5bd268023ca871ea694995a4b8d89524b38b4a75d31` |
+| `docs/product-requirements.md` | `da72eeeed83cf9c8b16c850db89b1c6047f7879d1e43f0f5ab9d5af28c8531b1` |
+| `docs/real-world-problem-evidence.md` | `898d6e8008ea1277a962f68ab43a631ac056d681e195f68c97a3996a38b7ff06` |
+| `docs/stakeholder-research.md` | `6dfd1822770a69c0ee4c70e736393a06ee11600f3ee49a0fd947fb6537eea3e6` |
+| `docs/understand-stage-review.md` | `a55a41e644bd12d588ce2ae01bacd7792908e2b2632b55fbfcd4545abdcff8a8` |
+| `docs/user-journeys-and-workflows.md` | `a16c93fa20ac03828e17a2944d07f6f60f1c5e5a76c4dae22717bb3a852283fc` |
+
+## DES-001A-R1
+
+- **Authorization and outcome** — The participant selected React, TypeScript,
+  FastAPI, Python and PostgreSQL, superseding the initial Django recommendation
+  for subsequent Design. The participant cited unfamiliarity with Django,
+  preference for React work, maintainability and practical and interview
+  learning goals, and accepted the added integration work. Kept the original
+  evaluation and evidence history. Recommended one release origin with a
+  separate frontend source directory and modular monolith backend. Product
+  Option C and the Product Option A fallback remain unchanged.
+  [Revised architecture decision](../docs/system-architecture-and-stack-evaluation.md#des-001a-r1-decision-and-scope)
+- **Configuration** — Participant-specified GPT-6.2 Sol / High, unchanged
+  from DES-001A. Independent runtime metadata was unavailable.
+  [Selection record](model-selection-log.md)
+- **Sources and capabilities** — Git and shell, Markdown, Python standard
+  library, and bounded HTTPS curl. Codex recorded 14 HTTP 200 responses,
+  three proxy CONNECT 403 failures and one HTTP 404 across 18 attempts.
+  Retrying Vitest's license at the extensionless path succeeded. Planning-chat
+  search results are separately attributed. Prior competition-source
+  provenance remains intact. No framework behavior, database provisioning or
+  Docker daemon check ran. [Source ledger](../docs/system-architecture-and-stack-evaluation.md#des-001a-r1-source-and-environment-evidence)
+- **Preflight** — Verified local work and live main at
+  `84c00ab69462d6cec72db61bd0a1b653f71ef7a4`, origin identity, one new
+  and six modified authorized documents, no staged or ignored changes and
+  18 protected file SHA-256 values. The original verifier passed with 479
+  resolving links and 40 aligned records before revision.
+- **Handoff** — DES-002 covers scoped sessions, domain boundaries, application
+  authorization, PostgreSQL consistency, review authority, private evidence
+  and recovery. DES-003 covers API and error boundaries, replay and
+  integration. Capacity must be re-estimated. Dependency adoption, proofs,
+  implementation, deployment and publication require separate approval.
+
+### DES-001A-R1 verification
+
+- `git remote -v`, `git branch --show-current`, `git rev-parse HEAD`,
+  `git status --porcelain=v1 --ignored --untracked-files=all` and
+  `git ls-remote --exit-code origin refs/heads/main` confirmed the intended
+  repository, branch and baseline. The final branch and local and live
+  refs remained at their approved values.
+- `git diff HEAD --`, `git diff --no-index -- /dev/null docs/system-architecture-and-stack-evaluation.md`
+  and a directory comparison against the original pending work covered the
+  full seven-file diff and the R1-only edits. The tracked whitespace check
+  passed. The new-file check returned the expected no-index difference
+  status 1 with no whitespace diagnostics.
+- `python3 /tmp/arani-des001a-r1-verify.py preflight` verified 492 dynamically
+  discovered internal links and anchors, 18 matching recorded protected
+  SHA-256 values, and 41 aligned evidence and model records. It checked all
+  39 scenarios, seven policies, six hard invariants, 12 risks, six competition
+  requirements and five rubric weights totaling 100. It also checked that the
+  historical architecture text and original evidence were preserved and that
+  changes were confined to six modified Markdown files and one new Markdown
+  file, with no staged or ignored changes and no common credential,
+  unintended personal-contact or draft-placeholder patterns.
+- **Blocked and pending** — Direct documentation-site access was blocked on
+  three requests and the first Vitest license path was unavailable. Separate
+  upstream sources were inspected, including the successful Vitest license
+  retry. Real package compatibility, deployment, implementation, database
+  behavior and application checks remain pending.

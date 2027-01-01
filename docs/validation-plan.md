@@ -430,3 +430,28 @@ policy and exposed-route boundaries, and leave absent coverage pending.
 Implement and test only after the necessary Design decisions, authority,
 capacity and scope approvals. PLN-005A executed no application scenarios
 or live comparisons.
+
+## Design architecture verification handoff
+
+Use the [revised architecture recommendation and boundaries](system-architecture-and-stack-evaluation.md#revised-topology-and-application-boundaries)
+to design future checks for the deterministic Option C Level 1 walkthrough.
+The published scenario crosswalk and the original six hard-suite denominators
+remain authoritative. Clarify DD-02–DD-06, DD-08/DD-09 and DD-13 foundations
+before designing implementation proofs. Exercise scoped authorization, independent
+review and applicability, atomic receipt/version transitions, stale and duplicate
+handling, private evidence, accessible interactions and fresh-session recovery.
+Keep absent routes separate from policy tests. If the SQLite fallback is approved,
+require engine-specific contention and restore checks before a release claim.
+Preserve isolated sessions and synthetic labeling throughout.
+
+Test optional AI-01 against guided intake only after separate approval, with
+grounded precision and recall each at least 90%, the 10-second total deadline,
+critical-constraint handling, abstention, human confirmation and manual fallback.
+DES-001A and DES-001A-R1 verified documentation and inspected technical
+sources. Plan production client build and refresh/API-route separation checks,
+scoped browser sessions and CSRF cases, and PostgreSQL integration with two
+independent sessions. A local SQLite rehearsal cannot provide PostgreSQL
+concurrency evidence. Keep the exact 39 acceptance scenarios and their
+published dispositions. Plan accessible UI verification with keyboard and
+relevant assistive technology. Application behavior and proposed proofs
+remain pending.
