@@ -506,3 +506,20 @@ DES-004A inspected a rendered static SVG and checked selected solid palette
 pairs. Static artifacts supply no browser, security or accessibility
 compliance result. Preserve the original hard-suite conditions and separate
 policy-boundary tests from exposed-route verification.
+
+## Integrated Design and Implementation verification handoff
+
+The [integrated Design review](design-stage-review.md) reconciles all fourteen
+DD decisions and maps bounded Implementation tasks to published scenarios.
+For future authorized work, keep the eight test layers distinct. Prove
+atomic receipt effects, rollback, authorized replay and conflict,
+multi-workspace isolation, revocation ordering and fail-closed restore on
+isolated PostgreSQL before claiming equivalent application behavior. SQLite
+can rehearse engine-independent policy only.
+
+Run authorized browser verification through the normal single-origin entry
+after the deterministic slice is runnable. Preserve the original hard-suite
+cases and outcomes as pending until exercised at the applicable boundary.
+Design evidence and the static board cannot establish application
+accessibility, security or runtime correctness. No tests, provisioning,
+installation or release rehearsal ran in DES-005A.

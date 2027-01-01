@@ -54,6 +54,8 @@ observed tool use, prerequisites and proposed lifecycle uses.
 | DES-003A | Design | API contracts, replay, optional AI and conditional capacity estimates proposed for review. | [DES-003A](#des-003a) |
 | DES-003B | Design | Approved API and optional AI architecture published by verified fast-forward. | [DES-003B](#des-003b) |
 | DES-004A | Design | UI, interaction and accessibility proposal plus static SVG board prepared for review. | [DES-004A](#des-004a) |
+| DES-004B | Design | UI and interaction design approved for DES-005 and published. | [DES-004B](#des-004b) |
+| DES-005A | Design | Integrated Design review and conditional Implementation entry proposal documented. | [DES-005A](#des-005a) |
 | Pending | Implement, Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
 
 ## SETUP-001
@@ -2079,5 +2081,129 @@ application scenarios were exercised.
 | `docs/real-world-problem-evidence.md` | `898d6e8008ea1277a962f68ab43a631ac056d681e195f68c97a3996a38b7ff06` |
 | `docs/stakeholder-research.md` | `6dfd1822770a69c0ee4c70e736393a06ee11600f3ee49a0fd947fb6537eea3e6` |
 | `docs/system-architecture-and-stack-evaluation.md` | `12902097120c3138ff94ad9c325eb2a092614a669eeb0e0d36a63625135d52de` |
+| `docs/understand-stage-review.md` | `a55a41e644bd12d588ce2ae01bacd7792908e2b2632b55fbfcd4545abdcff8a8` |
+| `docs/user-journeys-and-workflows.md` | `a16c93fa20ac03828e17a2944d07f6f60f1c5e5a76c4dae22717bb3a852283fc` |
+
+## DES-004B
+
+- **Approval and publication** — Participant approved the UI, interaction
+  and static mockup baseline for DES-005. Codex published
+  `178a9741df30398cae236158c1d6c535f131c5cb`, parent
+  `228a46b32fc00fb29379c35d5bb147e5851a2e2d`, subject
+  `docs: establish UI UX design system and interaction mockups`, via one
+  non-forced `git push origin HEAD:refs/heads/main`. A fresh live query
+  matched. Codex reported 572 resolving links and anchors, 21 protected
+  checksums, 47 aligned records, two additions, six modifications and clean
+  local work. [Published commit](https://github.com/Dharmateja249/Arani/commit/178a9741df30398cae236158c1d6c535f131c5cb)
+- **Verifier and asset** — The staged verifier initially applied its
+  pre-staging path assertion. Codex corrected the assertion and reran
+  verification without editing the documents or SVG. Codex rendered a
+  1840 by 1872 PNG identical to the reviewed rerender, checked sixteen
+  contrast pairs and reported nonblocking Pango and GTK warnings.
+- **Planning-chat cross-check** — Participant supplies a GitHub
+  inspection of live main, exact commit message and parent, one-commit
+  comparison, all eight paths, relevant supporting sections, the
+  published UI specification and SVG, five-view description and
+  relevant interface text. Planning chat detected no script element or
+  external href or xlink:href and inspected the published Plan exit
+  requirements and AGENTS.md approval policy. It did not independently
+  render the SVG or rerun the local documentation verifier. The SVG
+  Git blob `41a9c7754db443ee093925a639f444d09375557d` also matched
+  the DES-005A preflight reading.
+- **Configuration** — Participant retained GPT-6.2 Sol / Medium.
+  Independent runtime metadata was unavailable.
+  [Selection record](model-selection-log.md)
+
+## DES-005A
+
+- **Outcome** — Integrated all fourteen DD decisions, identified
+  environment and dependency prerequisites, proposed scoped synthetic
+  fixtures and local packaging, and mapped a bounded Implementation
+  sequence. Ready conditionally for participant-approved IMP-01 only.
+  No implementation, installation, image pull, container startup,
+  database connection, provisioning or application test ran.
+  [Integrated review](../docs/design-stage-review.md)
+- **Readiness and capabilities** — Shell/Git, bounded HTTPS curl and
+  standard-library Python for metadata, Markdown checks and SHA-256.
+  Docker CLI and server version queries succeeded. The active endpoint
+  classes and image inspection were read-only. PostgreSQL CLI and server
+  binaries were absent from PATH and the local postgres:18.7 image
+  lookup returned “No such image”. Exact image digest and startup remain
+  pending. [Runtime observations](../docs/design-stage-review.md#environment-observations-and-dependency-proposal)
+- **Source provenance** — Codex made 27 bounded HTTPS requests, 25
+  returned HTTP 200 and two were blocked by proxy CONNECT 403.
+  The earlier planning-chat claim of fresh W3C retrieval during
+  DES-004A preparation lacks inspectable supporting execution evidence.
+  It remains an attributed report. Preserve Codex's separately reported
+  seven upstream W3C retrievals and two proxy blocks. DES-004B's
+  planning chat performed GitHub inspection, with no claim of new
+  external technical-source retrieval. Prior source corrections remain
+  in the historical records. [Source ledger](../docs/design-stage-review.md#technical-sources-and-provenance)
+- **Configuration** — Participant retained GPT-6.2 Sol / Medium.
+  Integrated review of approved decisions and bounded readiness
+  inspection fit this setting. Independent runtime metadata was
+  unavailable. [Selection record](model-selection-log.md)
+
+### DES-005A verification
+
+- `git remote -v`, `git branch --show-current`, `git rev-parse HEAD`,
+  `git ls-remote --exit-code origin refs/heads/main`, and
+  `git status --porcelain=v1 --ignored --untracked-files=all` confirmed
+  the repository, clean entry and matching local/live publication baseline.
+  Final verification retained work and live main at
+  `178a9741df30398cae236158c1d6c535f131c5cb`.
+- Derived 23 protected paths using `git ls-tree -r --name-only` and the
+  six authorized existing outputs. Matched `git show` baseline bytes
+  to working-copy SHA-256 values through Python. `git rev-parse` and
+  `git hash-object` confirmed the published SVG blob unchanged.
+- Read-only version and PATH checks, Python package metadata,
+  `docker version --format '{{.Server.Version}}'` and targeted
+  `docker image inspect postgres:18.7` distinguished local daemon
+  access from absent image and unverified PostgreSQL readiness. Bounded
+  `curl` and package metadata parsing supported candidate versions and
+  selected requirement and wheel-tag comparisons. No dependency resolution
+  or installation was attempted.
+- `git diff HEAD --`, `git diff --check HEAD` and
+  `git diff --no-index -- /dev/null docs/design-stage-review.md` covered
+  tracked and untracked changes. New-file no-index whitespace comparison
+  returned expected difference status 1 with no diagnostics.
+- `python3 /tmp/arani-des005a-verify.py preflight` verified 605 discovered
+  internal links and anchors, 49 aligned evidence and model records, five
+  Design workstreams, fourteen DD decisions and eight proposed implementation
+  tasks. It checked protected architecture counts, scenario sets, exact hard
+  suite conditions, completion boundaries, the source ledger, six competition
+  requirements and five unchanged rubric weights totaling 100. Changed paths
+  are one added and six modified Markdown files with no staged or ignored
+  changes and no credential, unintended contact or placeholder patterns.
+- **Corrections and limits** — Reissued the initial document-write command
+  after a local quoting error. Corrected a variable-name error in the
+  temporary verifier generator and reran verification. Neither failure
+  changed application or protected files. Proxy 403 responses and the
+  absent local image remain documented limits. No runtime compatibility,
+  database, deployment or application proof was executed.
+
+| Protected path | Baseline and working SHA-256 |
+| --- | --- |
+| `AGENTS.md` | `4216dee333de07b60ca867e39f06ec25d1e069807f4d9ca12236e8a6b68d005d` |
+| `README.md` | `13f48a73d94c00496e01d680e6f6946f2f0f55e4ff763638c240234c749e13f0` |
+| `codex-evidence/evidence-template.md` | `99d59bc00a6343e4f2a64da6d0e5a1be9e0751a4d004560b0b2d04e6764ddb6f` |
+| `docs/api-and-ai-architecture.md` | `0efcc78fc49389f30e2d2946c11958370323bb6e08c55af0f67c5682f948c4a6` |
+| `docs/codex-capability-inventory.md` | `6074f0cb06e55dd27dea3d9221649b86874fdca5e8b6154db9d35602575fb125` |
+| `docs/competition-guidelines.md` | `d39d8585d2fd1fbd2d00e3cc4c64da9951ade59e94f81a562c961aa72334e3d3` |
+| `docs/competitive-analysis.md` | `5a86b97922e84c47e611f365ab59a62ae44bb87d31b40b40067d176d49796147` |
+| `docs/design/arani-interface-board.svg` | `112c5178b9106bd30efd8ec2aff04a7065a5374417ce5ab538a9a64bcfab5460` |
+| `docs/domain-database-and-security-design.md` | `fe5381a95340f4f6cd6f80013ed64f574174ed749ee00b671f6f58f8d8664976` |
+| `docs/engineering-execution-plan.md` | `2f1bf875147cc92f461000cf30eacb39141b76316d8952d929b77e9fb18a37f5` |
+| `docs/feasibility-and-risk-analysis.md` | `73e5cce9102a375580b3aecaadd36fa1120e9e53076af45929f546f5305ef2e2` |
+| `docs/feature-prioritization-and-release-plan.md` | `6803a391867f686f143bb994f4fba48a742460bed1cbaeb1dd80e20131f9a34e` |
+| `docs/objectives-and-success-metrics.md` | `f7b4bb65d84fe088dcd82a8de2ff6430d2fdbe38b651e0853be19d2b2147bf19` |
+| `docs/plan-stage-review.md` | `7076786856f0f8596dbd990096ff62f51ff5a96bd16104a573ab98fed32ab94f` |
+| `docs/problem-discovery.md` | `eff4d492dda540a56376f7591c70fc9e3351c24e1a91fa5864c40ab87333919e` |
+| `docs/product-differentiation.md` | `f60f5051f7569939490ad5bd268023ca871ea694995a4b8d89524b38b4a75d31` |
+| `docs/product-requirements.md` | `da72eeeed83cf9c8b16c850db89b1c6047f7879d1e43f0f5ab9d5af28c8531b1` |
+| `docs/real-world-problem-evidence.md` | `898d6e8008ea1277a962f68ab43a631ac056d681e195f68c97a3996a38b7ff06` |
+| `docs/stakeholder-research.md` | `6dfd1822770a69c0ee4c70e736393a06ee11600f3ee49a0fd947fb6537eea3e6` |
+| `docs/system-architecture-and-stack-evaluation.md` | `12902097120c3138ff94ad9c325eb2a092614a669eeb0e0d36a63625135d52de` |
+| `docs/ui-ux-and-interaction-design.md` | `efae8341717690d8defdd1c0e5f4bd6083d0303123ca911b07dd24c0afd87f25` |
 | `docs/understand-stage-review.md` | `a55a41e644bd12d588ce2ae01bacd7792908e2b2632b55fbfcd4545abdcff8a8` |
 | `docs/user-journeys-and-workflows.md` | `a16c93fa20ac03828e17a2944d07f6f60f1c5e5a76c4dae22717bb3a852283fc` |
