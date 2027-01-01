@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1840 1872" width="1840" height="1872" role="img" aria-labelledby="board-title board-desc" xml:lang="en">
+<title id="board-title">Arani interface board for the fictional evaluator walkthrough</title>
+<desc id="board-desc">Five static design concepts show eligible opportunities, a student contribution draft following a revision request, an independent owner review before deciding, private evidence after the owner requests revision, and a narrow screen for the same opportunity. All actors and work are fictional. Delivery and the two review tracks are shown separately.</desc>
+<style>text { font-family: system-ui, sans-serif; } .editorial { font-family: Georgia, serif; }</style>
+<rect x="0" y="0" width="1840" height="1872" rx="0" fill="#EDF1E9"/>
+<rect x="0" y="0" width="1840" height="230" rx="0" fill="#112D28"/>
+<g transform="translate(72 40)" fill="none" stroke="#D79C59" stroke-width="1.8" stroke-linejoin="round"><path d="M0 15 9 0l9 15H0Zm4-4h10M9 0v15"/><path d="M19 2v6m-3-3h6"/></g>
+<text x="108" y="55" font-size="25" font-weight="650" fill="#FFFFFF" class="editorial">Arani</text>
+<text x="72" y="137" font-size="63" font-weight="500" fill="#FFFFFF" class="editorial">Ignite what you know.</text>
+<text x="76" y="189" font-size="19" font-weight="400" fill="#DBE8DA">Interface concepts for a fictional contribution journey</text>
+<path d="M75 208L625 208" stroke="#577367" fill="none"/>
+<g fill="none" stroke="#5E8273" stroke-width="1.2"><path d="M1245 210c95-127 143-165 344-176 43-2 102-7 171-34M1297 222c112-118 151-116 256-135 112-21 169-15 243-82M1376 229c127-96 167-103 269-114 67-7 119-32 179-72M1470 229c105-63 211-74 277-109 30-16 52-26 90-72"/></g>
+<circle cx="1590" cy="85" r="5" fill="#C78339"/>
+<circle cx="1665" cy="119" r="6" fill="#C78339"/>
+<circle cx="1490" cy="207" r="4" fill="#C78339"/>
+<text x="1450" y="200" font-size="13" font-weight="700" fill="#DBE8DA">DISCOVER  /  CONTRIBUTE  /  REVIEW</text>
+<text x="72" y="262" font-size="12" font-weight="700" fill="#4E625B">01  /  STUDENT</text>
+<text x="72" y="291" font-size="26" font-weight="650" fill="#112D28" class="editorial">Discovery</text>
+<text x="72" y="313" font-size="12" font-weight="400" fill="#4E625B">Browse eligible work before confirming a scope.</text>
+<g id="student-discovery" transform="translate(72 334)">
+<rect x="0" y="3" width="830" height="486" rx="14" fill="#DDE5D9"/>
+<rect x="0" y="0" width="830" height="486" rx="14" fill="#F7F8F4" stroke="#DCE4DA" stroke-width="1"/>
+<rect x="0" y="0" width="830" height="56" rx="14" fill="#112D28"/>
+<rect x="0" y="37" width="830" height="19" rx="0" fill="#112D28"/>
+<g transform="translate(22 19)" fill="none" stroke="#D79C59" stroke-width="1.8" stroke-linejoin="round"><path d="M0 15 9 0l9 15H0Zm4-4h10M9 0v15"/><path d="M19 2v6m-3-3h6"/></g>
+<text x="54" y="34" font-size="20" font-weight="650" fill="#FFFFFF" class="editorial">Arani</text>
+<text x="148" y="34" font-size="13" font-weight="650" fill="#FFFFFF">Discover</text>
+<rect x="505" y="15" width="127" height="26" rx="13" fill="#28463E"/>
+<text x="515" y="32" font-size="11" font-weight="650" fill="#FFFFFF">Fictional demo</text>
+<rect x="646" y="11" width="164" height="34" rx="7" fill="#28463E"/>
+<text x="660" y="32" font-size="12" font-weight="650" fill="#FFFFFF">Fictional student</text>
+<text x="788" y="32" font-size="13" font-weight="700" fill="#FFFFFF">⌄</text>
+<text x="24" y="96" font-size="32" font-weight="600" fill="#112D28" class="editorial">Find a problem to work on</text>
+<text x="24" y="120" font-size="14" font-weight="400" fill="#4E625B">Use a concept you know to make one bounded contribution.</text>
+<rect x="24" y="135" width="781" height="55" rx="9" fill="#FFFFFF" stroke="#DCE4DA" stroke-width="1"/>
+<text x="40" y="163" font-size="12" font-weight="700" fill="#112D28">Eligibility</text>
+<rect x="124" y="149" width="108" height="26" rx="13" fill="#E7EFE8"/>
+<text x="134" y="166" font-size="11" font-weight="650" fill="#112D28">Eligible ▾</text>
+<text x="264" y="163" font-size="12" font-weight="400" fill="#4E625B">Confirmed briefs only</text>
+<rect x="24" y="207" width="490" height="226" rx="12" fill="#FFFFFF" stroke="#DCE4DA" stroke-width="1"/>
+<rect x="24" y="207" width="490" height="66" rx="12" fill="#E5EFE3"/>
+<rect x="24" y="249" width="490" height="24" rx="0" fill="#E5EFE3"/>
+<path d="M34 262c66-30 89-29 117-14 49 25 99-48 158-20 79 38 100-9 190-10M34 272c69-25 100-20 134-8 37 12 91-37 135-22 75 26 123-3 197-11" fill="none" stroke="#719887" stroke-width="1.3"/>
+<rect x="42" y="224" width="92" height="26" rx="13" fill="#E7F4EB"/>
+<text x="52" y="241" font-size="11" font-weight="650" fill="#1F593B">Eligible</text>
+<text x="42" y="302" font-size="24" font-weight="650" fill="#112D28" class="editorial">Rainwater for a library garden</text>
+<text x="42" y="325" font-size="14" font-weight="400" fill="#4E625B">Estimate supply from a fictional library roof.</text>
+<text x="42" y="351" font-size="12" font-weight="700" fill="#112D28">Academic concept</text>
+<text x="164" y="351" font-size="13" font-weight="400" fill="#4E625B">Water balance</text>
+<text x="42" y="371" font-size="12" font-weight="400" fill="#4E625B">Brief v1 · Fictional library</text>
+<rect x="42" y="380" width="113" height="42" rx="8" fill="#112D28"/>
+<text x="55" y="406" font-size="13" font-weight="650" fill="#FFFFFF">Open brief</text>
+<rect x="530" y="207" width="275" height="226" rx="12" fill="#FFFFFF" stroke="#DCE4DA" stroke-width="1"/>
+<rect x="548" y="222" width="91" height="26" rx="13" fill="#E7F4EB"/>
+<text x="558" y="239" font-size="11" font-weight="650" fill="#1F593B">Eligible</text>
+<text x="548" y="278" font-size="19" font-weight="650" fill="#112D28" class="editorial">School courtyard shade</text>
+<text x="548" y="304" font-size="13" font-weight="400" fill="#4E625B">Compare two locations using</text>
+<text x="548" y="324" font-size="13" font-weight="400" fill="#4E625B">a fictional sun-path record.</text>
+<text x="548" y="350" font-size="12" font-weight="700" fill="#112D28">Solar geometry · Brief v1</text>
+<rect x="548" y="380" width="113" height="42" rx="8" fill="#FFFFFF" stroke="#6C8378" stroke-width="1"/>
+<text x="561" y="406" font-size="13" font-weight="650" fill="#112D28">Open brief</text>
+</g>
+<text x="940" y="262" font-size="12" font-weight="700" fill="#4E625B">02  /  STUDENT</text>
+<text x="940" y="291" font-size="26" font-weight="650" fill="#112D28" class="editorial">Contribution workspace</text>
+<text x="940" y="313" font-size="12" font-weight="400" fill="#4E625B">The current draft and the last delivered artifact remain distinct.</text>
+<g id="contribution-workspace" transform="translate(940 334)">
+<rect x="0" y="3" width="830" height="486" rx="14" fill="#DDE5D9"/>
+<rect x="0" y="0" width="830" height="486" rx="14" fill="#F7F8F4" stroke="#DCE4DA" stroke-width="1"/>
+<rect x="0" y="0" width="830" height="56" rx="14" fill="#112D28"/>
+<rect x="0" y="37" width="830" height="19" rx="0" fill="#112D28"/>
+<g transform="translate(22 19)" fill="none" stroke="#D79C59" stroke-width="1.8" stroke-linejoin="round"><path d="M0 15 9 0l9 15H0Zm4-4h10M9 0v15"/><path d="M19 2v6m-3-3h6"/></g>
+<text x="54" y="34" font-size="20" font-weight="650" fill="#FFFFFF" class="editorial">Arani</text>
+<text x="148" y="34" font-size="13" font-weight="650" fill="#FFFFFF">My contribution</text>
+<rect x="505" y="15" width="127" height="26" rx="13" fill="#28463E"/>
+<text x="515" y="32" font-size="11" font-weight="650" fill="#FFFFFF">Fictional demo</text>
+<rect x="646" y="11" width="164" height="34" rx="7" fill="#28463E"/>
+<text x="660" y="32" font-size="12" font-weight="650" fill="#FFFFFF">Fictional student</text>
+<text x="788" y="32" font-size="13" font-weight="700" fill="#FFFFFF">⌄</text>
+<text x="24" y="91" font-size="28" font-weight="650" fill="#112D28" class="editorial">Rainwater for a library garden</text>
+<text x="24" y="115" font-size="13" font-weight="400" fill="#4E625B">Revision draft · Scope v1 · Draft rev 3</text>
+<rect x="24" y="132" width="502" height="309" rx="12" fill="#FFFFFF" stroke="#DCE4DA" stroke-width="1"/>
+<text x="42" y="158" font-size="19" font-weight="650" fill="#112D28" class="editorial">Academic rationale</text>
+<rect x="337" y="140" width="170" height="26" rx="13" fill="#FAEDD8"/>
+<text x="347" y="157" font-size="11" font-weight="650" fill="#70420F">Unsaved draft</text>
+<text x="42" y="186" font-size="11" font-weight="700" fill="#4E625B">PERMITTED REFERENCE</text>
+<text x="190" y="186" font-size="13" font-weight="650" fill="#23476A">Water balance · Source v1</text>
+<text x="42" y="209" font-size="12" font-weight="700" fill="#112D28">Decision</text>
+<rect x="42" y="218" width="467" height="47" rx="8" fill="#FFFFFF" stroke="#6C8378" stroke-width="1"/>
+<text x="54" y="239" font-size="13" font-weight="400" fill="#202A32">Separate roof supply from garden demand.</text>
+<text x="42" y="291" font-size="12" font-weight="700" fill="#112D28">Rationale</text>
+<rect x="42" y="300" width="467" height="63" rx="8" fill="#FFFFFF" stroke="#6C8378" stroke-width="1"/>
+<text x="54" y="321" font-size="13" font-weight="400" fill="#202A32">Estimate runoff first. Explain overflow separately</text>
+<text x="54" y="338" font-size="13" font-weight="400" fill="#202A32">when supply exceeds the storage limit.</text>
+<rect x="42" y="389" width="122" height="42" rx="8" fill="#112D28"/>
+<text x="55" y="415" font-size="13" font-weight="650" fill="#FFFFFF">Save draft</text>
+<rect x="176" y="389" width="152" height="42" rx="8" fill="#FFFFFF" stroke="#6C8378" stroke-width="1"/>
+<text x="189" y="415" font-size="13" font-weight="650" fill="#112D28">Review delivery</text>
+<rect x="542" y="132" width="263" height="309" rx="12" fill="#E7EFE8"/>
+<text x="557" y="159" font-size="17" font-weight="650" fill="#112D28" class="editorial">Evaluation basis</text>
+<text x="557" y="184" font-size="13" font-weight="650" fill="#112D28">Scope v1 · Brief v1</text>
+<text x="557" y="207" font-size="12" font-weight="400" fill="#4E625B">Use the permitted fixture notes.</text>
+<text x="557" y="224" font-size="12" font-weight="400" fill="#4E625B">Deliver a bounded estimate.</text>
+<path d="M557 239L788 239" stroke="#DCE4DA" fill="none"/>
+<text x="557" y="262" font-size="11" font-weight="700" fill="#4E625B">LAST DELIVERED · ARTIFACT V2</text>
+<rect x="557" y="274" width="154" height="26" rx="13" fill="#E7F4EB"/>
+<text x="567" y="291" font-size="11" font-weight="650" fill="#1F593B">Academic approved</text>
+<rect x="557" y="308" width="187" height="26" rx="13" fill="#FAEDD8"/>
+<text x="567" y="325" font-size="11" font-weight="650" fill="#70420F">Owner revision requested</text>
+<text x="557" y="366" font-size="12" font-weight="700" fill="#23476A">Review reasons and receipt</text>
+<text x="557" y="389" font-size="11" font-weight="400" fill="#4E625B">Draft edits leave Artifact v2 intact.</text>
+</g>
+<text x="72" y="858" font-size="12" font-weight="700" fill="#4E625B">03  /  OWNER REVIEWER</text>
+<text x="72" y="887" font-size="26" font-weight="650" fill="#112D28" class="editorial">Independent review</text>
+<text x="72" y="909" font-size="12" font-weight="400" fill="#4E625B">An assigned owner reviews the exact delivered basis.</text>
+<g id="review-workspace" transform="translate(72 930)">
+<rect x="0" y="3" width="830" height="486" rx="14" fill="#DDE5D9"/>
+<rect x="0" y="0" width="830" height="486" rx="14" fill="#F7F8F4" stroke="#DCE4DA" stroke-width="1"/>
+<rect x="0" y="0" width="830" height="56" rx="14" fill="#112D28"/>
+<rect x="0" y="37" width="830" height="19" rx="0" fill="#112D28"/>
+<g transform="translate(22 19)" fill="none" stroke="#D79C59" stroke-width="1.8" stroke-linejoin="round"><path d="M0 15 9 0l9 15H0Zm4-4h10M9 0v15"/><path d="M19 2v6m-3-3h6"/></g>
+<text x="54" y="34" font-size="20" font-weight="650" fill="#FFFFFF" class="editorial">Arani</text>
+<text x="148" y="34" font-size="13" font-weight="650" fill="#FFFFFF">Assigned reviews</text>
+<rect x="505" y="15" width="127" height="26" rx="13" fill="#28463E"/>
+<text x="515" y="32" font-size="11" font-weight="650" fill="#FFFFFF">Fictional demo</text>
+<rect x="646" y="11" width="164" height="34" rx="7" fill="#28463E"/>
+<text x="660" y="32" font-size="12" font-weight="650" fill="#FFFFFF">Fictional owner</text>
+<text x="788" y="32" font-size="13" font-weight="700" fill="#FFFFFF">⌄</text>
+<text x="24" y="91" font-size="28" font-weight="650" fill="#112D28" class="editorial">Review rainwater estimate</text>
+<text x="24" y="114" font-size="13" font-weight="400" fill="#4E625B">Artifact v2 · Scope v1 · Owner criterion v1</text>
+<rect x="24" y="132" width="407" height="307" rx="12" fill="#FFFFFF" stroke="#DCE4DA" stroke-width="1"/>
+<text x="42" y="161" font-size="19" font-weight="650" fill="#112D28" class="editorial">Delivered Artifact v2</text>
+<text x="42" y="188" font-size="14" font-weight="650" fill="#202A32">Rainwater for a library garden</text>
+<text x="42" y="210" font-size="12" font-weight="400" fill="#4E625B">Receipt D-002 · Delivery confirmed</text>
+<path d="M42 226L412 226" stroke="#DCE4DA" fill="none"/>
+<text x="42" y="250" font-size="11" font-weight="700" fill="#4E625B">OWNER CRITERION V1</text>
+<text x="42" y="273" font-size="13" font-weight="400" fill="#202A32">Explain how much water can be stored.</text>
+<text x="42" y="292" font-size="13" font-weight="400" fill="#202A32">Explain overflow when storage is full.</text>
+<text x="42" y="329" font-size="11" font-weight="700" fill="#4E625B">PERMITTED REFERENCE</text>
+<text x="42" y="353" font-size="13" font-weight="650" fill="#23476A">Fictional library brief · Brief v1</text>
+<text x="42" y="399" font-size="13" font-weight="700" fill="#23476A">View exact receipt</text>
+<rect x="448" y="132" width="357" height="307" rx="12" fill="#FFFFFF" stroke="#DCE4DA" stroke-width="1"/>
+<rect x="465" y="147" width="135" height="26" rx="13" fill="#EBF2F8"/>
+<text x="475" y="164" font-size="11" font-weight="650" fill="#23476A">Owner pending</text>
+<rect x="611" y="147" width="168" height="26" rx="13" fill="#E7F4EB"/>
+<text x="621" y="164" font-size="11" font-weight="650" fill="#1F593B">Academic approved</text>
+<text x="465" y="202" font-size="19" font-weight="650" fill="#112D28" class="editorial">Owner decision</text>
+<text x="465" y="230" font-size="12" font-weight="700" fill="#112D28">Outcome</text>
+<rect x="465" y="240" width="322" height="39" rx="7" fill="#FFFFFF" stroke="#6C8378" stroke-width="1"/>
+<text x="477" y="264" font-size="13" font-weight="650" fill="#202A32">Request revision</text>
+<text x="765" y="264" font-size="12" font-weight="400" fill="#4E625B">⌄</text>
+<text x="465" y="298" font-size="12" font-weight="700" fill="#112D28">Reason</text>
+<rect x="465" y="307" width="322" height="56" rx="8" fill="#FFFFFF" stroke="#6C8378" stroke-width="1"/>
+<text x="477" y="328" font-size="13" font-weight="400" fill="#202A32">Explain what happens when the tank is full.</text>
+<rect x="465" y="386" width="163" height="42" rx="8" fill="#112D28"/>
+<text x="478" y="412" font-size="13" font-weight="650" fill="#FFFFFF">Record owner decision</text>
+<text x="643" y="410" font-size="11" font-weight="400" fill="#4E625B">Owner track only</text>
+</g>
+<text x="940" y="858" font-size="12" font-weight="700" fill="#4E625B">04  /  STUDENT</text>
+<text x="940" y="887" font-size="26" font-weight="650" fill="#112D28" class="editorial">Private contribution evidence</text>
+<text x="940" y="909" font-size="12" font-weight="400" fill="#4E625B">A receipt, a rationale and two separate review results.</text>
+<g id="private-evidence" transform="translate(940 930)">
+<rect x="0" y="3" width="830" height="486" rx="14" fill="#DDE5D9"/>
+<rect x="0" y="0" width="830" height="486" rx="14" fill="#F7F8F4" stroke="#DCE4DA" stroke-width="1"/>
+<rect x="0" y="0" width="830" height="56" rx="14" fill="#112D28"/>
+<rect x="0" y="37" width="830" height="19" rx="0" fill="#112D28"/>
+<g transform="translate(22 19)" fill="none" stroke="#D79C59" stroke-width="1.8" stroke-linejoin="round"><path d="M0 15 9 0l9 15H0Zm4-4h10M9 0v15"/><path d="M19 2v6m-3-3h6"/></g>
+<text x="54" y="34" font-size="20" font-weight="650" fill="#FFFFFF" class="editorial">Arani</text>
+<text x="148" y="34" font-size="13" font-weight="650" fill="#FFFFFF">Private evidence</text>
+<rect x="505" y="15" width="127" height="26" rx="13" fill="#28463E"/>
+<text x="515" y="32" font-size="11" font-weight="650" fill="#FFFFFF">Fictional demo</text>
+<rect x="646" y="11" width="164" height="34" rx="7" fill="#28463E"/>
+<text x="660" y="32" font-size="12" font-weight="650" fill="#FFFFFF">Fictional student</text>
+<text x="788" y="32" font-size="13" font-weight="700" fill="#FFFFFF">⌄</text>
+<text x="24" y="94" font-size="31" font-weight="650" fill="#112D28" class="editorial">Contribution evidence</text>
+<text x="24" y="119" font-size="13" font-weight="400" fill="#4E625B">Rainwater for a library garden · Artifact v2 · Scope v1</text>
+<rect x="638" y="82" width="165" height="26" rx="13" fill="#EBF2F8"/>
+<text x="648" y="99" font-size="11" font-weight="650" fill="#23476A">Private view</text>
+<rect x="24" y="140" width="781" height="119" rx="12" fill="#FFFFFF" stroke="#DCE4DA" stroke-width="1"/>
+<text x="43" y="166" font-size="18" font-weight="650" fill="#112D28" class="editorial">Separate roof supply from garden demand.</text>
+<text x="43" y="191" font-size="13" font-weight="400" fill="#4E625B">Attributed to the fictional student · Water balance · Source v1</text>
+<text x="43" y="217" font-size="13" font-weight="650" fill="#23476A">Receipt D-002 · Delivery confirmed</text>
+<text x="412" y="217" font-size="13" font-weight="400" fill="#4E625B">Assistance disclosed: none</text>
+<rect x="24" y="277" width="382" height="92" rx="10" fill="#E7F4EB"/>
+<text x="42" y="302" font-size="13" font-weight="650" fill="#112D28">Academic review</text>
+<text x="42" y="329" font-size="17" font-weight="700" fill="#1F593B">Approved · Artifact v2</text>
+<text x="42" y="351" font-size="12" font-weight="400" fill="#4E625B">Academic criterion v1</text>
+<rect x="423" y="277" width="382" height="92" rx="10" fill="#FAEDD8"/>
+<text x="441" y="302" font-size="13" font-weight="650" fill="#112D28">Owner review</text>
+<text x="441" y="329" font-size="16" font-weight="700" fill="#70420F">Revision requested · Artifact v2</text>
+<text x="441" y="351" font-size="12" font-weight="400" fill="#4E625B">Owner criterion v1</text>
+<rect x="24" y="388" width="781" height="53" rx="9" fill="#E7EFE8"/>
+<text x="43" y="420" font-size="13" font-weight="650" fill="#112D28">Evidence is private. Sharing is disabled.</text>
+<text x="607" y="420" font-size="13" font-weight="650" fill="#23476A">View permitted history</text>
+</g>
+<text x="72" y="1451" font-size="12" font-weight="700" fill="#4E625B">05  /  NARROW VIEW</text>
+<text x="72" y="1480" font-size="26" font-weight="650" fill="#112D28" class="editorial">Brief detail</text>
+<text x="72" y="1502" font-size="12" font-weight="400" fill="#4E625B">Scope and prerequisites appear before selection.</text>
+<g id="narrow-brief" transform="translate(72 1522)">
+<rect x="0" y="2" width="342" height="300" rx="12" fill="#DDE5D9"/>
+<rect x="0" y="0" width="342" height="300" rx="12" fill="#F7F8F4" stroke="#DCE4DA" stroke-width="1"/>
+<rect x="0" y="0" width="342" height="43" rx="12" fill="#112D28"/>
+<rect x="0" y="29" width="342" height="14" rx="0" fill="#112D28"/>
+<g transform="translate(15 13)" fill="none" stroke="#D79C59" stroke-width="1.8" stroke-linejoin="round"><path d="M0 15 9 0l9 15H0Zm4-4h10M9 0v15"/><path d="M19 2v6m-3-3h6"/></g>
+<text x="48" y="27" font-size="17" font-weight="650" fill="#FFFFFF" class="editorial">Arani</text>
+<rect x="152" y="8" width="174" height="26" rx="13" fill="#28463E"/>
+<text x="162" y="25" font-size="10" font-weight="650" fill="#FFFFFF">Fictional demo · Student</text>
+<text x="17" y="72" font-size="12" font-weight="650" fill="#23476A">‹  Discover</text>
+<text x="17" y="102" font-size="23" font-weight="650" fill="#112D28" class="editorial">Rainwater for a library</text>
+<text x="17" y="127" font-size="23" font-weight="650" fill="#112D28" class="editorial">garden</text>
+<text x="17" y="150" font-size="12" font-weight="400" fill="#4E625B">Brief v1 · Water balance</text>
+<rect x="17" y="165" width="308" height="73" rx="8" fill="#FFFFFF" stroke="#DCE4DA" stroke-width="1"/>
+<text x="29" y="186" font-size="12" font-weight="700" fill="#112D28">Prerequisite: fixture notes</text>
+<text x="29" y="208" font-size="12" font-weight="400" fill="#4E625B">Available for this fictional task.</text>
+<text x="29" y="224" font-size="12" font-weight="400" fill="#4E625B">Scope: one bounded runoff estimate.</text>
+<rect x="17" y="247" width="174" height="42" rx="8" fill="#112D28"/>
+<text x="30" y="273" font-size="13" font-weight="650" fill="#FFFFFF">Select tentatively</text>
+</g>
+<g id="reading-sequence" transform="translate(465 1501)">
+<rect x="0" y="0" width="1305" height="307" rx="15" fill="#FFFFFF" stroke="#DCE4DA" stroke-width="1"/>
+<text x="32" y="47" font-size="30" font-weight="650" fill="#112D28" class="editorial">From problem to evidence</text>
+<text x="32" y="76" font-size="15" font-weight="400" fill="#4E625B">Keep the next action and its current basis visible together.</text>
+<path d="M32 105L1273 105" stroke="#DCE4DA" fill="none"/>
+<rect x="32" y="132" width="42" height="26" rx="13" fill="#E7EFE8"/>
+<text x="42" y="149" font-size="11" font-weight="650" fill="#112D28">01</text>
+<text x="32" y="186" font-size="18" font-weight="650" fill="#112D28" class="editorial">Discover</text>
+<text x="32" y="216" font-size="13" font-weight="400" fill="#4E625B">Read the brief and</text>
+<text x="32" y="235" font-size="13" font-weight="400" fill="#4E625B">its academic source.</text>
+<rect x="283" y="132" width="42" height="26" rx="13" fill="#E7EFE8"/>
+<text x="293" y="149" font-size="11" font-weight="650" fill="#112D28">02</text>
+<text x="283" y="186" font-size="18" font-weight="650" fill="#112D28" class="editorial">Confirm scope</text>
+<text x="283" y="216" font-size="13" font-weight="400" fill="#4E625B">Activate the exact</text>
+<text x="283" y="235" font-size="13" font-weight="400" fill="#4E625B">permitted selection.</text>
+<rect x="534" y="132" width="42" height="26" rx="13" fill="#E7EFE8"/>
+<text x="544" y="149" font-size="11" font-weight="650" fill="#112D28">03</text>
+<text x="534" y="186" font-size="18" font-weight="650" fill="#112D28" class="editorial">Deliver</text>
+<text x="534" y="216" font-size="13" font-weight="400" fill="#4E625B">Keep the receipt tied</text>
+<text x="534" y="235" font-size="13" font-weight="400" fill="#4E625B">to the artifact version.</text>
+<rect x="785" y="132" width="42" height="26" rx="13" fill="#E7EFE8"/>
+<text x="795" y="149" font-size="11" font-weight="650" fill="#112D28">04</text>
+<text x="785" y="186" font-size="18" font-weight="650" fill="#112D28" class="editorial">Review</text>
+<text x="785" y="216" font-size="13" font-weight="400" fill="#4E625B">Show academic and</text>
+<text x="785" y="235" font-size="13" font-weight="400" fill="#4E625B">owner status separately.</text>
+<rect x="1036" y="132" width="42" height="26" rx="13" fill="#E7EFE8"/>
+<text x="1046" y="149" font-size="11" font-weight="650" fill="#112D28">05</text>
+<text x="1036" y="186" font-size="18" font-weight="650" fill="#112D28" class="editorial">Inspect evidence</text>
+<text x="1036" y="216" font-size="13" font-weight="400" fill="#4E625B">Show permitted claims</text>
+<text x="1036" y="235" font-size="13" font-weight="400" fill="#4E625B">and provenance privately.</text>
+<path d="M32 258L1273 258" stroke="#DCE4DA" fill="none"/>
+<text x="32" y="284" font-size="12" font-weight="400" fill="#4E625B">Static design board · Original fictional content · No live controls</text>
+</g>
+</svg>

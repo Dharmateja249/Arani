@@ -490,3 +490,19 @@ minimum applicable M-01 and M-06 counts, critical-constraint handling,
 human confirmation and the total ten-second deadline. Distinguish attempt,
 family, item and paired-task counts. DES-003A verified documentation and
 sources. Application and evaluation evidence are pending.
+
+## UI and accessibility verification handoff
+
+The [interaction design and static board](ui-ux-and-interaction-design.md)
+map all eleven UI identifiers and all 39 published acceptance scenarios.
+Future keyboard, screen-reader, zoom/reflow, touch-target and motion checks
+should use the same fictional actors and established API behavior. Verify
+visible focus and focus return, stale-session and stale-version recovery,
+unknown delivery reconciliation, separate review tracks and explicit private
+synthetic evidence. Conditional authoring, sharing and AI have separate gates.
+A hidden control alone does not test authorization or denied database effects.
+
+DES-004A inspected a rendered static SVG and checked selected solid palette
+pairs. Static artifacts supply no browser, security or accessibility
+compliance result. Preserve the original hard-suite conditions and separate
+policy-boundary tests from exposed-route verification.

@@ -52,6 +52,8 @@ observed tool use, prerequisites and proposed lifecycle uses.
 | DES-002A | Design | Domain, PostgreSQL and security design proposed for review. | [DES-002A](#des-002a) |
 | DES-002B | Design | Domain, PostgreSQL and security design approved for subsequent Design and published. | [DES-002B](#des-002b) |
 | DES-003A | Design | API contracts, replay, optional AI and conditional capacity estimates proposed for review. | [DES-003A](#des-003a) |
+| DES-003B | Design | Approved API and optional AI architecture published by verified fast-forward. | [DES-003B](#des-003b) |
+| DES-004A | Design | UI, interaction and accessibility proposal plus static SVG board prepared for review. | [DES-004A](#des-004a) |
 | Pending | Implement, Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
 
 ## SETUP-001
@@ -1944,6 +1946,124 @@ application scenarios were exercised.
 | `AGENTS.md` | `4216dee333de07b60ca867e39f06ec25d1e069807f4d9ca12236e8a6b68d005d` |
 | `README.md` | `13f48a73d94c00496e01d680e6f6946f2f0f55e4ff763638c240234c749e13f0` |
 | `codex-evidence/evidence-template.md` | `99d59bc00a6343e4f2a64da6d0e5a1be9e0751a4d004560b0b2d04e6764ddb6f` |
+| `docs/codex-capability-inventory.md` | `6074f0cb06e55dd27dea3d9221649b86874fdca5e8b6154db9d35602575fb125` |
+| `docs/competition-guidelines.md` | `d39d8585d2fd1fbd2d00e3cc4c64da9951ade59e94f81a562c961aa72334e3d3` |
+| `docs/competitive-analysis.md` | `5a86b97922e84c47e611f365ab59a62ae44bb87d31b40b40067d176d49796147` |
+| `docs/domain-database-and-security-design.md` | `fe5381a95340f4f6cd6f80013ed64f574174ed749ee00b671f6f58f8d8664976` |
+| `docs/engineering-execution-plan.md` | `2f1bf875147cc92f461000cf30eacb39141b76316d8952d929b77e9fb18a37f5` |
+| `docs/feasibility-and-risk-analysis.md` | `73e5cce9102a375580b3aecaadd36fa1120e9e53076af45929f546f5305ef2e2` |
+| `docs/feature-prioritization-and-release-plan.md` | `6803a391867f686f143bb994f4fba48a742460bed1cbaeb1dd80e20131f9a34e` |
+| `docs/objectives-and-success-metrics.md` | `f7b4bb65d84fe088dcd82a8de2ff6430d2fdbe38b651e0853be19d2b2147bf19` |
+| `docs/plan-stage-review.md` | `7076786856f0f8596dbd990096ff62f51ff5a96bd16104a573ab98fed32ab94f` |
+| `docs/problem-discovery.md` | `eff4d492dda540a56376f7591c70fc9e3351c24e1a91fa5864c40ab87333919e` |
+| `docs/product-differentiation.md` | `f60f5051f7569939490ad5bd268023ca871ea694995a4b8d89524b38b4a75d31` |
+| `docs/product-requirements.md` | `da72eeeed83cf9c8b16c850db89b1c6047f7879d1e43f0f5ab9d5af28c8531b1` |
+| `docs/real-world-problem-evidence.md` | `898d6e8008ea1277a962f68ab43a631ac056d681e195f68c97a3996a38b7ff06` |
+| `docs/stakeholder-research.md` | `6dfd1822770a69c0ee4c70e736393a06ee11600f3ee49a0fd947fb6537eea3e6` |
+| `docs/system-architecture-and-stack-evaluation.md` | `12902097120c3138ff94ad9c325eb2a092614a669eeb0e0d36a63625135d52de` |
+| `docs/understand-stage-review.md` | `a55a41e644bd12d588ce2ae01bacd7792908e2b2632b55fbfcd4545abdcff8a8` |
+| `docs/user-journeys-and-workflows.md` | `a16c93fa20ac03828e17a2944d07f6f60f1c5e5a76c4dae22717bb3a852283fc` |
+
+## DES-003B
+
+- **Outcome** — Participant approved versioned REST, authorized replay,
+  provisional timeout budgets, and gated draft-only AI design for DES-004.
+  Codex published seven reviewed paths by a single non-forced
+  `git push origin HEAD:refs/heads/main`. Fresh live main matched
+  `228a46b32fc00fb29379c35d5bb147e5851a2e2d`, parent
+  `386aee1f045e8502c5caf1d00c7976cfc20805d3`, subject
+  `docs: establish API contracts and optional AI architecture`.
+  Local work was clean. [Published commit](https://github.com/Dharmateja249/Arani/commit/228a46b32fc00fb29379c35d5bb147e5851a2e2d)
+- **Verification and correction** — Codex reported 542 resolved links and
+  anchors, 20 protected checksums, 45 aligned records and 31 routes. A
+  verifier phrase assertion was corrected to match the design's closure
+  of the read transaction before the AI call. Documentation was unchanged.
+- **Planning-chat cross-check** — Participant supplied a separate
+  planning-chat check of live main, exact parent and message, one-commit
+  comparison, the seven paths and relevant sections, endpoint inventory
+  and handoff. It retrieved published workflow and Plan review documents
+  and did not rerun Codex's local verifier.
+- **Configuration** — Participant approved High-to-Medium while retaining
+  GPT-6.2 Sol for deterministic publication checks. Runtime metadata was
+  unavailable. [Selection record](model-selection-log.md)
+
+## DES-004A
+
+- **Scope and outcome** — UI/UX proposal recommends role workspaces with a
+  guided student flow, separate reviewer tracks, accessible interaction
+  patterns, safe recovery and private fictional evidence. It adds an
+  original five-concept static SVG board. Published architecture, 21
+  database tables and 31 candidate API routes remain unchanged.
+  [UI proposal](../docs/ui-ux-and-interaction-design.md) ·
+  [Static board](../docs/design/arani-interface-board.svg)
+- **Configuration** — Participant retained GPT-6.2 Sol / Medium. Established
+  interfaces constrain the proposal. High was an alternative if consequential
+  interaction ambiguity required it. Stop at a verified visual and
+  interaction proposal. Independent runtime metadata was unavailable.
+  [Selection record](model-selection-log.md)
+- **Sources and historical provenance** — Participant reports that
+  DES-003B planning-chat search results concerned WCAG 2.2 and modal
+  dialog guidance. Earlier claims of fresh RFC and PostgreSQL retrieval
+  during DES-003A review lack inspectable tool results and remain
+  attributed historical reports. Keep Codex's four DES-003A upstream
+  successes, five proxy blocks and one 404, and earlier provenance
+  corrections. Codex's DES-004A requests produced seven upstream
+  HTTP 200s and two proxy CONNECT 403s.
+  [Source ledger](../docs/ui-ux-and-interaction-design.md#source-and-provenance)
+- **Preflight and visual work** — Confirmed clean checkout, local work and
+  live main at `228a46b32fc00fb29379c35d5bb147e5851a2e2d`, with 21
+  protected baseline paths. Original vector artwork generated locally
+  with Python. Inkscape exported a 1840 by 1872 raster for visual inspection.
+  The first render succeeded with profile/cache warnings. A temporary
+  profile and cache reduced warnings on rerender. Inspected the full raster
+  and close crops after removing a topic control unsupported by the
+  approved API and adding scope text to the narrow brief. The raster,
+  crops and generation script were temporary. No browser, security or
+  accessibility behavior tests ran.
+- **Handoff** — DES-005 should close approved interface and release-route
+  dependencies, fresh fixture and restore rehearsal, authorized PostgreSQL
+  and accessibility verification, and capacity. No dependency, real-role,
+  hosting or publishing approval follows from this proposal.
+
+### DES-004A verification
+
+- `git remote -v`, `git branch --show-current`, `git rev-parse HEAD`,
+  `git ls-remote --exit-code origin refs/heads/main`, and
+  `git status --porcelain=v1 --ignored --untracked-files=all` verified
+  identity, clean entry and unchanged matching local/live refs at
+  `228a46b32fc00fb29379c35d5bb147e5851a2e2d`.
+- `git ls-tree -r --name-only` and `git show` with Python SHA-256
+  derived and matched all 21 protected files. `git diff HEAD --` and separate
+  `git diff --no-index -- /dev/null` comparisons reviewed the tracked
+  modifications and both new files. `git diff --check HEAD` reported no
+  diagnostics. Both new-file whitespace comparisons returned the expected
+  no-index difference status 1 with no whitespace diagnostics.
+- `python3 /tmp/arani-des004a-verify.py preflight` verified 572 dynamically
+  discovered links and anchors, 47 aligned evidence/model records, six
+  requirements, five rubric weights totaling 100, eleven UI IDs, 39 cases,
+  14 permission and 31 API references, seven policies, twelve risks, and
+  all six exact hard suites. The approved 21-table architecture was
+  preserved. There are two added and six modified authorized files,
+  no deletions, no staged or ignored changes, and no common credential or
+  personal-contact findings.
+- Python XML parsing checked the SVG title/description linkage, five view
+  identifiers, static elements and lack of external resource references
+  or scripts. Python recalculated the sixteen documented solid-color pairs.
+  The first contrast-table assertion expected seventeen entries because the
+  scratch output included an extra inverse pair. The verifier was corrected
+  to check the sixteen documented pairs. All computed ratios matched. The
+  first Inkscape export had profile/cache warnings. A second export with
+  temporary profile/cache yielded the final full overview and crops, which
+  were visually inspected for hierarchy, labels, spacing and clipping.
+  The final rendering retained nonblocking GTK/Pango warnings. These
+  verification steps establish only static document and mockup properties.
+
+| Protected path | Baseline and working SHA-256 |
+| --- | --- |
+| `AGENTS.md` | `4216dee333de07b60ca867e39f06ec25d1e069807f4d9ca12236e8a6b68d005d` |
+| `README.md` | `13f48a73d94c00496e01d680e6f6946f2f0f55e4ff763638c240234c749e13f0` |
+| `codex-evidence/evidence-template.md` | `99d59bc00a6343e4f2a64da6d0e5a1be9e0751a4d004560b0b2d04e6764ddb6f` |
+| `docs/api-and-ai-architecture.md` | `0efcc78fc49389f30e2d2946c11958370323bb6e08c55af0f67c5682f948c4a6` |
 | `docs/codex-capability-inventory.md` | `6074f0cb06e55dd27dea3d9221649b86874fdca5e8b6154db9d35602575fb125` |
 | `docs/competition-guidelines.md` | `d39d8585d2fd1fbd2d00e3cc4c64da9951ade59e94f81a562c961aa72334e3d3` |
 | `docs/competitive-analysis.md` | `5a86b97922e84c47e611f365ab59a62ae44bb87d31b40b40067d176d49796147` |
