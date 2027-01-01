@@ -386,3 +386,14 @@ separate the technical slice, competition release, optional assistance,
 permission integrity and real pilot. Keep hard invariants independent of
 averages and keep pending checks explicit. No application or evaluation
 test was run in PLN-001A.
+
+## Candidate workflow acceptance scenarios
+
+The [PLN-002A scenarios](user-journeys-and-workflows.md#candidate-acceptance-scenarios)
+specify starting states, actions, visible results and side effects. Record
+each prescribed hard-scenario variant at its original denominator using
+the [hard suites](user-journeys-and-workflows.md#prescribed-hard-suites).
+An unavailable or deferred optional capability retains its documented
+comparison scenario. Safety gates and applicable denial paths are still
+required for the selected release. Keep proposed outcomes separate from
+future observations. No application tests ran in PLN-002A.

@@ -32,6 +32,8 @@
 | [UND-010A](evidence-index.md#und-010a) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits cross-workstream evidence review, risk-gate consolidation and verification. No setting change. | Unverified. |
 | [UND-010B](evidence-index.md#und-010b) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits provenance correction, documentation verification and controlled publication. | Unverified. |
 | [PLN-001A](evidence-index.md#pln-001a) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits requirement synthesis, scope tradeoffs and cross-document verification. No setting change. | Unverified. |
+| [PLN-001B](evidence-index.md#pln-001b) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits requirement verification and controlled publication. | Unverified. |
+| [PLN-002A](evidence-index.md#pln-002a) | GPT-6.2 Sol | Medium | Participant-approved task configuration. | Fits cross-role workflow synthesis, acceptance case design and traceability checks. No setting change. | Unverified. |
 
 See the approved [reasoning-effort selection policy](../docs/codex-capability-inventory.md#reasoning-effort-selection-policy).
 
