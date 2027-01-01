@@ -56,7 +56,10 @@ observed tool use, prerequisites and proposed lifecycle uses.
 | DES-004A | Design | UI, interaction and accessibility proposal plus static SVG board prepared for review. | [DES-004A](#des-004a) |
 | DES-004B | Design | UI and interaction design approved for DES-005 and published. | [DES-004B](#des-004b) |
 | DES-005A | Design | Integrated Design review and conditional Implementation entry proposal documented. | [DES-005A](#des-005a) |
-| Pending | Implement, Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
+| DES-005B | Design | Design baseline published and live reference verified. | [DES-005B](#des-005b) |
+| IMP-01A | Implement | Dependency locks and PostgreSQL image identity prepared for approval. | [IMP-01A](#imp-01a) |
+| IMP-01B | Implement | Local foundation verified and cleaned up. Awaiting participant review. | [IMP-01B](#imp-01b) |
+| Pending | Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
 
 ## SETUP-001
 
@@ -2207,3 +2210,438 @@ application scenarios were exercised.
 | `docs/ui-ux-and-interaction-design.md` | `efae8341717690d8defdd1c0e5f4bd6083d0303123ca911b07dd24c0afd87f25` |
 | `docs/understand-stage-review.md` | `a55a41e644bd12d588ce2ae01bacd7792908e2b2632b55fbfcd4545abdcff8a8` |
 | `docs/user-journeys-and-workflows.md` | `a16c93fa20ac03828e17a2944d07f6f60f1c5e5a76c4dae22717bb3a852283fc` |
+
+## DES-005B
+
+- **Objective and result** — Publish the approved integrated Design review and
+  conditional Implementation handoff. Codex reported a successful non-forced
+  fast-forward to GitHub main and a clean local `work` branch.
+- **Published revision** —
+  `5970454fa7ff336e561325d70a54a35bef86fafa`, parent
+  `178a9741df30398cae236158c1d6c535f131c5cb`. Commit message:
+  `docs: complete Design review and implementation handoff`.
+- **Reported Codex checks** — 605 internal links and anchors, 23 protected
+  checksums, 49 aligned evidence and model records, and exactly seven
+  authorized paths (one addition and six modifications). The temporary
+  verifier expected “pinned criteria” before correction to “pin criteria”.
+  No reviewed documentation changed.
+- **Participant-supplied planning-chat cross-check** — Verified live GitHub
+  main, parent, message, the one-commit comparison, the seven changed paths,
+  the integrated review, exact dependency candidates, the fixture and session
+  policy proposal, the eight-task implementation sequence, and API-29 and
+  API-30. The planning chat did not independently rerun the local verifier.
+- **Model provenance** — Participant retained GPT-6.2 Sol / Medium.
+  Independent runtime model metadata was unavailable.
+
+## IMP-01A
+
+The participant approved conditional Implementation entry and this bounded
+dependency and PostgreSQL artifact checkpoint. GPT-6.2 Sol / Medium was
+retained per participant instruction. Independent runtime model metadata was
+unavailable. Shell, Git, existing npm and pip, Python standard-library
+artifact inspection, and Docker read-only queries supported the checks.
+
+### Baseline and current runtime
+
+Local HEAD and freshly queried origin main matched
+`5970454fa7ff336e561325d70a54a35bef86fafa` on entry. The `work` checkout
+was clean and the remote URL was `https://github.com/Dharmateja249/Arani.git`.
+Current observations were CPython 3.12.14, pip 26.2.2, Node 24.22.3,
+npm 11.19.1, Git 2.56.1 and Docker client and daemon 29.9.2. The host
+reported Linux x86_64 with glibc 2.41 and 7.5G available on the workspace
+filesystem at entry. The daemon answered its version query. The candidate
+image was absent from its cache. `psql`, `postgres`, `pg_dump`, `initdb` and `pg_ctl` were absent from PATH. The proposed Arani container and volume names were absent
+and the proposed port passed narrow socket bind probes.
+
+Existing Python package metadata separately reported FastAPI 0.141.1,
+Starlette 1.6.0, Pydantic 2.13.4, pydantic-core 2.46.4, Uvicorn 0.52.1,
+HTTPX 0.28.1, Playwright 1.62.0 and packaging 26.3. SQLAlchemy, Alembic,
+psycopg, psycopg-binary and pytest had no installed distribution metadata
+under the inspected interpreter. The lock did not use these preinstalled
+versions as resolution inputs.
+
+### Source provenance
+
+DES-005A recorded 27 bounded HTTPS requests, 25 successes and two proxy
+blocks. The participant reports that the planning chat retrieved the React
+19.3.1 npm metadata and Docker Hub's PostgreSQL page listing tag 18.7. It
+could not retrieve exact TypeScript 7.1.2, Vite 8.4.6, FastAPI 0.170.9 or
+SQLAlchemy 2.0.59 metadata. Those historical failures did not establish release
+unavailability or operational readiness.
+
+In IMP-01A, the initial Codex registry pass received 19 HTTP 200 responses:
+seven exact npm release records, 11 exact PyPI release records and the
+official Docker PostgreSQL README. Subsequent Codex checks matched 70 locked
+npm release records and the 29 selected PyPI wheel records. Current registry
+evidence establishes the metadata and artifacts reviewed here. Historical
+source provenance and independent official competition verification gaps
+remain unchanged. [npm registry](https://registry.npmjs.org/) ·
+[PyPI](https://pypi.org/) · [Official PostgreSQL image](https://hub.docker.com/_/postgres) ·
+[Official PostgreSQL image README](https://raw.githubusercontent.com/docker-library/docs/master/postgres/README.md)
+
+### Dependency lock review
+
+The [frontend input](../frontend/package.json) has two runtime dependencies
+and four development dependencies. The [npm lock](../frontend/package-lock.json)
+uses npm lockfile version 3. Every resolved tarball has an official HTTPS
+registry origin and SHA-512 integrity. Metadata for all 70 locked packages
+matched exact versions, tarball URLs and integrity, with no deprecation
+markers. The 23 applicable Linux x64 glibc tarballs were hashed byte for byte
+and had license or notice files. The other 47 package entries are conditional
+platform variants. React DOM's React peer and its types' React types peer are
+satisfied. Vite accepts the observed Node version. A read-only check with the existing Node semver module confirmed the declared
+Node constraints and peers for the 23 applicable entries. Vite optional
+peers add no toolchains to the lock. The registry also verified the deferred
+`@playwright/test@1.66.1` release metadata. It is outside the project closure,
+along with Tailwind CSS, shadcn/ui and Vitest.
+
+Registry npm audit reported zero known findings for this lock. Static
+inspection found ELF or native files in the Linux x64 TypeScript toolchain,
+Rolldown binding and Lightning CSS binding. The conditional macOS
+`fsevents` package declares `install: node-gyp rebuild`. Lightning CSS
+declares a maintainer `prepare: patch-package` script. The project root has
+no lifecycle scripts and applicable lock entries have no install hook.
+No package script or native dependency executed. Applicable tarballs
+provide notices and the metadata below covers all locked platforms.
+
+| Scope | Exact npm pins and declared licenses |
+| --- | --- |
+| Linux x64 glibc transitives | `@oxc-project/types@0.164.0` (MIT), `@rolldown/binding-linux-x64-gnu@1.6.0` (MIT), `@rolldown/pluginutils@1.1.2` (MIT), `@typescript/typescript-linux-x64@7.1.2` (Apache-2.0), `csstype@3.2.4` (MIT), `detect-libc@2.1.2` (Apache-2.0), `fdir@6.5.0` (MIT), `lightningcss@1.33.0` (MPL-2.0) |
+| Linux x64 glibc transitives | `lightningcss-linux-x64-gnu@1.33.0` (MPL-2.0), `nanoid@3.3.20` (MIT), `picocolors@1.1.1` (ISC), `picomatch@4.0.7` (MIT), `postcss@8.5.35` (MIT), `rolldown@1.6.0` (MIT), `scheduler@0.28.0` (MIT), `source-map-js@1.3.0` (BSD-3-Clause) |
+| Linux x64 glibc transitives | `tinyglobby@0.2.17` (MIT) |
+| Other platform transitives | `@rolldown/binding-android-arm-eabi@1.6.0` (MIT), `@rolldown/binding-android-arm64@1.6.0` (MIT), `@rolldown/binding-darwin-arm64@1.6.0` (MIT), `@rolldown/binding-darwin-x64@1.6.0` (MIT), `@rolldown/binding-freebsd-x64@1.6.0` (MIT), `@rolldown/binding-linux-arm-gnueabihf@1.6.0` (MIT), `@rolldown/binding-linux-arm64-gnu@1.6.0` (MIT), `@rolldown/binding-linux-arm64-musl@1.6.0` (MIT) |
+| Other platform transitives | `@rolldown/binding-linux-ppc64-gnu@1.6.0` (MIT), `@rolldown/binding-linux-s390x-gnu@1.6.0` (MIT), `@rolldown/binding-linux-x64-musl@1.6.0` (MIT), `@rolldown/binding-openharmony-arm64@1.6.0` (MIT), `@rolldown/binding-wasm32-wasi@1.6.0` (MIT), `@rolldown/binding-win32-arm64-msvc@1.6.0` (MIT), `@rolldown/binding-win32-x64-msvc@1.6.0` (MIT), `@typescript/typescript-aix-ppc64@7.1.2` (Apache-2.0) |
+| Other platform transitives | `@typescript/typescript-android-arm64@7.1.2` (Apache-2.0), `@typescript/typescript-darwin-arm64@7.1.2` (Apache-2.0), `@typescript/typescript-darwin-x64@7.1.2` (Apache-2.0), `@typescript/typescript-freebsd-arm64@7.1.2` (Apache-2.0), `@typescript/typescript-freebsd-x64@7.1.2` (Apache-2.0), `@typescript/typescript-linux-arm@7.1.2` (Apache-2.0), `@typescript/typescript-linux-arm64@7.1.2` (Apache-2.0), `@typescript/typescript-linux-loong64@7.1.2` (Apache-2.0) |
+| Other platform transitives | `@typescript/typescript-linux-mips64el@7.1.2` (Apache-2.0), `@typescript/typescript-linux-ppc64@7.1.2` (Apache-2.0), `@typescript/typescript-linux-riscv64@7.1.2` (Apache-2.0), `@typescript/typescript-linux-s390x@7.1.2` (Apache-2.0), `@typescript/typescript-netbsd-arm64@7.1.2` (Apache-2.0), `@typescript/typescript-netbsd-x64@7.1.2` (Apache-2.0), `@typescript/typescript-openbsd-arm64@7.1.2` (Apache-2.0), `@typescript/typescript-openbsd-x64@7.1.2` (Apache-2.0) |
+| Other platform transitives | `@typescript/typescript-sunos-x64@7.1.2` (Apache-2.0), `@typescript/typescript-win32-arm64@7.1.2` (Apache-2.0), `@typescript/typescript-win32-x64@7.1.2` (Apache-2.0), `fsevents@2.3.3` (MIT), `lightningcss-android-arm64@1.33.0` (MPL-2.0), `lightningcss-darwin-arm64@1.33.0` (MPL-2.0), `lightningcss-darwin-x64@1.33.0` (MPL-2.0), `lightningcss-freebsd-x64@1.33.0` (MPL-2.0) |
+| Other platform transitives | `lightningcss-linux-arm-gnueabihf@1.33.0` (MPL-2.0), `lightningcss-linux-arm64-gnu@1.33.0` (MPL-2.0), `lightningcss-linux-arm64-musl@1.33.0` (MPL-2.0), `lightningcss-linux-x64-musl@1.33.0` (MPL-2.0), `lightningcss-win32-arm64-msvc@1.33.0` (MPL-2.0), `lightningcss-win32-x64-msvc@1.33.0` (MPL-2.0), `napi-windows-process-start-time@0.1.0` (MIT) |
+| Direct development | `@types/react@19.3.4` (MIT), `@types/react-dom@19.3.0` (MIT), `typescript@7.1.2` (Apache-2.0), `vite@8.4.6` (MIT) |
+| Direct runtime | `react@19.3.1` (MIT), `react-dom@19.3.1` (MIT) |
+
+The [backend input](../backend/pyproject.toml) declares nine direct runtime
+pins and two direct verification pins. The [Python lock](../backend/requirements.lock)
+separates 21 runtime packages from eight verification-only packages and
+contains one selected wheel SHA-256 per package. The lock targets CPython
+3.12.14 on Linux x86_64. The resolver considered binary wheels only, ignored
+preinstalled packages and selected non-yanked wheels. Every selected wheel
+from `files.pythonhosted.org` matched official PyPI release metadata and the
+actual downloaded bytes. Offline hash-required replay from those wheels
+resolved the same 29 packages. None of the selected PyPI releases reported
+advisories in the inspected release metadata. Neither registry review
+establishes the absence of vulnerabilities in bundled native libraries,
+the Docker image, or future running services. Preserve third-party license
+and notice materials when preparing a distributable release.
+
+All reviewed wheels had license or notice files. Native artifacts appear
+in Greenlet, MarkupSafe, psycopg-binary, pydantic-core and SQLAlchemy.
+psycopg-binary bundles libpq, OpenSSL and other shared libraries. No wheel
+contained a `.pth` bootstrap file. Wheel verification checked metadata,
+hashes, payload structure and notices without loading code. Installation
+and the Linux native/runtime compatibility proofs remain pending.
+
+| Scope | Exact Python pins and declared licenses |
+| --- | --- |
+| Direct runtime | `alembic==1.20.1` (MIT), `fastapi==0.170.9` (MIT), `psycopg[binary]==3.3.11` (LGPL-3.0-only), `psycopg-binary==3.3.11` (LGPL-3.0-only), `pydantic==2.14.4` (MIT), `pydantic-core==2.50.5` (MIT), `sqlalchemy==2.0.59` (MIT), `starlette==1.11.2` (BSD-3-Clause) |
+| Direct runtime | `uvicorn==0.58.0` (BSD-3-Clause) |
+| Transitive runtime | `annotated-doc==0.0.7` (MIT), `annotated-types==0.9.0` (MIT), `anyio==4.17.0` (MIT), `click==8.5.1` (BSD-3-Clause), `greenlet==3.5.6` (MIT AND PSF-2.0), `h11==0.16.0` (MIT), `idna==3.22` (BSD-3-Clause), `mako==1.4.3` (MIT) |
+| Transitive runtime | `markupsafe==3.0.4` (BSD-3-Clause), `opentelemetry-api==1.46.2` (Apache-2.0), `typing-extensions==4.16.0` (PSF-2.0), `typing-inspection==0.4.5` (MIT) |
+| Transitive verification | `certifi==2026.11.20` (MPL-2.0), `httpcore==1.0.9` (BSD-3-Clause), `iniconfig==2.3.1` (MIT), `packaging==26.4` (Apache-2.0 OR BSD-2-Clause), `pluggy==1.7.0` (MIT), `pygments==2.21.1` (BSD-2-Clause) |
+| Direct verification | `httpx==0.29.0` (BSD-3-Clause), `pytest==9.2.0` (MIT) |
+
+### PostgreSQL manifest identity
+
+The Docker Hub registry token endpoint and both official library manifest
+requests returned HTTP 200. SHA-256 of the raw index and platform manifest
+matched the Docker registry digest headers. The unique `linux/amd64`
+descriptor matched the platform manifest digest and byte length.
+
+| Identifier | Verified value |
+| --- | --- |
+| Tag | `docker.io/library/postgres:18.7` |
+| Multi-platform index digest | `sha256:6ffe8a1f493d046f17c6ba72238347d9b9c63bf90d1dd385ecee394942eaf8bc` |
+| Linux amd64 manifest digest | `sha256:07315615d76e42127d2030b527f049d8a0af49e64f2b6fe6fcde26f9ce4bf786` |
+| Configuration identifier declared by the manifest | `sha256:d476eb14946f8bdb46d61e914fdba97ba0d471db07f0d96b111235dff4b1489c` |
+| Immutable Linux amd64 reference | `docker.io/library/postgres@sha256:07315615d76e42127d2030b527f049d8a0af49e64f2b6fe6fcde26f9ce4bf786` |
+
+The platform manifest contains 12 layer descriptors. The configuration
+blob and image layers were outside the read-only manifest check. The
+official PostgreSQL 18 image documentation specifies parent mount
+`/var/lib/postgresql` and default `PGDATA` of
+`/var/lib/postgresql/18/docker`.
+
+### Proposed IMP-01B approval
+
+1. Approve installation from the four reviewed dependency files only, using
+   project-local isolation and the observed toolchain. Use `npm ci` with
+   `--ignore-scripts --no-audit --no-fund` and the official registry. Use a
+   private virtual environment and a wheel-only, hash-required pip install.
+   Stop on mismatches or any newly required dependency, build hook or network
+   permission.
+2. Approve pulling only the verified Linux amd64 immutable reference and
+   creating one Arani-only container `arani-imp01-postgres` with named
+   volume `arani-imp01-postgres-data` mounted at `/var/lib/postgresql`.
+   Recheck both names and port availability immediately before creation.
+   Publish `127.0.0.1:55432` to container port 5432 with no public ingress,
+   privileged execution, Docker socket mount, host-wide mount or automatic
+   restart. Start with proposed bounds of one CPU, 512 MiB and 128 PIDs,
+   subject to measurement. Keep migration and restricted application roles
+   separate. Generate private credentials outside Git and supply the database
+   bootstrap secret through a narrowly mounted `POSTGRES_PASSWORD_FILE`
+   secret. Use `pg_isready` for startup and a scoped authenticated
+   `SELECT 1` for connectivity. Stop and remove the named container only.
+   Obtain separate approval for deleting the dedicated volume.
+3. Approve only the minimal React/TypeScript shell with approved forest and
+   ember styling, FastAPI application/configuration boundary, public
+   API-29 `GET /health/live` with no dependency checks, and private API-30
+   `GET /health/ready` with bounded configuration, database and migration
+   checks through a local operator boundary. Use sanitized unready responses.
+   Preserve one public origin. Match health and API routes and static paths
+   before SPA navigation fallback. Preserve API and asset errors and restrict
+   SPA fallback to eligible client navigation.
+   For local HTTPS, use a short-lived locally generated certificate with
+   localhost and loopback SANs, and keep the private key outside the checkout.
+   Use explicit certificate trust for CLI probes (such as `curl --cacert`)
+   and an isolated browser profile with scoped trust if supported. Stop before
+   browser verification if scoped trust cannot be established. Preserve
+   host-wide trust settings and certificate validation. Implement the migration
+   foundation and run disposable integration smokes in the isolated database
+   only if approved. Verify locked setup, TypeScript checking and production
+   build, HTTPS liveness, readiness allow/deny behavior, route precedence,
+   scoped role connectivity and a fresh migration. Keep local setup notes
+   and a minimal smoke harness within this foundation scope. Keep business workflows, fixture records, real accounts,
+   evaluator identity and product review decisions outside this scope.
+
+The immediate execution decision covers dependency installation, the pinned
+pull and narrow database lifecycle, the local TLS boundary, the shell,
+and disposable migration/smoke work. No application source, package
+installation, container startup, image pull, database setup, application
+tests or publication took place at IMP-01A.
+
+### IMP-01A verification
+
+- Reused the DES-005B published-snapshot verifier before edits. It passed 605
+  internal links and anchors, 23 protected checksums and 49 aligned records.
+- Used `git rev-parse HEAD`, `git branch --show-current`,
+  `git remote get-url origin`, `git ls-remote --exit-code origin refs/heads/main`,
+  `git status --short --branch`, `git ls-files` and `git ls-tree` for
+  identity, live-ref, scope and protection checks.
+- Used version queries, `uname -m`, `getconf GNU_LIBC_VERSION`, `df -h`
+  and targeted Python distribution metadata reads for environment checks.
+  `docker version` answered for the client and daemon. Targeted
+  `docker image inspect`, `docker container inspect` and
+  `docker volume inspect` reported the candidate image and proposed named
+  resources absent. A standard-library Python bind probe passed.
+- Resolved npm with `npm install --package-lock-only --ignore-scripts --no-audit --no-fund`
+  against the official registry in a temporary scratch directory. Used
+  `npm audit --package-lock-only --ignore-scripts --json` against the same
+  registry. Replayed resolution from the reviewed lock with `--offline` and
+  used `cmp` to verify a byte-identical lock. No dependency tree was created.
+  A newer npm notice did not change the resolver version. Used bounded HTTPS registry requests and
+  Python tar and hash inspection. The initial native-file name heuristic
+  counted some JavaScript/TypeScript files with Node in the filename.
+  Tightening the suffix match and checking ELF signatures identified the
+  three applicable native-bearing npm packages recorded above.
+- Resolved pip with `python3 -m pip --isolated install --dry-run --ignore-installed --only-binary=:all: --no-build-isolation --report`
+  against PyPI. Used Python HTTPS, SHA-256 and ZIP inspection on the selected
+  wheels. Replayed with pip dry-run, `--no-index`, `--find-links`,
+  `--only-binary=:all:` and `--require-hashes`. The replay succeeded after
+  a default cache-directory warning and performed no installation. Replayed
+  again against the repository lock with `--no-cache-dir`. pip reported its
+  usual user-install fallback and resolved all 29 in dry-run mode.
+- The temporary repository verifier initially skipped the `h11` lock row
+  because its package-name regex omitted digits. The temporary npm constraint
+  check also tried a semver path that did not exist. Corrected the regex and
+  used the runtime's existing semver module. Both checks passed on replay
+  without changing the locks or installing tooling.
+- Verified the Docker Hub manifest responses with Python HTTPS,
+  parsing and SHA-256. The short-lived registry token stayed in memory.
+  The cache inspection failure confirms image absence. It is separate
+  from registry manifest access.
+
+- Ran `python3 /tmp/arani-imp01a-verify.py preflight` against the final
+  changes. It passed 621 internal links and anchors, 25 protected SHA-256
+  comparisons, 51 aligned evidence/model records, six competition requirements
+  and five rubric weights totaling 100. Published specifications and the
+  source-provenance records were preserved. Scope was exactly four untracked
+  dependency artifacts and five unstaged existing documentation changes.
+  `git diff --check` reported no diagnostics and each added file's
+  `git diff --no-index --check` returned the expected status 1, with no
+  whitespace diagnostics. The added content had no credential-pattern or
+  draft-placeholder matches.
+- Final targeted Docker inspections still found no candidate image or named
+  container/volume. Both IPv4 bind probes on port 55432 succeeded again
+  and closed immediately. Local HEAD and freshly queried live main remained
+  at the published baseline.
+
+#### Protected baseline checksums
+
+Derived from the published tree by excluding the five authorized existing
+documents. Each of these 25 paths matched its HEAD blob byte for byte.
+
+| Protected path | SHA-256 |
+| --- | --- |
+| `AGENTS.md` | `4216dee333de07b60ca867e39f06ec25d1e069807f4d9ca12236e8a6b68d005d` |
+| `README.md` | `13f48a73d94c00496e01d680e6f6946f2f0f55e4ff763638c240234c749e13f0` |
+| `codex-evidence/evidence-template.md` | `99d59bc00a6343e4f2a64da6d0e5a1be9e0751a4d004560b0b2d04e6764ddb6f` |
+| `docs/api-and-ai-architecture.md` | `0efcc78fc49389f30e2d2946c11958370323bb6e08c55af0f67c5682f948c4a6` |
+| `docs/codex-capability-inventory.md` | `6074f0cb06e55dd27dea3d9221649b86874fdca5e8b6154db9d35602575fb125` |
+| `docs/competition-guidelines.md` | `d39d8585d2fd1fbd2d00e3cc4c64da9951ade59e94f81a562c961aa72334e3d3` |
+| `docs/competitive-analysis.md` | `5a86b97922e84c47e611f365ab59a62ae44bb87d31b40b40067d176d49796147` |
+| `docs/design-stage-review.md` | `581c393d18d20f771625d4e6dc4563df4a6a014918253a04a59a0970c6f6cd65` |
+| `docs/design/arani-interface-board.svg` | `112c5178b9106bd30efd8ec2aff04a7065a5374417ce5ab538a9a64bcfab5460` |
+| `docs/domain-database-and-security-design.md` | `fe5381a95340f4f6cd6f80013ed64f574174ed749ee00b671f6f58f8d8664976` |
+| `docs/engineering-execution-plan.md` | `2f1bf875147cc92f461000cf30eacb39141b76316d8952d929b77e9fb18a37f5` |
+| `docs/feasibility-and-risk-analysis.md` | `73e5cce9102a375580b3aecaadd36fa1120e9e53076af45929f546f5305ef2e2` |
+| `docs/feature-prioritization-and-release-plan.md` | `6803a391867f686f143bb994f4fba48a742460bed1cbaeb1dd80e20131f9a34e` |
+| `docs/objectives-and-success-metrics.md` | `f7b4bb65d84fe088dcd82a8de2ff6430d2fdbe38b651e0853be19d2b2147bf19` |
+| `docs/plan-stage-review.md` | `7076786856f0f8596dbd990096ff62f51ff5a96bd16104a573ab98fed32ab94f` |
+| `docs/problem-discovery.md` | `eff4d492dda540a56376f7591c70fc9e3351c24e1a91fa5864c40ab87333919e` |
+| `docs/product-differentiation.md` | `f60f5051f7569939490ad5bd268023ca871ea694995a4b8d89524b38b4a75d31` |
+| `docs/product-requirements.md` | `da72eeeed83cf9c8b16c850db89b1c6047f7879d1e43f0f5ab9d5af28c8531b1` |
+| `docs/real-world-problem-evidence.md` | `898d6e8008ea1277a962f68ab43a631ac056d681e195f68c97a3996a38b7ff06` |
+| `docs/stakeholder-research.md` | `6dfd1822770a69c0ee4c70e736393a06ee11600f3ee49a0fd947fb6537eea3e6` |
+| `docs/system-architecture-and-stack-evaluation.md` | `12902097120c3138ff94ad9c325eb2a092614a669eeb0e0d36a63625135d52de` |
+| `docs/ui-ux-and-interaction-design.md` | `efae8341717690d8defdd1c0e5f4bd6083d0303123ca911b07dd24c0afd87f25` |
+| `docs/understand-stage-review.md` | `a55a41e644bd12d588ce2ae01bacd7792908e2b2632b55fbfcd4545abdcff8a8` |
+| `docs/user-journeys-and-workflows.md` | `a16c93fa20ac03828e17a2944d07f6f60f1c5e5a76c4dae22717bb3a852283fc` |
+| `docs/validation-plan.md` | `6bb027a88e1d7ecb02299d89025bcf76f0f6249677f5aefb26229df3ad8f48cf` |
+
+## IMP-01B
+
+The participant authorized installation from the IMP-01A locks, the pinned
+Linux amd64 PostgreSQL image, one local container and dedicated volume,
+a minimal React/FastAPI foundation, local HTTPS and integration verification.
+GPT-6.2 Sol / Medium was participant-requested and retained. Independent
+runtime model metadata was unavailable.
+
+### Preflight and dependency execution
+
+`git rev-parse HEAD`, `git branch --show-current`, `git remote get-url origin`
+and `git ls-remote --exit-code origin refs/heads/main` confirmed
+`Dharmateja249/Arani`, local `work`, and live main at
+`5970454fa7ff336e561325d70a54a35bef86fafa`. The worksheet contained exactly
+the nine expected unstaged IMP-01A changes. Its verifier passed 621 links,
+25 protected paths and 51 evidence/model records at entry. Compared the four
+dependency files with IMP-01A copies and captured SHA-256 sums.
+The host reported Linux x86_64, 7.3G available disk, 9,353 MiB available
+memory and Docker client/daemon 29.9.2. Proposed names and ports were free.
+
+- `npm --prefix frontend ci --ignore-scripts --no-audit --no-fund` against
+  the official npm registry exited 0 and installed 23 packages. An npm
+  upgrade notice did not change the toolchain. `npm --prefix frontend ls --all`
+  exited 0. A Node comparison checked the 23 applicable packages against
+  the reviewed lock, including package versions, registry URLs and integrity
+  values. Deferred tools and lifecycle hooks were outside installation.
+- `python3 -m venv .venv` and the venv's pip install with
+  `--only-binary=:all: --require-hashes -r backend/requirements.lock`
+  exited 0 and installed 29 packages. `pip check` exited 0 with no broken
+  requirements. A default pip cache availability warning was non-fatal.
+  Loaded the approved runtime and verification modules, including compiled
+  SQLAlchemy, Pydantic Core, Greenlet, MarkupSafe and binary psycopg. All 29
+  installed versions matched the lock and psycopg reported libpq 18.7
+  (`180007`).
+- Ran the locked TypeScript compiler and `vite build` through
+  `bash scripts/local/build.sh`. The first typecheck returned 2 because
+  TypeScript required a declaration for the stylesheet import. Added the
+  installed Vite client types to tsconfig. The replay exited 0 and produced
+  `index.html` plus one JavaScript and one CSS asset.
+
+### PostgreSQL, migration and isolation
+
+Pulled with `docker pull --platform linux/amd64` from the managed socket,
+using only
+`docker.io/library/postgres@sha256:07315615d76e42127d2030b527f049d8a0af49e64f2b6fe6fcde26f9ce4bf786`.
+The pull exited 0. Image inspection confirmed Linux amd64 and configuration
+`sha256:d476eb14946f8bdb46d61e914fdba97ba0d471db07f0d96b111235dff4b1489c`.
+The IMP-01A index digest remains
+`sha256:6ffe8a1f493d046f17c6ba72238347d9b9c63bf90d1dd385ecee394942eaf8bc`.
+
+`bash scripts/local/db.sh start` exited 0. Inspected the task container with
+the expected image, one CPU, 512 MiB memory, 128 PIDs, no restart policy,
+no privileged mode and no-new-privileges. Its only publish was
+`127.0.0.1:55432`. Its mounts were the dedicated volume at the PostgreSQL 18
+parent mount `/var/lib/postgresql` and a single read-only bootstrap secret file.
+`SHOW server_version` returned PostgreSQL 18.7 Debian build
+`18.7-1.pgdg13+5`. Targeted package inventory found image libpq5
+`19.0-2.pgdg13+1` and OpenSSL/libssl3t64 `3.5.10-1~deb13u1`.
+This is a targeted inventory. Full image CVE and bundled-library coverage
+remain unverified.
+
+`alembic heads`, `upgrade head` and `current` exited 0. The only
+foundation revision was `060a01000001` at head. Replayed `upgrade head`
+and observed the same single revision. Tested real login, rejected an
+incorrect runtime password and unrelated database access, verified
+migration ownership and rollback-scoped DDL, and confirmed the runtime
+role cannot create migration objects or perform administrative operations.
+The migration creates no business tables. The published 21-table design
+remains a later implementation and proof obligation.
+
+### Local HTTPS and automated verification
+
+Used a two-day localhost certificate with DNS localhost and IPv4 loopback
+SANs, explicit client trust, a loopback listener and a separate private
+operator key. The key is supplied from a locally restricted file outside
+compiled assets. It is not a product session. No host-wide trust changes
+were needed. `curl --cacert` to the localhost liveness URL returned 200.
+The compiled shell and assets were fetched over the same HTTPS origin.
+HTTP probes verified a direct `/about` navigation and repeat request,
+missing API and asset 404 responses, and rejection of the certificate
+without explicit trust. Browser-side rendering was outside verification.
+
+- `python -m pytest -q tests/unit` passed 3 tests. The first combined
+  `tests/unit tests/integration` run returned 1 (10 passed, one failed).
+  The test expected only GET in the Allow header. The installed stack
+  provides GET and HEAD. Verified the advertised HEAD operation, status
+  and empty body. Combined suite reruns returned 0 with **11 passed**
+  (three unit and eight real integration tests).
+- The HTTPS readiness probe returned 503 with only the sanitized status
+  before migration and 200 after it. Without operator authority it
+  returned a concealed 404. After stopping the actual database container,
+  the standalone probe exited 0 with liveness 200, unauthorized readiness
+  404 and operator readiness 503. After restarting the same named
+  container, an independent probe exited 0 and operator readiness
+  returned to 200. Two compound outage wrappers reported status 1 despite
+  printing successful subprobes. The individual stop, probe, start and
+  recovery invocations each exited 0.
+- Replayed provisioning with the final script after dropping the first
+  disposable database and roles, using the same task container and volume.
+  Fresh Alembic upgrade and the four real PostgreSQL tests returned 0.
+  Then dropped only the disposable database and its two roles and verified
+  each was absent. The application handled SIGTERM, logged shutdown and
+  disposed its engine. The process wrapper returned 143 for the signal.
+  `bash scripts/local/db.sh stop` exited 0 and removed only the task
+  container. Docker inspection confirmed the dedicated local volume
+  remains. The pinned image remains cached. Socket inspection found
+  neither port listening. Private configuration and build products
+  remain confined to ignored local paths.
+
+See the [setup and teardown](../config/README.md) for the repeatable
+commands and the [backend ownership map](../backend/arani/README.md) for
+the five design boundaries. The local foundation verification is complete.
+Review and controlled publication are pending. IMP-02 requires explicit
+scope approval, a reviewed baseline and a decision on the retained volume
+before fixture or session implementation. No release or business
+acceptance result is claimed.
+
+### Final integrity
+
+`sha256sum -c` and comparisons to the reviewed IMP-01A copies confirmed
+the four dependency inputs and locks were byte-identical. The final
+`python3 /tmp/arani-imp01b-verify.py preflight` check covered 631 internal
+links and anchors, 25 protected SHA-256 values, 52 aligned evidence/model
+records, six competition requirements, five rubric weights totaling 100
+and all six original hard-suite conditions. It confirmed the prior 51
+evidence bodies and historical rows, 30 untracked paths including the
+four reviewed dependency files and five unstaged documentation changes.
+`git diff --check` and `git diff --no-index --check` produced no whitespace
+diagnostics. The no-index exit 1 was expected for added paths.
+`git check-ignore` confirmed exclusions for private files, the virtual
+environment, installed modules and build output. A search for the actual
+generated secret values found no matches in any pending file.
+
+Local HEAD and a fresh live main query still resolved to
+`5970454fa7ff336e561325d70a54a35bef86fafa`. A final startup attempt refused
+the retained volume name with exit 1 and created no additional container.
+Capability evidence covers scoped edits, shell and Git, locked installation,
+Docker operations, database migration, compilation, debugging and automated
+verification.

@@ -51,6 +51,9 @@
 | [DES-004A](evidence-index.md#des-004a) | GPT-6.2 Sol | Medium | Participant requested the existing configuration. | Published interfaces constrain a static visual and interaction proposal. High is an alternative for unresolved consequential interaction ambiguities. Stop after a reviewable specification and static board. | Independent runtime metadata unavailable. |
 | [DES-004B](evidence-index.md#des-004b) | GPT-6.2 Sol | Medium | Participant retained the existing configuration. | Deterministic publication and integrity verification. Stop on a blocking discrepancy or successful publication verification. | Independent runtime metadata unavailable. |
 | [DES-005A](evidence-index.md#des-005a) | GPT-6.2 Sol | Medium | Participant retained the existing configuration. | The architecture decisions are approved. Review integration, runtime readiness and first-task gates. Reassess effort after approval if a consequential inconsistency needs deeper analysis. | Independent runtime metadata unavailable. |
+| [DES-005B](evidence-index.md#des-005b) | GPT-6.2 Sol | Medium | Participant retained the existing configuration. | Controlled publication and deterministic checks on the approved Design snapshot. | Independent runtime metadata unavailable. |
+| [IMP-01A](evidence-index.md#imp-01a) | GPT-6.2 Sol | Medium | Participant retained the existing configuration. | Bounded dependency and image review with reproducible checks and a stop before execution. | Independent runtime metadata unavailable. |
+| [IMP-01B](evidence-index.md#imp-01b) | GPT-6.2 Sol | Medium | Participant retained the existing configuration and approved bounded local execution. | Install the reviewed locks, implement the scoped foundation and verify with real database and HTTPS checks. | Independent runtime metadata unavailable. |
 
 See the approved [reasoning-effort selection policy](../docs/codex-capability-inventory.md#reasoning-effort-selection-policy).
 
