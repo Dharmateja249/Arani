@@ -409,3 +409,14 @@ competition submission gates separate. The
 [AI comparison proposals](feature-prioritization-and-release-plan.md#ai-comparison-priorities)
 require approved references and qualified reviewers. PLN-003A ran no
 application tests or live comparisons.
+
+## Engineering verification strategy
+
+Use the [engineering test layers](engineering-execution-plan.md#layered-verification-strategy)
+and [scenario traceability](engineering-execution-plan.md#traceability-for-all-published-scenarios)
+to plan checks for each increment. Preserve fixture isolation, the six hard
+suite denominators and separate policy and exposed-route results. Compare
+optional AI only with separate approval, permission-cleared paired references
+and qualified reviewers. Keep actual behavior, benchmarks, participant
+outcomes and competition readiness separate from planning. No application
+tests, benchmark or live comparison ran in PLN-004A.

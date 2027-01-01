@@ -41,6 +41,8 @@ observed tool use, prerequisites and proposed lifecycle uses.
 | PLN-002A | Plan | Roles, journeys, workflows and proposed acceptance scenarios documented for review. | [PLN-002A](#pln-002a) |
 | PLN-002B | Plan | Workflow and permission documentation published and verified. | [PLN-002B](#pln-002b) |
 | PLN-003A | Plan | Backlog, release boundaries and policy recommendations documented for participant review. | [PLN-003A](#pln-003a) |
+| PLN-003B | Plan | Backlog and release plan published and verified. | [PLN-003B](#pln-003b) |
+| PLN-004A | Plan | Execution, verification and delivery strategy documented for final Plan review. | [PLN-004A](#pln-004a) |
 | Pending | Design, Implement, Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
 
 ## SETUP-001
@@ -1409,3 +1411,79 @@ ranges and missed their interior IDs. The verifier was corrected to expand
 ranges and still require exact equality with all 39 published scenario IDs.
 No document change was needed to pass that assertion. Application scenario
 results remain pending.
+
+## PLN-003B
+
+- **Stage and objective** — Plan. Verify and publish the seven approved
+  feature prioritization and release plan changes.
+- **Model and effort** — GPT-6.2 Sol and Medium, participant-approved.
+  Independent runtime metadata unavailable.
+- **Reported commands and outcome** — Used environment readiness,
+  attachment retrieval, shell, Git, SHA-256 and Python checks. Explicitly
+  staged seven paths, inspected the staged diff, and rechecked the live
+  parent and one-commit ancestry. First `git push origin HEAD:refs/heads/main`
+  succeeded without forcing. Fresh `git ls-remote --exit-code origin refs/heads/main`
+  and commit checks confirmed live main, exact parent and scope. Work was clean.
+- **Reported verification** — One addition, six modifications, zero
+  deletions. 380 dynamic links and anchors, fifteen protected checksums,
+  thirty-four aligned records, six requirements and five weights totaling
+  100. The exact set of 39 scenario IDs matched.
+- **Reported verifier corrections** — Retained the historical PLN-003A
+  inclusive range expansion. Two PLN-003B assertions were corrected for
+  Option C's section placement and the wording of the requirement to resolve
+  every blocking rejection. Both passed without documentation changes.
+- **Separate planning-chat recheck supplied by the participant** — Verified
+  live main, exact parent and subject, one-commit comparison, seven changed
+  paths and relevant sections of each. Confirmed nine epics, fifteen
+  backlog items, five increments, seven CL policies, 17 FR, 9 AI and 12 NFR
+  IDs and identical PRD and workflow blobs before and after. The planning
+  chat inspected the capability inventory and did not rerun the local verifier.
+- **Approval, limit and session** — One verified publication authorized.
+  No application implementation or application tests. Session unavailable.
+- **Git reference** — [Published eb041bb5cd0eb098754165de3abcaea2e2c5684f](https://github.com/Dharmateja249/Arani/commit/eb041bb5cd0eb098754165de3abcaea2e2c5684f).
+  Parent `714a49c8e84133a4cd717912a20a1ddf8501941d`.
+  Subject `docs: establish feature prioritization and release plan`.
+
+## PLN-004A
+
+- **Stage and objective** — Plan. Record approved fictional workflow
+  baselines and propose engineering, verification and delivery sequencing.
+- **Model and effort** — GPT-6.2 Sol and Medium, participant-approved.
+  Independent runtime metadata unavailable. No setting change.
+- **Capabilities and preflight commands** — Used environment readiness,
+  attachment retrieval, shell, Git, Markdown editing, SHA-256 comparison and
+  Python standard-library verification. Used `cat`, `rg` and `sed` to inspect
+  the brief and records, `pwd -P`, `git remote get-url origin`,
+  `git branch --show-current`, `git status --short --ignored --untracked-files=all`,
+  `git rev-parse HEAD`, `git ls-remote --exit-code origin refs/heads/main`,
+  `git show -s`, `git diff-tree`, `git ls-tree -r --name-only HEAD`,
+  `git ls-files` and `sha256sum` for repository identity, clean checkout,
+  publication SHA and protected paths. Used shell heredocs and inline
+  `python3` to write approved paths.
+- **Artifacts** — Added [engineering execution plan](../docs/engineering-execution-plan.md).
+  Updated the [validation plan](../docs/validation-plan.md),
+  [project status](../docs/project-status.md), [assessment matrix](../docs/assessment-matrix.md),
+  [decision log](../docs/decision-log.md), this index and the
+  [model-selection log](model-selection-log.md).
+- **Participant decisions and limits** — Authorized seven documentation
+  paths and CL-01–CL-07 as planning baselines for the fictional technical
+  demo. Supplied a separate PLN-003B publication recheck. No real reviewer
+  authority, external sharing, architecture or implementation approved by
+  this task. No application tests, dataset, benchmarks, live AI calls,
+  spending, stakeholder outreach, deployment or submission occurred.
+- **Session and revision** — Session reference unavailable. Inspected
+  `eb041bb5cd0eb098754165de3abcaea2e2c5684f`. PLN-004A is uncommitted.
+
+### PLN-004A verification
+
+| Actual command or check | Observed result |
+| --- | --- |
+| `git status --short --ignored --untracked-files=all`, `git diff HEAD` and `git diff --no-index -- /dev/null docs/engineering-execution-plan.md` | Reviewed the tracked and untracked diffs. Exactly seven paths, one Markdown addition and six modifications, zero deletions, no staged, ignored, application or dependency changes. |
+| `git diff --check HEAD` and new-file `git diff --no-index --check` | No whitespace diagnostics. The new-file no-index check returned 1 for the expected difference. |
+| Inline `python3` checker and SHA-256 comparison | Resolved 410 discovered links and anchors, matched sixteen protected checksums to the approved baseline and aligned thirty-six evidence/model records. Verified all fifteen backlog items, five increments, seven CL policies, fourteen Design choices, all 39 scenario IDs, original six suites and their exact variants, ten objectives, twelve needs, eight test layers and eight lifecycle stages. Preserved six requirements and five rubric weights totaling 100. No matches for common credential, unintended contact-detail or placeholder patterns. |
+| `git rev-parse HEAD` and `git ls-remote --exit-code origin refs/heads/main` | Local work and live main remained at the PLN-003B publication. No commit or push occurred. |
+
+The first coverage assertion counted backlog range endpoints and omitted
+interior IDs. Expanding ranges corrected the verifier and confirmed the
+exact set of fifteen backlog IDs. The assertion correction required no
+document edit. No application checks were run.
