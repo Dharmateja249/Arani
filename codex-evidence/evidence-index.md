@@ -50,6 +50,8 @@ observed tool use, prerequisites and proposed lifecycle uses.
 | DES-001A-R1 | Design | Participant-selected stack and revised architecture documented for review. | [DES-001A-R1](#des-001a-r1) |
 | DES-001B | Design | Architecture and selected stack published by verified fast-forward. | [DES-001B](#des-001b) |
 | DES-002A | Design | Domain, PostgreSQL and security design proposed for review. | [DES-002A](#des-002a) |
+| DES-002B | Design | Domain, PostgreSQL and security design approved for subsequent Design and published. | [DES-002B](#des-002b) |
+| DES-003A | Design | API contracts, replay, optional AI and conditional capacity estimates proposed for review. | [DES-003A](#des-003a) |
 | Pending | Implement, Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
 
 ## SETUP-001
@@ -1831,6 +1833,121 @@ application scenarios were exercised.
 | `docs/codex-capability-inventory.md` | `6074f0cb06e55dd27dea3d9221649b86874fdca5e8b6154db9d35602575fb125` |
 | `docs/competition-guidelines.md` | `d39d8585d2fd1fbd2d00e3cc4c64da9951ade59e94f81a562c961aa72334e3d3` |
 | `docs/competitive-analysis.md` | `5a86b97922e84c47e611f365ab59a62ae44bb87d31b40b40067d176d49796147` |
+| `docs/engineering-execution-plan.md` | `2f1bf875147cc92f461000cf30eacb39141b76316d8952d929b77e9fb18a37f5` |
+| `docs/feasibility-and-risk-analysis.md` | `73e5cce9102a375580b3aecaadd36fa1120e9e53076af45929f546f5305ef2e2` |
+| `docs/feature-prioritization-and-release-plan.md` | `6803a391867f686f143bb994f4fba48a742460bed1cbaeb1dd80e20131f9a34e` |
+| `docs/objectives-and-success-metrics.md` | `f7b4bb65d84fe088dcd82a8de2ff6430d2fdbe38b651e0853be19d2b2147bf19` |
+| `docs/plan-stage-review.md` | `7076786856f0f8596dbd990096ff62f51ff5a96bd16104a573ab98fed32ab94f` |
+| `docs/problem-discovery.md` | `eff4d492dda540a56376f7591c70fc9e3351c24e1a91fa5864c40ab87333919e` |
+| `docs/product-differentiation.md` | `f60f5051f7569939490ad5bd268023ca871ea694995a4b8d89524b38b4a75d31` |
+| `docs/product-requirements.md` | `da72eeeed83cf9c8b16c850db89b1c6047f7879d1e43f0f5ab9d5af28c8531b1` |
+| `docs/real-world-problem-evidence.md` | `898d6e8008ea1277a962f68ab43a631ac056d681e195f68c97a3996a38b7ff06` |
+| `docs/stakeholder-research.md` | `6dfd1822770a69c0ee4c70e736393a06ee11600f3ee49a0fd947fb6537eea3e6` |
+| `docs/system-architecture-and-stack-evaluation.md` | `12902097120c3138ff94ad9c325eb2a092614a669eeb0e0d36a63625135d52de` |
+| `docs/understand-stage-review.md` | `a55a41e644bd12d588ce2ae01bacd7792908e2b2632b55fbfcd4545abdcff8a8` |
+| `docs/user-journeys-and-workflows.md` | `a16c93fa20ac03828e17a2944d07f6f60f1c5e5a76c4dae22717bb3a852283fc` |
+
+## DES-002B
+
+- **Approval** — Participant approved the DES-002A domain, PostgreSQL and
+  security proposal as the subsequent Design baseline, including the 21-table
+  design, opaque sessions, isolated fictional workspaces, version-bound
+  reviews and fail-closed restore. Workspace-level locking remains
+  provisional pending PostgreSQL concurrency and performance verification.
+- **Publication** — Commit `386aee1f045e8502c5caf1d00c7976cfc20805d3`,
+  parent `ecfe0a82e26e9512a9e69268eeec87d275ea9d1e`, subject
+  `docs: establish domain database and security architecture`.
+  Codex reported one non-forced `git push origin HEAD:refs/heads/main`,
+  a fresh remote match, seven authorized paths and clean local work.
+  Verification reported 515 resolving links and anchors, 19 protected
+  checksums, 43 aligned records, 21 tables across five modules, 14 permission
+  entries, 22 transitions, and seven transaction boundaries.
+  [Published commit](https://github.com/Dharmateja249/Arani/commit/386aee1f045e8502c5caf1d00c7976cfc20805d3)
+- **Corrections and cross-check** — DES-002A corrected two Markdown table
+  breaks, six scenario labels and recognition of a composite foreign-key
+  component. DES-002B's additional text assertion expected “derive”
+  where the design used “deriving”. The assertion was corrected without a
+  design edit. The participant supplies an independent planning-chat
+  check of live main, exact parent and message, one-commit comparison,
+  seven authorized paths, relevant sections, 14 permissions and six exact
+  hard suites. The planning chat inspected schema, ERD, session design,
+  ordering, replay and recovery. It did not rerun the local verifier.
+- **Configuration** — Participant approved High-to-Medium with GPT-6.2 Sol
+  for deterministic publication verification. Independent runtime metadata
+  was unavailable. [Selection record](model-selection-log.md)
+
+## DES-003A
+
+- **Stage and outcome** — Proposed REST contracts, scoped delivery replay,
+  recovery and diagnostics, and disabled-by-default optional AI-01
+  architecture. Established conditional engineering estimates and a DES-004
+  interface handoff while retaining the approved domain, database and
+  security design. [Interface proposal](../docs/api-and-ai-architecture.md)
+- **Configuration** — Participant approved changing Medium to High while
+  retaining GPT-6.2 Sol. Interacting HTTP, identity, expected versions,
+  replay, recovery and AI validation justified a broader review. Medium
+  with narrower work was an alternative. Stop at a coherent reviewable
+  interface and capacity proposal. Independent runtime metadata was
+  unavailable. [Selection record](model-selection-log.md)
+- **Provenance clarification** — Participant reports the planning chat
+  obtained current technical search results for RFC 9110, RFC 9457,
+  FastAPI additional responses and OWASP CSRF during the DES-002B review.
+  The available conversation execution record does not substantiate the
+  separate earlier claims of fresh technical searches during DES-002A
+  preparation and review. Those claims remain attributed historical reports.
+  Preserve Codex's six DES-002A upstream successes and six proxy CONNECT
+  403 failures and all earlier competition-source corrections. No protected
+  history was rewritten. [Technical source ledger](../docs/api-and-ai-architecture.md#source-verification-and-limits)
+- **Codex retrieval and preflight** — Git, shell, Python standard library
+  and bounded HTTPS curl. DES-003A made ten requests with four upstream
+  successes, five proxy CONNECT 403s and one upstream 404. The first
+  supplemental batch invocation failed before retrieval because it iterated
+  dictionary keys instead of key/value pairs. The corrected invocation
+  recorded the actual later requests. Verified clean entry, origin and
+  local work and live main at `386aee1f045e8502c5caf1d00c7976cfc20805d3`,
+  and the 20 protected checksums derived from that baseline.
+- **Limits** — No DDL, application code, dependency changes, live AI,
+  tests, benchmarks, dataset preparation or provider adoption. API
+  implementation, compatibility, deployment, safety and estimates remain pending.
+
+### DES-003A verification
+
+- `git remote -v`, `git branch --show-current`, `git rev-parse HEAD`,
+  `git ls-remote --exit-code origin refs/heads/main` and
+  `git status --porcelain=v1 --ignored --untracked-files=all` verified
+  repository identity, clean entry and matching working and live refs.
+- `git ls-tree -r --name-only` and `git show` established the 20 protected
+  baseline paths and bytes. Python SHA-256 matched all protected files,
+  including the published domain and database design.
+- `git diff HEAD --`, `git diff --check HEAD` and
+  `git diff --no-index -- /dev/null docs/api-and-ai-architecture.md`
+  covered the tracked and untracked Markdown. New-file no-index whitespace
+  checking returned the expected difference status 1 with no diagnostics.
+- `python3 /tmp/arani-des003a-verify.py preflight` verified 542 dynamically
+  discovered links and anchors, 45 aligned records, 20 protected checksums,
+  and only the seven allowed Markdown paths. It checked 31 unique endpoint
+  contracts, three parsable JSON examples, the 21 protected schema tables,
+  14 permissions, 22 transitions, seven transaction boundaries, 39 interface
+  cases, seven policies, 12 risks and six unchanged hard suites. It also
+  checked the capacity arithmetic, source counts, evaluation minimums,
+  six competition requirements and five unchanged weights totaling 100.
+  No whitespace, common credential, personal-contact or placeholder findings.
+  No staged or ignored changes. Local HEAD and live main remained unchanged.
+- **Retrieval corrections** — The first supplemental local invocation
+  failed before making requests. The corrected run fetched the Markdown
+  working source after the XML URL returned 404 and recorded the alternate
+  IETF documentation-site CONNECT 403. No source or documentation
+  verification result is application behavior.
+
+| Protected path | Baseline and working SHA-256 |
+| --- | --- |
+| `AGENTS.md` | `4216dee333de07b60ca867e39f06ec25d1e069807f4d9ca12236e8a6b68d005d` |
+| `README.md` | `13f48a73d94c00496e01d680e6f6946f2f0f55e4ff763638c240234c749e13f0` |
+| `codex-evidence/evidence-template.md` | `99d59bc00a6343e4f2a64da6d0e5a1be9e0751a4d004560b0b2d04e6764ddb6f` |
+| `docs/codex-capability-inventory.md` | `6074f0cb06e55dd27dea3d9221649b86874fdca5e8b6154db9d35602575fb125` |
+| `docs/competition-guidelines.md` | `d39d8585d2fd1fbd2d00e3cc4c64da9951ade59e94f81a562c961aa72334e3d3` |
+| `docs/competitive-analysis.md` | `5a86b97922e84c47e611f365ab59a62ae44bb87d31b40b40067d176d49796147` |
+| `docs/domain-database-and-security-design.md` | `fe5381a95340f4f6cd6f80013ed64f574174ed749ee00b671f6f58f8d8664976` |
 | `docs/engineering-execution-plan.md` | `2f1bf875147cc92f461000cf30eacb39141b76316d8952d929b77e9fb18a37f5` |
 | `docs/feasibility-and-risk-analysis.md` | `73e5cce9102a375580b3aecaadd36fa1120e9e53076af45929f546f5305ef2e2` |
 | `docs/feature-prioritization-and-release-plan.md` | `6803a391867f686f143bb994f4fba48a742460bed1cbaeb1dd80e20131f9a34e` |

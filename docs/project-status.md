@@ -82,6 +82,12 @@ evaluate their impact.
   [published architecture commit](https://github.com/Dharmateja249/Arani/commit/ecfe0a82e26e9512a9e69268eeec87d275ea9d1e).
   See the [publication evidence](../codex-evidence/evidence-index.md#des-001b).
 
+- DES-002B approved the domain, PostgreSQL and security design for subsequent
+  Design and published it by non-forced fast-forward. DES-003A preflight
+  confirmed local work and live main at the
+  [published commit](https://github.com/Dharmateja249/Arani/commit/386aee1f045e8502c5caf1d00c7976cfc20805d3).
+  See the [publication record](../codex-evidence/evidence-index.md#des-002b).
+
 ## Competition participation
 
 The participant reports that organizers reviewed their profile before issuing
@@ -103,13 +109,25 @@ recorded Codex EXP-001 result has separate provenance. See the
 [historical account](understand-stage-review.md#planning-chat-source-checks)
 and the [DES-001A evidence](../codex-evidence/evidence-index.md#des-001a).
 
+### Technical source provenance
+
+The participant reports that the planning chat obtained official HTTP,
+Problem Details, FastAPI and OWASP search results during the DES-002B review.
+The available conversation execution record does not substantiate the
+separate earlier claims of fresh technical searches during DES-002A preparation
+and review. Treat those earlier claims as attributed historical reports.
+Codex separately recorded six upstream source successes and six proxy
+CONNECT 403 failures during DES-002A. The historical documents and prior
+competition provenance correction remain preserved.
+[DES-003A technical source record](../codex-evidence/evidence-index.md#des-003a)
+
 ## Lifecycle status
 
 | Stage | Status |
 | --- | --- |
 | Understand | Foundation and [capability inventory](codex-capability-inventory.md) published. [Participant-reported student-side experience](problem-discovery.md) documented. [Preliminary competitive comparison](competitive-analysis.md) based on historical source reports supplied by the planning chat. [Preliminary stakeholder analysis](stakeholder-research.md) completed and the [practical research kit](validation-plan.md#practical-research-kit-for-und-006) prepared. [Real-world problem research](real-world-problem-evidence.md) completed within the available source scope, with three illustrative briefs. [EXP-001](real-world-problem-evidence.md#exp-001-inventory-reconciliation-workflow-dry-run) ran successfully on fictional data. [Product differentiation](product-differentiation.md) and AI tradeoffs are documented for provisional planning. Direct stakeholder validation, community demand, and competitive originality remain unverified. |
 | Plan | Participant approved provisional entry from the [published Understand review](understand-stage-review.md). [Product requirements and candidate release scope](product-requirements.md) are published as proposals. [Journeys, workflows and acceptance scenarios](user-journeys-and-workflows.md) are published as proposals. The [backlog and release plan](feature-prioritization-and-release-plan.md) is published. The [engineering execution and verification plan](engineering-execution-plan.md) is published. The [final Plan review](plan-stage-review.md) was published with explicit Design entry conditions. Implementation remains gated on reviewed decisions and scope approval. Option C is preferred and Option A remains the safety and feasibility fallback. Capacity, evidence coverage, source and reviewer dependencies, and final release scope remain open. |
-| Design | Participant approved provisional Design entry and selected React, TypeScript, FastAPI, Python and PostgreSQL in [DES-001A-R1](system-architecture-and-stack-evaluation.md#des-001a-r1-decision-and-scope). A separate React frontend directory and a modular monolith backend under one release origin are recommended. The original Django proposal is retained in the evaluation. The architecture evaluation is published. The [domain, PostgreSQL and security design](domain-database-and-security-design.md) is proposed for review. Supporting libraries, detailed packaging, proof execution, implementation, hosting and publication of DES-002A remain pending approval. |
+| Design | Participant approved provisional Design entry and selected React, TypeScript, FastAPI, Python and PostgreSQL in [DES-001A-R1](system-architecture-and-stack-evaluation.md#des-001a-r1-decision-and-scope). A separate React frontend directory and a modular monolith backend under one release origin are recommended. The original Django proposal is retained in the evaluation. The architecture evaluation is published. The [domain, PostgreSQL and security design](domain-database-and-security-design.md) was approved for subsequent Design and published. The [API, replay, optional AI and capacity proposal](api-and-ai-architecture.md) is ready for review. Dependency compatibility, workspace-lock performance, PostgreSQL proofs, implementation, hosting and publication of DES-003A remain pending approval. |
 | Implement | Pending. |
 | Test | Pending. No application exists. |
 | Review | Pending. |
@@ -125,8 +143,8 @@ and the [DES-001A evidence](../codex-evidence/evidence-index.md#des-001a).
 | Signed-out repository access unverified | GitHub reports public visibility. Anonymous reviewer access has not been exercised. | Verify access as a signed-out visitor before submission. |
 | Stakeholder demand, differentiation, and impact unvalidated | The firsthand student-side account establishes personal relevance. A concrete owner need and competitive overlap remain unresolved. | Use the [pilot gate](validation-plan.md#exp-001-synthetic-result-and-pilot-gate) to guide future owner and student discovery. Competitive workflow verification remains pending. |
 | Reviewer, developer and budget capacity unconfirmed | Affects evaluation coverage and release scope. | Check the [planning gates](feasibility-and-risk-analysis.md#planning-decision-gates-and-und-010-handoff) in UND-010 and keep a separate genuine-pilot gate. |
-| Revised stack integration effort unestimated | The historical estimates do not establish capacity for the React and FastAPI integration work. | Re-estimate after actor/session, API, database and packaging decisions. |
-| Domain and security decisions proposed | Interface contracts, approval of fixture entry/reset, retention and PostgreSQL proofs remain open. | Resolve DES-003 interface and replay scope, recorded Design decisions and approval gates. |
+| Revised integration effort is a conditional estimate | Deterministic Level 1 is estimated at 101–164 developer hours, excluding remaining Design. The estimate does not establish available capacity. | Review [capacity assumptions](api-and-ai-architecture.md#conditional-engineering-estimates) before setting release scope or milestones. |
+| Interface and replay design proposed | Domain design is approved. Session/replay behavior, PostgreSQL runtime proofs, final packaging and retention implementation remain open. | Review DES-003A, then carry approved UX and operational constraints to DES-004 and DES-005. |
 | Evidence Pack and runnable result incomplete | Submission deliverables remain outstanding | Collect evidence during each stage and verify the selected delivery route. |
 
 See the [assessment matrix](assessment-matrix.md) for requirement-level status.

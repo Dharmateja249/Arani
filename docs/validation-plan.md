@@ -474,3 +474,19 @@ receipt-parent and track-basis assertions and fail-closed restoration of
 authority. A SQLite rehearsal cannot establish PostgreSQL lock behavior.
 DES-002A ran only source and documentation verification. Application tests
 and database or UI results are pending.
+
+
+## Interface and optional AI verification handoff
+
+Use the [API and replay proposal](api-and-ai-architecture.md) to design future
+browser/DB contract checks for explicit preconditions, per-operation authority,
+CSRF rotation, receipt reconciliation, concurrency and unknown outcomes.
+Preserve all 39 published scenarios and the exact six hard-suite conditions.
+Disabled routes need policy evidence and leave end-to-end coverage pending.
+
+Verify optional AI-01 only with separate approval and permitted inputs.
+Retain the fixed guided baseline, 12 development and 24 held-out families,
+minimum applicable M-01 and M-06 counts, critical-constraint handling,
+human confirmation and the total ten-second deadline. Distinguish attempt,
+family, item and paired-task counts. DES-003A verified documentation and
+sources. Application and evaluation evidence are pending.
