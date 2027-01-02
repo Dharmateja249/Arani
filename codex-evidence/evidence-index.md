@@ -65,6 +65,8 @@ observed tool use, prerequisites and proposed lifecycle uses.
 | IMP-02C | Implement | Fresh server regressions passed. Trusted browser flow remains blocked. | [IMP-02C](#imp-02c) |
 | IMP-02D | Implement | Proof profile published with the browser gate open. | [IMP-02D](#imp-02d) |
 | IMP-02E | Implement | Hosted browser workflow prepared and statically checked for review. | [IMP-02E](#imp-02e) |
+| IMP-02F | Implement | Workflow published. GitHub recorded a failed push entry with zero jobs. | [IMP-02F](#imp-02f) |
+| IMP-02G | Implement | Workflow runner context corrected. Manual browser proof remains pending. | [IMP-02G](#imp-02g) |
 | Pending | Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
 
 ## SETUP-001
@@ -2993,3 +2995,66 @@ competition requirements, five rubric weights totaling 100, 39
 scenarios, seven policies, twelve risks and six hard suites were
 preserved. Whitespace and credential-pattern checks passed. Local work
 and freshly queried main remained at the published baseline.
+
+## IMP-02F
+
+The participant approved controlled publication of the ten-path workflow
+snapshot and adoption of the pinned runtime setup actions. Codex published
+`c3c73b7361345df3bce1d94eb85d367198ccd4f4` from parent
+`0c3404735d70974421175ec99209c53c513ec497` with message
+`test: prepare isolated identity browser verification workflow`.
+The single non-forced fast-forward contained four additions and six
+modifications. Post-publication checks reported 67 protected paths, 670
+links and anchors, 58 aligned records and a clean local work branch.
+A temporary local review assertion was corrected to select the cleanup
+step by its command instead of by position. Repository bytes were unaffected.
+
+GitHub recorded a completed failed push-associated entry with zero jobs.
+The available read-only check data did not identify its exact cause.
+No manual dispatch occurred and zero browser tests executed. The workflow
+used `runner.temp` in job-level environment configuration, which GitHub
+does not allow. [Failed Actions entry](https://github.com/Dharmateja249/Arani/actions/runs/53264923690)
+
+## IMP-02G
+
+The participant retained GPT-6.2 Sol / Medium and approved a scoped YAML
+correction, evidence updates and a controlled publication. Independent
+runtime model metadata was unavailable. Local work and freshly queried
+main started at `c3c73b7361345df3bce1d94eb85d367198ccd4f4` with a clean
+working tree.
+
+The planning chat independently checked the live ref, exact parent and
+message, one-commit comparison, ten paths, failed entry and zero jobs,
+the published workflow and CI script, and selected browser harness routines.
+It retrieved the official context table and independently identified the
+unsupported expression. It did not execute CI or browser tests. Earlier
+unsubstantiated retrieval claims remain attributed reports.
+
+Codex separately retrieved GitHub's context table and queried the failed
+run and job endpoints. The `runner` context is unavailable in
+`jobs.<job_id>.env` and allowed in `steps.env` and `steps.with`.
+The correction moves `ARANI_PROOF_ROOT` to the proof, cleanup and
+evidence validation steps. All three receive the same
+`runner.temp/arani-browser-proof` directory. The cleanup step keeps
+`always()` and receives its own environment after earlier failures.
+The job-level `ARANI_PROFILE: imp02c` remains. The artifact path
+expression stays in its allowed step input location.
+[GitHub context availability](https://docs.github.com/en/actions/reference/workflows-and-actions/contexts#context-availability)
+
+The published CI and browser harness bytes and all five dependency
+files were preserved. The 32-test baseline and B-01–B-12 inventory remain
+the approved inventories. No runtime, browser, service or workflow
+was started. IMP-02 remains incomplete and IMP-03 remains blocked.
+
+No installed Actions-specific validator was available. A local
+workflow comparison verified only the approved expression relocation,
+and a context check evaluated all ten workflow expressions against the
+official key-specific table. The temporary checker initially mishandled
+the table's comma-separated function list. After correcting the checker,
+all expressions passed without another workflow edit. Shell syntax and
+offline browser manifest checks passed. Pre-publication integrity checks
+found six authorized modifications, 71 protected paths, five unchanged
+dependency files, 680 internal links and anchors, 60 aligned records,
+and no whitespace or credential findings. The six requirements, five
+rubric weights totaling 100, 39 scenarios, seven policies, twelve risks
+and six hard suites were preserved.

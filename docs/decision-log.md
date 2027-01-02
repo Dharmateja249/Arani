@@ -59,6 +59,8 @@
 | D-055 | Participant-approved IMP-02C proof environment | Use a fresh allowlisted profile and require a functioning browser sandbox and scoped TLS trust before advancing. | The [proof record](../codex-evidence/evidence-index.md#imp-02c) preserves the passing server checks and the blocked browser gate. |
 | D-056 | Participant-approved IMP-02D publication | Publish the reviewed proof profile while keeping the browser gate open. | [Publication evidence](../codex-evidence/evidence-index.md#imp-02d) records the exact remote and scope checks. |
 | D-057 | Participant-approved IMP-02E preparation | Prepare a manual standard hosted-runner workflow with separate browser dependencies and an isolated TLS/sandbox gate. | [Preparation evidence](../codex-evidence/evidence-index.md#imp-02e) records artifact and runner limitations. Publication, setup action adoption and one zero-cost run need separate approval. |
+| D-058 | Participant-approved IMP-02F publication | Publish the reviewed browser proof workflow without dispatch. | The [publication record](../codex-evidence/evidence-index.md#imp-02f) records the failed push-associated entry and zero jobs. |
+| D-059 | Participant-approved IMP-02G correction | Set the runner-local proof directory at the three invoking steps and preserve the manual-only gate. | See the [context checks](../codex-evidence/evidence-index.md#imp-02g). Browser execution requires separate approval. |
 
 Add future decisions with a stable ID, status, human owner, rationale and any
 condition that would reopen the decision.

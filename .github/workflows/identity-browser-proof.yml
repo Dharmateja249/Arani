@@ -25,7 +25,6 @@ jobs:
     timeout-minutes: 15
     env:
       ARANI_PROFILE: imp02c
-      ARANI_PROOF_ROOT: ${{ runner.temp }}/arani-browser-proof
     steps:
       - name: Check out the dispatch commit
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -62,18 +61,24 @@ jobs:
       - name: Run isolated identity proof
         timeout-minutes: 11
         shell: bash
+        env:
+          ARANI_PROOF_ROOT: ${{ runner.temp }}/arani-browser-proof
         run: bash scripts/ci/identity-browser-proof.sh run
 
       - name: Clean up proof resources and summarize
         if: always()
         timeout-minutes: 2
         shell: bash
+        env:
+          ARANI_PROOF_ROOT: ${{ runner.temp }}/arani-browser-proof
         run: bash scripts/ci/identity-browser-proof.sh cleanup
 
       - name: Validate optional evidence
         id: evidence
         if: always() && inputs.upload_evidence
         shell: bash
+        env:
+          ARANI_PROOF_ROOT: ${{ runner.temp }}/arani-browser-proof
         run: bash scripts/ci/identity-browser-proof.sh evidence
 
       - name: Upload only bounded sanitized evidence

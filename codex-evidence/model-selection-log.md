@@ -60,6 +60,8 @@
 | [IMP-02C](evidence-index.md#imp-02c) | GPT-6.2 Sol | Medium | Participant retained the existing configuration. | Assess secure browser capability, run the fresh proof environment and repeat baseline checks. | Independent runtime metadata unavailable. |
 | [IMP-02D](evidence-index.md#imp-02d) | GPT-6.2 Sol | Medium | Participant retained the existing configuration. | Review and controlled publication of the proof profile. | Independent runtime metadata unavailable. |
 | [IMP-02E](evidence-index.md#imp-02e) | GPT-6.2 Sol | Medium | Participant retained the existing configuration. | Prepare and statically review the hosted workflow and browser proof. | Independent runtime metadata unavailable. |
+| [IMP-02F](evidence-index.md#imp-02f) | GPT-6.2 Sol | Medium | Participant retained the existing configuration. | Review and controlled publication of the browser verification workflow. | Independent runtime metadata unavailable. |
+| [IMP-02G](evidence-index.md#imp-02g) | GPT-6.2 Sol | Medium | Participant retained the existing configuration. | Apply the scoped YAML correction and check GitHub expression contexts before publication. | Independent runtime metadata unavailable. |
 
 See the approved [reasoning-effort selection policy](../docs/codex-capability-inventory.md#reasoning-effort-selection-policy).
 
