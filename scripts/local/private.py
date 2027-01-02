@@ -18,7 +18,7 @@ def main() -> None:
     PRIVATE = profile.private
     PRIVATE.mkdir(mode=0o700)
     purposes = ("bootstrap", "migration", "runtime", "operator", "instance")
-    if profile.name == "imp02":
+    if profile.name in {"imp02", "imp02c"}:
         purposes += ("bootstrap-key", "session-key", "csrf-key")
     for purpose in purposes:
         path = PRIVATE / f"{purpose}.secret"

@@ -25,7 +25,7 @@ MANIFEST = ROOT / "fixtures/level1/library-garden/identity.json"
 def local_operator():
     profile = local_profile()
     private = profile.private
-    if profile.name != "imp02" or private.is_symlink() or private.stat().st_mode & 0o077:
+    if profile.name not in {"imp02", "imp02c"} or private.is_symlink() or private.stat().st_mode & 0o077:
         raise ValueError("IMP-02 requires its private local operator profile")
     private_secret(private / "operator.secret")
     password = private_secret(private / "migration.secret").get_secret_value()

@@ -126,3 +126,21 @@ storage. Deferred assignment target columns remain null until their
 owning migrations can add same-workspace foreign keys and enable the
 corresponding kinds. Full backup/restore, business authorization and
 browser verification are separate gates.
+
+## IMP-02C proof profile
+
+Use the same setup, fixture and teardown commands with
+`ARANI_PROFILE=imp02c` for a separately approved fresh proof run.
+This profile uses `.arani-local-imp02c/`, `arani-imp02c-postgres`,
+and `arani-imp02c-postgres-data`. The earlier profiles and volumes are
+independent. The startup command refuses an existing volume.
+
+Browser verification requires a sandboxed browser with a private data
+directory and a genuinely isolated trust store containing only the
+two-day Arani server leaf. On Linux, a Chromium user-data directory
+alone may still use a shared NSS database. Use a separate owner-only
+home and NSS database, keep certificate validation active, and confirm
+both the negative untrusted navigation and the trusted navigation to
+`https://127.0.0.1:8443/entry`. Compare the served leaf's SHA-256
+fingerprint and verify the IP SAN. Keep the TLS private key out of the
+browser environment. See the [IMP-02C environment observations](../codex-evidence/evidence-index.md#imp-02c).

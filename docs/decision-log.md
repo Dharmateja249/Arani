@@ -55,6 +55,8 @@
 | D-051 | Participant-approved IMP-01B local execution | Install the reviewed locks, acquire the pinned PostgreSQL image, and verify the isolated HTTPS foundation. | The [execution record](../codex-evidence/evidence-index.md#imp-01b) records migrations, role and operator authority checks, cleanup and the retained volume. Publication and domain implementation require separate scope. |
 | D-052 | Participant-approved IMP-01C publication | Publish the reviewed local foundation with the exact 35-path scope by non-forced fast-forward. | The [publication record](../codex-evidence/evidence-index.md#imp-01c) records the verified parent and remote result. |
 | D-053 | Participant-approved IMP-02A identity and session policy | Implement isolated fictional evaluator setup and session authority under the published expiry, reset and retention policy. | The [identity record](../codex-evidence/evidence-index.md#imp-02a) records database and HTTPS proof, preserved storage and the outstanding browser gate. |
+| D-054 | Participant-approved IMP-02B publication | Publish the reviewed identity snapshot with the browser gate open. | The [publication evidence](../codex-evidence/evidence-index.md#imp-02b) records exact scope and the verified remote revision. |
+| D-055 | Participant-approved IMP-02C proof environment | Use a fresh allowlisted profile and require a functioning browser sandbox and scoped TLS trust before advancing. | The [proof record](../codex-evidence/evidence-index.md#imp-02c) preserves the passing server checks and the blocked browser gate. |
 
 Add future decisions with a stable ID, status, human owner, rationale and any
 condition that would reopen the decision.

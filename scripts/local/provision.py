@@ -50,7 +50,7 @@ REVOKE ALL ON SCHEMA public FROM PUBLIC;
 CREATE SCHEMA arani_meta AUTHORIZATION arani_migrator;
 GRANT USAGE ON SCHEMA arani_meta TO arani_runtime;
 """
-    if profile.name == "imp02":
+    if profile.name in {"imp02", "imp02c"}:
         ddl += "CREATE SCHEMA arani AUTHORIZATION arani_migrator;\n"
     result = subprocess.run(
         [*docker, "exec", "-i", "--user", "postgres", container,

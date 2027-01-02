@@ -44,7 +44,7 @@ def problem(request: Request, status: int, code: str) -> JSONResponse:
 
 
 def create_app(settings: Settings, dist: Path = ROOT / "frontend" / "dist") -> FastAPI:
-    identity_enabled = local_profile().name == "imp02"
+    identity_enabled = local_profile().name in {"imp02", "imp02c"}
     keys = Keys.local() if identity_enabled else None
     index = dist / "index.html"
     if not index.is_file() or not (dist / "assets").is_dir():

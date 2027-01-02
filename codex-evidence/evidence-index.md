@@ -61,6 +61,8 @@ observed tool use, prerequisites and proposed lifecycle uses.
 | IMP-01B | Implement | Local foundation verified and cleaned up. Awaiting participant review. | [IMP-01B](#imp-01b) |
 | IMP-01C | Implement | Local application foundation published and remote verified. | [IMP-01C](#imp-01c) |
 | IMP-02A | Implement | Identity source, PostgreSQL and HTTPS verified. Trusted browser proof remains open. | [IMP-02A](#imp-02a) |
+| IMP-02B | Implement | Identity snapshot published with the browser progression gate open. | [IMP-02B](#imp-02b) |
+| IMP-02C | Implement | Fresh server regressions passed. Trusted browser flow remains blocked. | [IMP-02C](#imp-02c) |
 | Pending | Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
 
 ## SETUP-001
@@ -2794,3 +2796,99 @@ whitespace checks passed. A fresh live-ref query matched local HEAD at
 `5edcdd2db951f1b0e560aebcae1e84414bbcb79e`. There was no commit or push.
 The identity database and HTTPS proofs passed. Trusted browser evidence
 remains an open checkpoint before progression.
+
+## IMP-02B
+
+The participant approved the reviewed identity snapshot and the reduction
+from High to Medium for publication. Codex reported one non-forced
+fast-forward to `eb1b03c419732509126f3b161755f9cb126221f3` with parent
+`5edcdd2db951f1b0e560aebcae1e84414bbcb79e` and commit message
+`feat: implement isolated evaluator identity and secure sessions`.
+A fresh remote ref matched and `work` was clean. The verified scope was
+29 paths, 13 additions and 16 modifications, 644 links and anchors,
+44 protected paths, and 54 aligned evidence/model records. Seven offline
+unit tests were repeated, with the IMP-02A 32-test result recorded separately.
+The browser gate remained open. Independent runtime model metadata was unavailable.
+
+The participant reports that the planning chat independently verified the
+live ref, parent, message, one-commit comparison, all 29 paths, selected
+identity and migration source, frontend request cancellation and generation
+guard, BroadcastChannel notifications, session API client and selected test
+assertions. It did not rerun tests. It also reported documentation findings
+on Playwright's default Chromium sandbox setting, Linux Chromium's NSS
+trust store and layered Linux browser sandboxing. Those findings provide
+background rather than observations of this runtime.
+[Playwright browser options](https://playwright.dev/python/docs/api/class-browsertype) ·
+[Chromium certificate management](https://chromium.googlesource.com/chromium/src.git/%2Bshow/HEAD/docs/linux/cert_management.md) ·
+[Chromium Linux sandbox](https://chromium.googlesource.com/chromium/src/%2B/HEAD/sandbox/linux/README.md)
+
+## IMP-02C
+
+The participant retained GPT-6.2 Sol / Medium and authorized a fresh isolated
+proof environment. Independent runtime model metadata was unavailable.
+Local `work` and live main started clean at
+`eb1b03c419732509126f3b161755f9cb126221f3`.
+
+The fresh `imp02c` profile used the cached official Linux amd64 PostgreSQL
+18.7 manifest
+`sha256:07315615d76e42127d2030b527f049d8a0af49e64f2b6fe6fcde26f9ce4bf786`
+and configuration
+`sha256:d476eb14946f8bdb46d61e914fdba97ba0d471db07f0d96b111235dff4b1489c`.
+The unprivileged task container used one CPU, 512 MiB and 128 PIDs.
+Docker reported only `127.0.0.1:55432` and the new dedicated volume at
+`/var/lib/postgresql`. Fresh and repeated upgrades reached `060a02000001`,
+and the operator seeded FX-A and FX-B. The earlier volumes and private
+configurations were left untouched.
+
+`bash scripts/local/build.sh` passed TypeScript and Vite. The new profile
+initially returned HTTP 404 at the session route. The registration guard
+recognized only the original identity profile. The narrow correction
+registers the existing routes for the allowlisted proof profile. The
+same signed-out request then returned HTTP 401. The final
+`ARANI_PROFILE=imp02c .venv/bin/python -m pytest -q tests/unit tests/integration`
+run passed **32 tests**, repeating the established seven unit, eight
+foundation integration and 17 identity PostgreSQL/HTTPS cases. The HTTPS
+probe returned liveness 200, unauthorized readiness 404 and operator
+readiness 200. Pip check, offline npm consistency, compilation, shell syntax
+and Alembic head inspection passed.
+
+OpenSSL confirmed the short-lived served leaf matched the generated
+SHA-256 fingerprint and IP SAN `127.0.0.1`. The trusted CLI exchange
+succeeded with explicit CA-file trust and IP verification. The existing
+standalone Chromium was version 156.0.8078.79 and Playwright was 1.62.0.
+A private temporary home, user-data directory, and NSS database trusted
+only the generated leaf with the trusted-peer setting. The Playwright
+launch explicitly enabled `chromium_sandbox=True` and kept certificate
+verification enabled. Chromium exited before navigation because the
+setuid sandbox helper was misconfigured. The unprivileged user-namespace
+probe also failed because the UID map was read-only.
+
+Managed Chrome rejected the exact loopback URL with
+`ERR_CERT_AUTHORITY_INVALID`. The managed connection did not expose a
+supported isolated home and trust configuration. It also denied observing
+the failed internal error tab for cleanup under its URL policy. No managed
+browser setting or shared trust store was changed. The failed tab may
+remain. No browser credentials were supplied. The isolated browser trust
+store and task-owned profile were removed. A sandboxed trusted browser
+load, all browser interaction and accessibility checks, and sanitized
+screenshots remain blocked. Server-side HTTPS checks are recorded separately.
+
+The smallest remaining prerequisite is a supported managed browser
+session with its own isolated home and leaf trust, or an environment
+that can launch the existing browser with its sandbox intact and scoped
+trust. Browser proof remains open and IMP-03 is blocked.
+
+The operator retired both task slots and ran scoped maintenance. A final
+database query returned zero active workspaces. The task application
+stopped and `drop-smoke` confirmed removal of the proof database and
+scoped roles. Only `arani-imp02c-postgres` was removed. Docker reported
+all three dedicated volumes retained and socket inspection found neither
+proof port listening.
+
+Final integrity verification reported 14 modified paths, 59 protected
+baseline paths, four byte-identical dependency files, 654 resolved links
+and anchors, and 56 aligned evidence/model records. Six requirements, five
+rubric weights totaling 100, 39 scenarios, seven policies, 12 risks and
+six exact hard suites were preserved. Whitespace and credential checks
+passed. Local HEAD and freshly queried main remained at the published
+baseline. No staging, commit or push occurred.

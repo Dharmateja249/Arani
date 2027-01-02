@@ -4,6 +4,7 @@ set -euo pipefail
 root=$(cd -- "$(dirname -- "$0")/../.." && pwd)
 case ${ARANI_PROFILE:-imp01} in
     imp01) profile=imp01; private="$root/.arani-local" ;;
+    imp02c) profile=imp02c; private="$root/.arani-local-imp02c" ;;
     imp02) profile=imp02; private="$root/.arani-local-imp02" ;;
     *) echo "Unknown Arani local profile." >&2; exit 2 ;;
 esac

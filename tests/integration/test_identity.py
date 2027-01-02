@@ -17,7 +17,7 @@ from scripts.local.identity import MANIFEST, local_operator
 BASE = "/api/v1/session"
 MUTATION = {"Origin": ORIGIN}
 BROWSER = {"X-Arani-Client": "browser"}
-pytestmark = pytest.mark.skipif(local_profile().name != "imp02", reason="Requires IMP-02 isolation")
+pytestmark = pytest.mark.skipif(local_profile().name not in {"imp02", "imp02c"}, reason="Requires IMP-02 isolation")
 
 
 def db(role="migrator"):
