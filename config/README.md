@@ -19,7 +19,7 @@ python3 scripts/local/private.py
 bash scripts/local/db.sh pull
 bash scripts/local/db.sh start
 bash scripts/local/build.sh
-.venv/bin/python -m alembic -c backend/alembic.ini upgrade head
+.venv/bin/python -m alembic -c backend/alembic.ini upgrade 060a01000001
 .venv/bin/python -m alembic -c backend/alembic.ini current
 bash scripts/local/serve.sh
 ```
@@ -63,3 +63,66 @@ only the labeled task container. It retains the dedicated PostgreSQL
 volume. A later startup intentionally refuses an existing volume name.
 Any decision to reuse or remove the retained volume requires separate
 approval. No external preview is configured.
+
+
+## IMP-02 fictional evaluator profile
+
+The allowlisted name `imp02` uses `.arani-local-imp02/`,
+`arani-imp02-postgres` and `arani-imp02-postgres-data`. It shares the
+foundation's two loopback ports, so the two profiles cannot run in
+parallel. Start with the reviewed locked environment, cached image, and
+unused IMP-02 resource names. Keep the IMP-01 volume unmounted.
+
+```sh
+export ARANI_PROFILE=imp02
+python3 -m scripts.local.private
+bash scripts/local/db.sh verify-image
+bash scripts/local/db.sh start
+.venv/bin/python -m alembic -c backend/alembic.ini upgrade head
+.venv/bin/python -m scripts.local.identity seed FX-A
+.venv/bin/python -m scripts.local.identity seed FX-B
+bash scripts/local/build.sh
+bash scripts/local/serve.sh
+```
+
+The operator hands the contents of the corresponding owner-only
+`FX-A.entry.secret` or `FX-B.entry.secret` file to the authorized evaluator
+through a private channel. Use the configured HTTPS origin
+`https://127.0.0.1:8443/entry` with scoped trust for the local certificate.
+The browser accepts only that exact configured origin. The operator
+credential and migration credentials never enter the browser.
+
+`scripts.local.identity` accepts only the two named slots.
+`revoke FX-A student` revokes that assume grant. `disable FX-A academic`
+disables the named fictional actor. `reset FX-A` commits retirement before
+allocating a replacement with fresh identities. `maintain FX-A` clears
+expired entry/session state, retires expired workspaces and trims the
+slot's eligible audit history. It also checks prior workspaces retired by
+the local reset command. Invoke maintenance explicitly. No archive is
+created. The published [candidate policy](../docs/design-stage-review.md#candidate-fixture-and-retention-policy)
+supplies the approved timing bounds.
+
+```sh
+.venv/bin/python -m scripts.local.probe
+.venv/bin/python -m pytest -q tests/unit tests/integration
+.venv/bin/python -m scripts.local.identity retire FX-A
+.venv/bin/python -m scripts.local.identity retire FX-B
+```
+
+After stopping the application, run `bash scripts/local/db.sh drop-smoke`
+and `bash scripts/local/db.sh stop` under the same explicit profile.
+This removes the proof database and its scoped login roles and retains the
+owned volume. The startup command refuses retained volumes. Before any
+later approved reuse, verify the exact volume and its ownership label
+against the private instance file, confirm the image digest and both ports,
+and obtain approval for an explicit scoped reuse command. Use the same
+profile and name, keep the IMP-01 volume unmounted, and provision a new
+empty proof database with fresh credentials and the reviewed migration.
+Review a new-profile alternative if credentials or ownership cannot be
+established. Volume deletion requires separate approval.
+
+The new migration adds only the identity tables and minimized audit
+storage. Deferred assignment target columns remain null until their
+owning migrations can add same-workspace foreign keys and enable the
+corresponding kinds. Full backup/restore, business authorization and
+browser verification are separate gates.

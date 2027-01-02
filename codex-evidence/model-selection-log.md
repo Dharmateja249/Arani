@@ -54,6 +54,8 @@
 | [DES-005B](evidence-index.md#des-005b) | GPT-6.2 Sol | Medium | Participant retained the existing configuration. | Controlled publication and deterministic checks on the approved Design snapshot. | Independent runtime metadata unavailable. |
 | [IMP-01A](evidence-index.md#imp-01a) | GPT-6.2 Sol | Medium | Participant retained the existing configuration. | Bounded dependency and image review with reproducible checks and a stop before execution. | Independent runtime metadata unavailable. |
 | [IMP-01B](evidence-index.md#imp-01b) | GPT-6.2 Sol | Medium | Participant retained the existing configuration and approved bounded local execution. | Install the reviewed locks, implement the scoped foundation and verify with real database and HTTPS checks. | Independent runtime metadata unavailable. |
+| [IMP-01C](evidence-index.md#imp-01c) | GPT-6.2 Sol | Medium | Participant retained the existing configuration. | Deterministic integrity review and controlled publication. | Independent runtime metadata unavailable. |
+| [IMP-02A](evidence-index.md#imp-02a) | GPT-6.2 Sol | High | Participant approved the task-specific Medium-to-High change. | Review interacting session, expiry, rotation, concurrent requests and fresh authority. Medium with separately reviewed identity slices was the alternative. | Independent runtime metadata unavailable. |
 
 See the approved [reasoning-effort selection policy](../docs/codex-capability-inventory.md#reasoning-effort-selection-policy).
 

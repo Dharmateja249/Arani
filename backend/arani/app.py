@@ -16,6 +16,10 @@ from starlette.staticfiles import StaticFiles
 
 from .database import REVISION, connect, sessions
 from .settings import ROOT, Settings
+from .profile import local_profile
+from .identity.http import PREFIX, register
+from .identity.policy import Keys
+from .identity.service import Identity
 
 LOG = logging.getLogger("arani")
 LIVE = "/api/v1/health/live"
@@ -40,13 +44,17 @@ def problem(request: Request, status: int, code: str) -> JSONResponse:
 
 
 def create_app(settings: Settings, dist: Path = ROOT / "frontend" / "dist") -> FastAPI:
+    identity_enabled = local_profile().name == "imp02"
+    keys = Keys.local() if identity_enabled else None
     index = dist / "index.html"
     if not index.is_file() or not (dist / "assets").is_dir():
         raise ValueError("Build the frontend before starting Arani")
 
     @asynccontextmanager
     async def lifespan(app: FastAPI):
-        engine = connect(settings.database_url())
+        engine = connect(settings.database_url(), ordinary=identity_enabled)
+        if keys is not None:
+            app.state.identity = Identity(engine, keys)
         app.state.sessions = sessions(engine)
         LOG.info("foundation_started")
         try:
@@ -72,6 +80,8 @@ def create_app(settings: Settings, dist: Path = ROOT / "frontend" / "dist") -> F
             "default-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
         )
         response.headers["Referrer-Policy"] = "no-referrer"
+        if request.url.path == PREFIX or request.url.path.startswith(PREFIX + "/"):
+            response.headers["Cache-Control"] = "no-store"
         return response
 
     @app.exception_handler(HTTPException)
@@ -115,8 +125,12 @@ def create_app(settings: Settings, dist: Path = ROOT / "frontend" / "dist") -> F
             headers={"Cache-Control": "no-store"},
         )
 
+    if identity_enabled:
+        register(app)
+
     app.mount("/assets", StaticFiles(directory=dist / "assets"), name="assets")
 
+    @app.api_route("/entry", methods=["GET", "HEAD"])
     @app.api_route("/", methods=["GET", "HEAD"])
     @app.api_route("/about", methods=["GET", "HEAD"])
     def navigation():

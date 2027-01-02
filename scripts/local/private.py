@@ -1,18 +1,26 @@
 """Initialize keys for this local checkout without overwriting existing material."""
 
 import os
-from pathlib import Path
 import secrets
 import subprocess
 
-ROOT = Path(__file__).resolve().parents[2]
-PRIVATE = ROOT / ".arani-local"
+if __package__ in (None, ""):
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
+from backend.arani.profile import local_profile
 
 
 def main() -> None:
     os.umask(0o077)
+    profile = local_profile()
+    PRIVATE = profile.private
     PRIVATE.mkdir(mode=0o700)
-    for purpose in ("bootstrap", "migration", "runtime", "operator", "instance"):
+    purposes = ("bootstrap", "migration", "runtime", "operator", "instance")
+    if profile.name == "imp02":
+        purposes += ("bootstrap-key", "session-key", "csrf-key")
+    for purpose in purposes:
         path = PRIVATE / f"{purpose}.secret"
         with path.open("x") as output:
             output.write(secrets.token_hex(32) + "\n")

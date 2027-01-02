@@ -59,6 +59,8 @@ observed tool use, prerequisites and proposed lifecycle uses.
 | DES-005B | Design | Design baseline published and live reference verified. | [DES-005B](#des-005b) |
 | IMP-01A | Implement | Dependency locks and PostgreSQL image identity prepared for approval. | [IMP-01A](#imp-01a) |
 | IMP-01B | Implement | Local foundation verified and cleaned up. Awaiting participant review. | [IMP-01B](#imp-01b) |
+| IMP-01C | Implement | Local application foundation published and remote verified. | [IMP-01C](#imp-01c) |
+| IMP-02A | Implement | Identity source, PostgreSQL and HTTPS verified. Trusted browser proof remains open. | [IMP-02A](#imp-02a) |
 | Pending | Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
 
 ## SETUP-001
@@ -2645,3 +2647,150 @@ the retained volume name with exit 1 and created no additional container.
 Capability evidence covers scoped edits, shell and Git, locked installation,
 Docker operations, database migration, compilation, debugging and automated
 verification.
+
+## IMP-01C
+
+The participant approved the reviewed bounded foundation and one controlled
+fast-forward. Codex reported publishing
+`5edcdd2db951f1b0e560aebcae1e84414bbcb79e` with parent
+`5970454fa7ff336e561325d70a54a35bef86fafa` and message
+`feat: establish verified local application foundation`. A fresh remote
+query matched the commit. Local `work` was clean. Reported scope was
+35 paths, 30 additions and five modifications, 631 links and anchors,
+25 protected checksums and 52 aligned records.
+
+Offline checks reran three unit tests, TypeScript checking, pip and npm
+consistency, shell syntax and Alembic head inspection. The cited 11
+foundation passes and the separate four PostgreSQL replay passes are
+[IMP-01B results](#imp-01b). Codex corrected a temporary verifier assertion
+that incorrectly expected an empty index in the staged phase. Source
+files were unchanged by that correction.
+
+The participant reports that the planning chat independently checked the
+live main, parent, commit message, one-commit comparison, all 35 changed
+paths, selected application and configuration source, migration and
+container scripts, React entry point, foundation test assertions, published
+identity and API contracts and exact fixture/session policy. The planning
+chat did not execute the foundation tests. Medium effort was retained per
+participant instruction. Independent runtime model metadata was unavailable.
+
+## IMP-02A
+
+The participant approved fictional evaluator identity and the previously
+proposed expiry, reset and retention policy. GPT-6.2 Sol / High was
+participant-requested as a task-specific change from Medium. Independent
+runtime model metadata was unavailable. Local `work` and live GitHub
+`main` started at `5edcdd2db951f1b0e560aebcae1e84414bbcb79e` and the
+checkout started clean.
+
+### Environment and implementation
+
+Using only the cached Linux amd64 official image manifest
+`sha256:07315615d76e42127d2030b527f049d8a0af49e64f2b6fe6fcde26f9ce4bf786`
+and configuration
+`sha256:d476eb14946f8bdb46d61e914fdba97ba0d471db07f0d96b111235dff4b1489c`,
+the allowlisted `imp02` profile started one PostgreSQL 18.7 container
+with one CPU, 512 MiB, 128 PIDs and unprivileged operation. The only
+database publish was `127.0.0.1:55432`, with its dedicated volume mounted
+at `/var/lib/postgresql`. The original IMP-01 private configuration and
+volume were left untouched. Existing locked dependencies were used.
+
+New Alembic head `060a02000001` follows `060a01000001`. Scoped UUID
+keys and composite foreign keys protect workspace, actor, session,
+assignment and audit boundaries. Only assume and curator setup grants
+are active in this schema. Future business-target columns are null
+until owned migrations introduce corresponding scoped foreign keys.
+Runtime receives limited column operations and no migration, role
+administration or audit-read permission.
+
+The fixture operator seeded FX-A and FX-B using only the
+identity portion of `library-garden-l1-r1`. The CLI issued credentials
+through owner-only files, scoped maintenance and revocation, and
+retired the old workspace before reset. The published retention limits
+were adopted. Audit trimming is an explicit operator operation.
+Backup archives and restore rehearsals remain pending.
+See [local identity setup](../config/README.md#imp-02-fictional-evaluator-profile).
+
+API-01–04 enforce configured Origin, the browser read header, body/media
+limits, opaque host-only secure cookies, no-store and per-session CSRF.
+Bootstrap and session keys are separate from the CSRF key. Only keyed
+digests persist. Scope is resolved and then rechecked under a Read
+Committed workspace guard. Mutations acquire the write guard; API-02
+uses the read guard and a separate fully rechecked throttled idle touch
+when due. The browser UI clears old context, discards obsolete requests,
+and synchronizes tabs without transferring credentials or private actor
+data through browser storage. Route authority remains server-side.
+
+Identity operations set bounded lock and statement timeouts, use a monotonic
+work budget and retry only a known pre-commit deadlock or serialization abort,
+at most once and within remaining budget. Pooled acquisition uses a short
+wait. Cold libpq connection establishment uses its two-second timeout;
+strict end-to-end service and performance budgets remain provisional.
+
+### Commands and observed checks
+
+- `ARANI_PROFILE=imp02 bash scripts/local/db.sh start` succeeded. Two
+  `alembic upgrade head` calls and `alembic current` confirmed
+  fresh and repeat upgrade. Read-only image/container checks matched the
+  approved digest, resources and mount. `pip check`, offline `npm ls`,
+  Python imports and compile checks, shell syntax and
+  `bash scripts/local/build.sh` passed. The build produced compiled
+  JavaScript and CSS. Pip reported a non-fatal inaccessible home-cache
+  warning.
+- `ARANI_PROFILE=imp02 .venv/bin/python -m pytest -q tests/unit tests/integration`
+  originally passed 28 tests. Final suite passed **32 tests**
+  (seven unit, eight foundation integration and 17 identity PostgreSQL/HTTPS).
+  Actual independent requests proved one acceptance on bootstrap and
+  role rotation races. A coordinated database guard proved revocation
+  precedes a waiting protected read and write. A lock contention case
+  returned 503 without replacing the cookie or committing a switch.
+  Tests checked scoped constraint failures, expiry and idle touch,
+  controller/actor disablement, revoked or expired grants, invalid
+  credentials, rotation, old credentials and CSRF, logout, retention,
+  reset isolation and fail-closed reseed. The runtime role was denied
+  DDL, role creation, actor updates, grant deletion and audit reads.
+- An intermediate application restart failed its raw socket preflight
+  with `EADDRINUSE`, and the prematurely run suite had 20 failures
+  and 12 passes while the HTTPS listener was absent. Aligned the
+  loopback bind probe with normal TCP address reuse for restarts while
+  preserving rejection of active listeners. After confirmed startup,
+  all 32 tests passed. The trusted HTTPS probe confirmed public
+  liveness 200, public readiness 404 and operator readiness 200.
+- Standalone Chromium exited 134 because its setuid sandbox helper is
+  owned by the wrong user. A user-namespace probe found read-only UID
+  mapping. Shared Chrome reached the requested loopback URL but returned
+  `ERR_CERT_AUTHORITY_INVALID`. A temporary NSS certificate store was
+  scoped to the standalone profile. Browser entry, role switch, logout,
+  stale-tab and keyboard proofs remain open pending a working sandboxed
+  browser with scoped trust. HTTPX exercised real HTTPS, separate from
+  browser verification. No accessibility compliance is claimed.
+
+The identity boundaries of AS-08 and AS-21 were exercised by actual
+scoped denial and fixture/session checks. UI-02 is implemented with
+browser observations still pending. UI-11 uses the scoped local operator
+commands and private readiness. These checks do not close the entire
+acceptance scenarios, review tracks, release hard suites or prove
+browser accessibility.
+
+### Cleanup and final integrity
+
+The scoped CLI completed real revocation, disablement, reset, retirement
+and maintenance commands. PostgreSQL reported zero active workspaces
+before teardown. The application handled SIGTERM and exited. The profiled
+`drop-smoke` removed the disposable proof database and its two scoped
+roles. `db.sh stop` removed only `arani-imp02-postgres`. Both
+`arani-imp01-postgres-data` and `arani-imp02-postgres-data` remain.
+Neither application nor database port has a listener. Existing local
+dependencies and private runtime files are excluded from Git.
+
+The final temporary verifier compared **44 protected paths** to both
+preflight SHA-256 sums and HEAD, including all four dependency inputs.
+It confirmed 16 modifications and 13 additions, no staged paths,
+644 resolved internal links and anchors, 54 aligned task/model records,
+39 original scenarios, seven policies, 12 risks, six exact hard suites,
+all six competition requirements and all five rubric weights totaling
+100. Original historical records remained intact. Scoped secret and
+whitespace checks passed. A fresh live-ref query matched local HEAD at
+`5edcdd2db951f1b0e560aebcae1e84414bbcb79e`. There was no commit or push.
+The identity database and HTTPS proofs passed. Trusted browser evidence
+remains an open checkpoint before progression.

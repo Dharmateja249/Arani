@@ -2,11 +2,16 @@
 set -euo pipefail
 
 root=$(cd -- "$(dirname -- "$0")/../.." && pwd)
-private="$root/.arani-local"
+case ${ARANI_PROFILE:-imp01} in
+    imp01) profile=imp01; private="$root/.arani-local" ;;
+    imp02) profile=imp02; private="$root/.arani-local-imp02" ;;
+    *) echo "Unknown Arani local profile." >&2; exit 2 ;;
+esac
+export ARANI_PROFILE="$profile"
 image='docker.io/library/postgres@sha256:07315615d76e42127d2030b527f049d8a0af49e64f2b6fe6fcde26f9ce4bf786'
 config_id='sha256:d476eb14946f8bdb46d61e914fdba97ba0d471db07f0d96b111235dff4b1489c'
-container=arani-imp01-postgres
-volume=arani-imp01-postgres-data
+container="arani-$profile-postgres"
+volume="$container-data"
 label='org.arani.foundation.instance'
 
 docker_local() {
@@ -74,7 +79,7 @@ PY
             "$image" >/dev/null
         for attempt in {1..30}; do
             if docker_local exec --user postgres "$container" pg_isready -h 127.0.0.1 -p 5432 -U postgres >/dev/null 2>&1; then
-                if ! python3 "$root/scripts/local/provision.py"; then
+                if ! (cd -- "$root" && python3 -m scripts.local.provision); then
                     echo "Dedicated database provisioning failed. Use owned-resource teardown." >&2
                     exit 1
                 fi

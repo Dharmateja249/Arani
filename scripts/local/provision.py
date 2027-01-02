@@ -1,17 +1,23 @@
 """Provision only the dedicated foundation database through docker exec stdin."""
 
-from pathlib import Path
 import os
 import re
 import subprocess
 
-ROOT = Path(__file__).resolve().parents[2]
+if __package__ in (None, ""):
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
+from backend.arani.profile import local_profile
 
 
 def password(role: str) -> str:
-    path = ROOT / ".arani-local" / f"{role}.secret"
+    path = local_profile().private / f"{role}.secret"
+    if path.is_symlink() or not path.is_file() or path.stat().st_mode & 0o077:
+        raise ValueError("Private local credentials are required")
     value = path.read_text().strip()
-    if path.is_symlink() or path.stat().st_mode & 0o077 or not re.fullmatch("[0-9a-f]{64}", value):
+    if not re.fullmatch("[0-9a-f]{64}", value):
         raise ValueError("Private local credentials are required")
     return value
 
@@ -23,7 +29,8 @@ if __name__ == "__main__":
     env = {k: v for k, v in os.environ.items() if k not in {
         "DOCKER_HOST", "DOCKER_CONTEXT", "DOCKER_TLS", "DOCKER_TLS_VERIFY", "DOCKER_CERT_PATH",
     }}
-    container = "arani-imp01-postgres"
+    profile = local_profile()
+    container = profile.container
     owner = subprocess.check_output(
         [*docker, "container", "inspect", "--format",
          '{{ index .Config.Labels "org.arani.foundation.instance" }}', container],
@@ -43,6 +50,8 @@ REVOKE ALL ON SCHEMA public FROM PUBLIC;
 CREATE SCHEMA arani_meta AUTHORIZATION arani_migrator;
 GRANT USAGE ON SCHEMA arani_meta TO arani_runtime;
 """
+    if profile.name == "imp02":
+        ddl += "CREATE SCHEMA arani AUTHORIZATION arani_migrator;\n"
     result = subprocess.run(
         [*docker, "exec", "-i", "--user", "postgres", container,
          "psql", "-X", "-q", "-v", "ON_ERROR_STOP=1", "-U", "postgres", "-d", "postgres"],

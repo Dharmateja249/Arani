@@ -5,8 +5,9 @@ from pydantic import BaseModel, ConfigDict, SecretStr
 from sqlalchemy import URL
 
 
-ROOT = Path(__file__).resolve().parents[2]
-PRIVATE = ROOT / ".arani-local"
+from .profile import ROOT, local_profile
+
+PRIVATE = local_profile().private
 
 
 def private_secret(path: Path) -> SecretStr:

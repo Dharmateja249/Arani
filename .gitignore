@@ -14,3 +14,5 @@ __pycache__/
 .env
 .env.*
 *.secret
+
+/.arani-local-imp02/

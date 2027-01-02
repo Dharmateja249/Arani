@@ -1,0 +1,1 @@
+"""Scoped fictional evaluator authority."""

@@ -1,0 +1,14 @@
+{
+  "revision": "library-garden-l1-r1",
+  "classification": "synthetic",
+  "slots": ["FX-A", "FX-B"],
+  "actors": {
+    "evaluator": "Fictional evaluator",
+    "student": "Fictional student",
+    "owner": "Fictional problem owner",
+    "academic": "Fictional academic reviewer",
+    "curator": "Fictional curator"
+  },
+  "assume_targets": ["student", "owner", "academic", "curator"],
+  "curator_setup": "curator"
+}
