@@ -63,6 +63,8 @@ observed tool use, prerequisites and proposed lifecycle uses.
 | IMP-02A | Implement | Identity source, PostgreSQL and HTTPS verified. Trusted browser proof remains open. | [IMP-02A](#imp-02a) |
 | IMP-02B | Implement | Identity snapshot published with the browser progression gate open. | [IMP-02B](#imp-02b) |
 | IMP-02C | Implement | Fresh server regressions passed. Trusted browser flow remains blocked. | [IMP-02C](#imp-02c) |
+| IMP-02D | Implement | Proof profile published with the browser gate open. | [IMP-02D](#imp-02d) |
+| IMP-02E | Implement | Hosted browser workflow prepared and statically checked for review. | [IMP-02E](#imp-02e) |
 | Pending | Test, Review, Deploy and Automate | No records yet | Add links as work is performed. |
 
 ## SETUP-001
@@ -2892,3 +2894,102 @@ rubric weights totaling 100, 39 scenarios, seven policies, 12 risks and
 six exact hard suites were preserved. Whitespace and credential checks
 passed. Local HEAD and freshly queried main remained at the published
 baseline. No staging, commit or push occurred.
+
+## IMP-02D
+
+The participant conditionally accepted the proof profile and authorized
+one non-forced fast-forward. Codex published
+`0c3404735d70974421175ec99209c53c513ec497`, parent
+`eb1b03c419732509126f3b161755f9cb126221f3`, with the message
+`fix: isolate identity proof profile and record browser blockers`.
+A fresh remote query matched and local work was clean. Codex verified
+14 modifications, 59 protected paths, four unchanged lock files, 654
+links and anchors, and 56 aligned records. Seven offline unit tests
+were repeated. The [32 baseline passes](#imp-02c) and zero successful
+browser tests remain IMP-02C results. The observed profile correction
+was 404 before route registration and 401 afterward.
+
+The participant reports that the planning chat confirmed live main,
+parent, message, one-commit comparison, all 14 paths, public visibility,
+default branch, reported repository permissions, selected setup/source
+and approval policy. Its Actions run listing returned zero entries.
+The workflow-list request was rejected as unsupported. Actual Actions
+availability and dispatch access remain unverified. Earlier IMP-02B
+planning-chat documentation claims lack inspectable retrieval records.
+IMP-02D retained participant-requested GPT-6.2 Sol / Medium. Independent
+runtime model metadata was unavailable.
+
+## IMP-02E
+
+Codex inspected a clean local work branch and freshly queried default
+main at `0c3404735d70974421175ec99209c53c513ec497`. The participant
+approved local preparation only, retaining GPT-6.2 Sol / Medium.
+Independent runtime model metadata was unavailable.
+
+The [proposed workflow](../.github/workflows/identity-browser-proof.yml)
+uses manual dispatch, one standard Ubuntu 24.04 x64 job, a 15-minute job
+limit and a contents-read token. The job checks the exact reviewed SHA
+in the approved repository/default-branch context. It uses fresh
+loopback-only PostgreSQL and HTTPS with the published imp02c profile.
+The draft contains the two candidate setup action pins. Their adoption,
+publication and one manual execution remain subject to separate approval.
+The workflow uses no production secret or retained Codex volume.
+
+Codex verified the four action tags using their official Git repositories
+and read each pinned action manifest over HTTPS. The checkout v4.2.2
+pin is `11bd71901bbe5b1630ceea73d27597364c9af683` and upload-artifact
+v4.6.2 is `ea165f8d65b6e75b540449e92b4886f43607fa02`. Proposed
+setup-python v6.2.0 is `a309ff8b426b58ec0e2a45f0f869d46889d02405` and
+setup-node v6.2.0 is `6044e13b5dc448c55e2357c09f80417699197238`.
+The four official repository security-advisory endpoints returned empty
+lists at review. That result provides no comprehensive vulnerability
+assurance.
+
+Official read-only checks located Python 3.12.14 for Ubuntu 24.04 x64,
+Node 24.22.3 Linux x64, and npm 11.19.1. Their artifact URLs answered
+HTTP 200. Codex matched the Playwright 1.62.0 Linux x64 wheel bytes to
+PyPI SHA-256 metadata and inspected its Chromium version 151.0.7922.34
+and revision 1234. The official Playwright CDN archive, Chrome for Testing
+metadata and direct Google artifact probes returned proxy CONNECT 403.
+The browser archive remains unverified from this environment. Release
+metadata, the runner image package list and planning-chat documentation
+do not establish actual runner availability or working browser sandboxing.
+[Python distribution](https://github.com/actions/python-versions/releases/tag/3.12.14-31661455385) ·
+[Node checksums](https://nodejs.org/dist/v24.22.3/SHASUMS256.txt) ·
+[npm release metadata](https://registry.npmjs.org/npm/11.19.1) ·
+[Playwright release metadata](https://pypi.org/pypi/playwright/1.62.0/json)
+
+The [browser dependency lock](../tests/e2e/requirements.lock) pins the
+complete browser package closure with SHA-256 hashes and shares exact
+greenlet and typing-extensions pins with the application lock. The
+[harness](../tests/e2e/browser_proof.py) prepares B-01–B-12 separately
+from the 32-case baseline. It checks effective sandbox diagnostics,
+rejects an untrusted certificate, and tries exact leaf trust in a separate
+isolated NSS home before running the suite. The sanitized summary records
+capability, phase exit codes, scoped failures and cleanup. Optional
+allowlisted screenshots and summary are bounded to 1 MiB and one day,
+subject to storage approval. See [hosted prerequisites](../config/README.md#manual-hosted-browser-proof).
+
+The participant reports current official planning-chat sources for standard
+public-runner billing, default-branch dispatch, Playwright CI and sandbox
+settings, and runtime setup. Those reported findings are separate from the
+direct artifact checks above. No local browser, container, workflow,
+application or browser test execution took place. IMP-02 remains open
+and IMP-03 remains blocked.
+[GitHub-hosted runners](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) ·
+[Actions billing](https://docs.github.com/en/billing/concepts/product-billing/github-actions) ·
+[Manual dispatch](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow) ·
+[Playwright CI](https://playwright.dev/python/docs/ci)
+
+Static verification used the existing YAML parser, Python compilation
+and package manifest inspection, Bash syntax checks, and Git diff and
+hash checks. The manual trigger, single timed job, four immutable action
+pins, read-only token, separate browser lock closure, capability gate
+ordering and twelve proof routines were reviewed. It found six modified
+paths and four additions within scope, 67 protected files matching HEAD
+and the preflight snapshot, 670 internal links and anchors and 58 aligned
+evidence/model records. All four application dependency files, six
+competition requirements, five rubric weights totaling 100, 39
+scenarios, seven policies, twelve risks and six hard suites were
+preserved. Whitespace and credential-pattern checks passed. Local work
+and freshly queried main remained at the published baseline.

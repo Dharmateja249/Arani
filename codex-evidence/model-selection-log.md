@@ -58,6 +58,8 @@
 | [IMP-02A](evidence-index.md#imp-02a) | GPT-6.2 Sol | High | Participant approved the task-specific Medium-to-High change. | Review interacting session, expiry, rotation, concurrent requests and fresh authority. Medium with separately reviewed identity slices was the alternative. | Independent runtime metadata unavailable. |
 | [IMP-02B](evidence-index.md#imp-02b) | GPT-6.2 Sol | Medium | Participant approved the High-to-Medium reduction for publication. | Review the bounded snapshot and verify the controlled fast-forward. | Independent runtime metadata unavailable. |
 | [IMP-02C](evidence-index.md#imp-02c) | GPT-6.2 Sol | Medium | Participant retained the existing configuration. | Assess secure browser capability, run the fresh proof environment and repeat baseline checks. | Independent runtime metadata unavailable. |
+| [IMP-02D](evidence-index.md#imp-02d) | GPT-6.2 Sol | Medium | Participant retained the existing configuration. | Review and controlled publication of the proof profile. | Independent runtime metadata unavailable. |
+| [IMP-02E](evidence-index.md#imp-02e) | GPT-6.2 Sol | Medium | Participant retained the existing configuration. | Prepare and statically review the hosted workflow and browser proof. | Independent runtime metadata unavailable. |
 
 See the approved [reasoning-effort selection policy](../docs/codex-capability-inventory.md#reasoning-effort-selection-policy).
 

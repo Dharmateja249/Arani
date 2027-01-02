@@ -57,6 +57,8 @@
 | D-053 | Participant-approved IMP-02A identity and session policy | Implement isolated fictional evaluator setup and session authority under the published expiry, reset and retention policy. | The [identity record](../codex-evidence/evidence-index.md#imp-02a) records database and HTTPS proof, preserved storage and the outstanding browser gate. |
 | D-054 | Participant-approved IMP-02B publication | Publish the reviewed identity snapshot with the browser gate open. | The [publication evidence](../codex-evidence/evidence-index.md#imp-02b) records exact scope and the verified remote revision. |
 | D-055 | Participant-approved IMP-02C proof environment | Use a fresh allowlisted profile and require a functioning browser sandbox and scoped TLS trust before advancing. | The [proof record](../codex-evidence/evidence-index.md#imp-02c) preserves the passing server checks and the blocked browser gate. |
+| D-056 | Participant-approved IMP-02D publication | Publish the reviewed proof profile while keeping the browser gate open. | [Publication evidence](../codex-evidence/evidence-index.md#imp-02d) records the exact remote and scope checks. |
+| D-057 | Participant-approved IMP-02E preparation | Prepare a manual standard hosted-runner workflow with separate browser dependencies and an isolated TLS/sandbox gate. | [Preparation evidence](../codex-evidence/evidence-index.md#imp-02e) records artifact and runner limitations. Publication, setup action adoption and one zero-cost run need separate approval. |
 
 Add future decisions with a stable ID, status, human owner, rationale and any
 condition that would reopen the decision.

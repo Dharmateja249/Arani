@@ -144,3 +144,49 @@ both the negative untrusted navigation and the trusted navigation to
 `https://127.0.0.1:8443/entry`. Compare the served leaf's SHA-256
 fingerprint and verify the IP SAN. Keep the TLS private key out of the
 browser environment. See the [IMP-02C environment observations](../codex-evidence/evidence-index.md#imp-02c).
+
+## Manual hosted browser proof
+
+The [identity browser workflow](../.github/workflows/identity-browser-proof.yml)
+is a review candidate for one manual run after publication on default branch
+`main`. It accepts the reviewed full commit SHA and checks it before
+runtime setup. Confirm Actions access, no-cost public standard runner compute,
+and adoption of the two pinned runtime setup actions before dispatch. Leave
+`upload_evidence` off unless available no-cost artifact storage has been
+confirmed. The proposed artifact limit is 1 MiB with one-day retention.
+
+The job uses Ubuntu 24.04 x64, glibc 2.39, Python 3.12.14, Node 24.22.3 and
+npm 11.19.1. It reuses the existing application lock files and installs the
+[separate browser lock](../tests/e2e/requirements.lock) in the proof virtual
+environment. Playwright 1.62.0 selects full Chromium 151.0.7922.34, revision
+1234. The runner must fetch the pinned browser archive from the official
+Playwright CDN. Its availability from GitHub Actions remains unverified.
+No OS package installation is included.
+
+The runner needs `certutil` from `libnss3-tools` for isolated NSS trust,
+OpenSSL and curl for TLS/HTTPS, Docker for the pinned PostgreSQL image,
+and `ss` and `ldd` from `iproute2` and `libc-bin` for local checks.
+Playwright's Ubuntu 24.04 Chromium library list is `libasound2t64`,
+`libatk-bridge2.0-0t64`, `libatk1.0-0t64`, `libatspi2.0-0t64`,
+`libcairo2`, `libcups2t64`, `libdbus-1-3`, `libdrm2`, `libgbm1`,
+`libglib2.0-0t64`, `libnspr4`, `libnss3`, `libpango-1.0-0`,
+`libx11-6`, `libxcb1`, `libxcomposite1`, `libxdamage1`,
+`libxext6`, `libxfixes3`, `libxkbcommon0`, and `libxrandr2`.
+If actual runner probes identify a missing tool or library, stop and
+request approval for the specific missing package and its purpose.
+
+The job uses fresh loopback-only `imp02c` services. The browser gate
+checks normal sandbox diagnostics and the exact served leaf, then tests
+untrusted rejection and trusted navigation in distinct browser processes.
+The test-only delay holds a genuine old API response across an actual
+role switch. The expiry test changes the disposable session timestamp
+under the workspace lock. Browser interactions are separate from the
+32-case server regression suite.
+
+Cleanup uses the existing owned container and scoped fixture commands.
+Temporary browser homes are removed and remaining runner-local storage
+expires with the job. Raw logs, profiles, traces, network captures and
+private files remain outside upload scope. Use the sanitized job summary
+when uploads are off or evidence exceeds the size limit. If sandbox or
+TLS capability fails on the runner, keep the progression gate open and
+use a separately approved isolated Linux VM.
